@@ -1,0 +1,127 @@
+{
+  "schema_version": "orgo.scenario.v1",
+  "scenario": {
+    "id": "ksm-ekole-t2-041",
+    "title": "[DEMO] T2 — Une journée manquée",
+    "description": "Émile ne pourra pas être présent aujourd’hui. / Gardons ses acquis et rendons le projet accessible à son retour.",
+    "synthetic": true,
+    "epistemic_status": "synthetic_demo_fixture",
+    "correlation_id": "corr.ksm-ekole-t2.041"
+  },
+  "operations": [
+    {
+      "op": "publish_workflow",
+      "ref": "workflow.main",
+      "code": "ksm_ekole_t2_041",
+      "content": {
+        "rules": [
+          {
+            "id": "ksm_ekole_t2_041",
+            "enabled": true,
+            "match": {
+              "source": "API",
+              "type": "ksm_ekole_t2"
+            },
+            "actions": [
+              {
+                "type": "CREATE_CASE",
+                "input": {
+                  "title": "$signal.title",
+                  "description": "$signal.description",
+                  "label": "$signal.label",
+                  "severity": "$signal.severity",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-ekole",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T2",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-ekole-t2"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-ekole/T2] Suspendre les sollicitations non nécessaires",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-ekole",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T2",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-ekole-t2",
+                    "step_ref": "ksm-ekole-t2-task-01"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-ekole/T2] Réorganiser les petites missions sans pénalité",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-ekole",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T2",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-ekole-t2",
+                    "step_ref": "ksm-ekole-t2-task-02"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "op": "create_signal",
+      "ref": "signal.main",
+      "workflow_ref": "workflow.main",
+      "input": {
+        "source": "api",
+        "external_reference": "ksm-ekole-t2:0.4.1",
+        "type": "ksm_ekole_t2",
+        "category": "request",
+        "severity": "MODERATE",
+        "label": "2.11",
+        "title": "[ksm-ekole/T2] Une journée manquée",
+        "description": "Émile ne pourra pas être présent aujourd’hui. / Gardons ses acquis et rendons le projet accessible à son retour.",
+        "payload": {
+          "synthetic": true,
+          "epistemic_status": "synthetic_demo_fixture",
+          "world_key": "ksm-ekole",
+          "universe_key": "koali-scenario-mosaic",
+          "checkpoint": "T2",
+          "release": "0.4.1",
+          "review_only": true,
+          "scenario_topic_ref": "ksm-ekole-t2"
+        }
+      }
+    },
+    {
+      "op": "wait_signal",
+      "signal_ref": "signal.main",
+      "timeout_seconds": 30
+    }
+  ]
+}

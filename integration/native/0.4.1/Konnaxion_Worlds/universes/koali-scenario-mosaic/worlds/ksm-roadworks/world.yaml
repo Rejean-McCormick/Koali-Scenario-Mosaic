@@ -1,0 +1,20 @@
+world_contract: kx-world-pack/v1
+world_key: ksm-roadworks
+title: Le chantier routier adaptatif
+description: 'Rue des Érables : les équipes se relaient. Dans Kor, les travailleurs
+  voient les tâches compatibles avec leurs compétences, leur disponibilité et leurs
+  contraintes fonctionnelles. Ils acceptent, refusent ou signalent une anomalie. Orgo
+  réorganise les tâches selon la météo, le trafic, les équipements et les dépendances.
+  Les rues ne sont fermées que lorsque les travaux et les autorisations le nécessitent.
+  Les contrôles de qualité conditionnent la réouverture.'
+pack_version: 0.4.1
+requires:
+  ethikos_scenario_schema: ethikos-demo-scenario/v3
+  host_contracts:
+  - kx-world-personas/v1
+scenarios:
+- scenarios/mosaic.json
+metadata:
+  language: fr
+  synthetic: true
+  release_status: candidate

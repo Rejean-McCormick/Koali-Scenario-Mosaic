@@ -1,0 +1,621 @@
+{
+  "classification": "DESIGN_ONLY_NOT_IMPORTABLE",
+  "universe_key": "koali-scenario-mosaic",
+  "visibility": "private",
+  "relations": [],
+  "subscriptions": [],
+  "worlds": [
+    {
+      "world_key": "ksm-roadworks",
+      "order": 1,
+      "fr": {
+        "title": "Le chantier routier adaptatif",
+        "story": "Rue des Érables : les équipes se relaient. Dans Kor, les travailleurs voient les tâches compatibles avec leurs compétences, leur disponibilité et leurs contraintes fonctionnelles. Ils acceptent, refusent ou signalent une anomalie. Orgo réorganise les tâches selon la météo, le trafic, les équipements et les dépendances. Les rues ne sont fermées que lorsque les travaux et les autorisations le nécessitent. Les contrôles de qualité conditionnent la réouverture."
+      },
+      "en": {
+        "title": "The adaptive roadworks site",
+        "story": "On fictional Maple Street, crews rotate. Workers see offers in Kor matched to skills, availability and functional constraints; they accept, decline or report problems. Orgo adapts to weather, traffic, equipment and dependencies. Roads are closed only when work and authorization require it; quality checks gate reopening."
+      },
+      "systems": [
+        "Orgo",
+        "Kor",
+        "EkoH",
+        "Kristal",
+        "Konnaxion"
+      ],
+      "native": {
+        "roles": [
+          "travailleur",
+          "contremaître",
+          "inspecteur",
+          "responsable routier",
+          "citoyen"
+        ],
+        "konnaxion": [
+          "profils contextualisés",
+          "propositions et retours terrain",
+          "reconnaissance des contributions"
+        ],
+        "orgo_checkpoints": [
+          "T0 préparation",
+          "T1 fermeture autorisée",
+          "T2 anomalie et refus",
+          "T3 chaleur et relève",
+          "T4 inspection",
+          "T5 réouverture"
+        ],
+        "acceptance": [
+          "offre distincte de l’affectation",
+          "pas de chevauchement",
+          "pas de diagnostic médical divulgué",
+          "réouverture autorisée",
+          "comparaison des fermetures à hypothèses identiques"
+        ]
+      }
+    },
+    {
+      "world_key": "ksm-ekole",
+      "order": 2,
+      "fr": {
+        "title": "École primaire — une enfance sans exclusion",
+        "story": "Émile, à mobilité réduite, retrouve sa classe dans un espace Roblox supervisé. Les activités issues des Kristals du programme primaire se réalisent en classe ou à distance. Les élèves collaborent selon leurs intérêts et leurs aptitudes, sans être enfermés dans un profil. Ils peuvent revoir une explication et la mettre sur pause. Les enseignants accompagnent les enfants et valident leurs acquis; Orgo distribue les missions et enregistre les réussites."
+      },
+      "en": {
+        "title": "Primary school — everyone can participate",
+        "story": "Émile, a child with limited mobility, joins classmates in a supervised Roblox environment. Activities drawn from primary curriculum Kristals can be completed in class or remotely. Children collaborate around interests and abilities without being locked into profiles. Explanations can be paused and replayed. Teachers mentor and assess learning; Orgo distributes missions and records accomplishments."
+      },
+      "systems": [
+        "Ékole",
+        "Ékole Québec",
+        "Akor",
+        "Kristal",
+        "Orgo",
+        "Kor",
+        "Roblox"
+      ],
+      "native": {
+        "roles": [
+          "élève",
+          "enseignant",
+          "parent autorisé",
+          "animateur"
+        ],
+        "konnaxion": [
+          "équipes pédagogiques supervisées",
+          "productions attribuées",
+          "observations privées"
+        ],
+        "orgo_checkpoints": [
+          "T0 activité accessible",
+          "T1 mission virtuelle",
+          "T2 absence ou obstacle",
+          "T3 reprise",
+          "T4 validation pédagogique"
+        ],
+        "acceptance": [
+          "alternative accessible sans Roblox",
+          "modération et confidentialité des mineurs",
+          "aucune pénalité automatique liée au handicap",
+          "validation humaine des acquis"
+        ]
+      }
+    },
+    {
+      "world_key": "ksm-ekole-secondary",
+      "order": 3,
+      "fr": {
+        "title": "École secondaire — des talents complémentaires",
+        "story": "Une équipe conçoit une serre automatisée en réunissant des élèves intéressés par les arts, les sciences, les métiers et l’organisation. Les jeunes multiplient les stages supervisés dans des centres de formation professionnelle et des milieux de travail. Laurence s’absente pour un décès familial : Orgo redistribue les tâches urgentes, conserve son contexte et prépare une reprise progressive sans divulguer sa vie privée. Les compétences et les connaissances circulent entre école et métiers."
+      },
+      "en": {
+        "title": "Secondary school — complementary talents",
+        "story": "A team builds an automated greenhouse by bringing together students interested in arts, science, trades and coordination. Students take supervised placements in vocational schools and workplaces. Laurence takes bereavement leave: Orgo redistributes urgent tasks, preserves context and prepares a gradual return without disclosing her private life. Skills and knowledge flow between school and trades."
+      },
+      "systems": [
+        "Ékole",
+        "Akor",
+        "Orgo",
+        "EkoH",
+        "Konnaxion",
+        "Kor",
+        "Kristal"
+      ],
+      "native": {
+        "roles": [
+          "élève",
+          "enseignant",
+          "mentor de stage",
+          "coordonnateur"
+        ],
+        "konnaxion": [
+          "intérêts et compétences contextualisés",
+          "projets d’équipe",
+          "contributions des mentors"
+        ],
+        "orgo_checkpoints": [
+          "T0 équipe et mission",
+          "T1 stage approuvé",
+          "T2 absence",
+          "T3 redistribution",
+          "T4 retour",
+          "T5 bilan"
+        ],
+        "acceptance": [
+          "aucun détail du deuil partagé",
+          "travail adapté à l’âge et supervision",
+          "reprise sans perte d’acquis",
+          "réussite distinguée de la présence"
+        ]
+      }
+    },
+    {
+      "world_key": "ksm-university",
+      "order": 4,
+      "fr": {
+        "title": "Université agile — apprendre, rechercher, contribuer",
+        "story": "Les étudiants consultent les meilleures ressources pédagogiques à leur rythme. Les professeurs exercent leurs talents de synthèse, de mentorat, de recherche, de curation et d’évaluation plutôt que de répéter des exposés disponibles. Orgo organise des mini-colloques, des équipes interdisciplinaires et des activités de certification. Les contributions individuelles et les évaluations sont conservées; les étudiants peuvent s’absenter et reprendre sans perdre le fil. Les modalités de certification sont expérimentales."
+      },
+      "en": {
+        "title": "Agile university — learn, research, contribute",
+        "story": "Students use high-quality learning resources at their own pace. Professors exercise synthesis, mentoring, research, curation and assessment skills rather than repeat available lectures. Orgo coordinates mini-colloquia, interdisciplinary teams and certification activities. Individual contributions and assessments are preserved; students can take leave and resume. Certification arrangements are experimental."
+      },
+      "systems": [
+        "Ékole",
+        "Akor",
+        "Orgo",
+        "EkoH",
+        "SmartVote",
+        "Konnaxion",
+        "Katalyse",
+        "Kristal"
+      ],
+      "native": {
+        "roles": [
+          "étudiant",
+          "professeur synthétiseur",
+          "coach",
+          "assesseur",
+          "mentor"
+        ],
+        "konnaxion": [
+          "publications et objections",
+          "crédit des contributions",
+          "évaluations contextualisées"
+        ],
+        "orgo_checkpoints": [
+          "T0 ressources et choix",
+          "T1 mini-colloque",
+          "T2 équipe interdisciplinaire",
+          "T3 absence ou contestation",
+          "T4 certification examinée"
+        ],
+        "acceptance": [
+          "évaluateur compétent",
+          "recours disponible",
+          "vote consultatif distinct de la certification",
+          "pas de crédit automatique pour simple présence"
+        ]
+      }
+    },
+    {
+      "world_key": "ksm-police-ops",
+      "order": 5,
+      "fr": {
+        "title": "PoliceOps — un policier mieux informé",
+        "story": "Lors d’un contrôle routier simulé, un policier consulte les dispositions et procédures applicables, leurs exceptions et leurs versions. Il explique les droits du citoyen dans une langue qualifiée, imprime les textes pertinents et prépare un rapport à réviser. Une recherche locale reste disponible sans IA générative."
+      },
+      "en": {
+        "title": "PoliceOps — an informed officer",
+        "story": "During a simulated traffic stop, an officer consults applicable rules and procedures, exceptions and versions. The officer explains rights in a qualified language, prints relevant texts and prepares a report for review. Local search remains available without generative AI."
+      },
+      "systems": [
+        "PoliceOps",
+        "Kristal-Law",
+        "Kor",
+        "diK",
+        "SemantiK Architect",
+        "Orgo"
+      ],
+      "native": {
+        "roles": [
+          "policier",
+          "citoyen",
+          "réviseur"
+        ],
+        "konnaxion": [
+          "information citoyenne publique sans dossier policier",
+          "retours sur clarté"
+        ],
+        "orgo_checkpoints": [
+          "T0 contexte",
+          "T1 recherche sourcée",
+          "T2 vérification de portée",
+          "T3 impression",
+          "T4 rapport révisé"
+        ],
+        "acceptance": [
+          "aucune loi inventée",
+          "langue qualifiée ou interprète",
+          "décision humaine",
+          "mode local et version affichée"
+        ]
+      }
+    },
+    {
+      "world_key": "ksm-hospital-ops",
+      "order": 6,
+      "fr": {
+        "title": "HospitalOps — un hôpital qui parle ma langue",
+        "story": "Un patient innu quitte sa communauté pour plusieurs examens. Kor l’accompagne en innu-aimun, à l’écrit et à l’oral, depuis le transport et l’hébergement jusqu’à son retour. À l’hôpital il est guidé vers le laboratoire, l’imagerie, la cafétéria, l’infirmière et le médecin. Un retard entraîne une réorganisation du rendez-vous et du retour. Les consignes de sortie approuvées sont imprimées et disponibles en audio. Les ressources linguistiques et les réservations sont à qualifier."
+      },
+      "en": {
+        "title": "HospitalOps — a hospital that speaks my language",
+        "story": "An Innu patient travels from his community for several tests. Kor supports him in written and spoken Innu-aimun from transport and accommodation through the return trip. At the hospital it guides him to the laboratory, imaging, cafeteria, nurse and physician. A delay triggers rescheduling of visits and return transport. Approved discharge instructions are available in print and audio. Language resources and bookings require qualification."
+      },
+      "systems": [
+        "HospitalOps",
+        "MediKristal",
+        "Orgo",
+        "Kor",
+        "diK",
+        "SemantiK Architect"
+      ],
+      "native": {
+        "roles": [
+          "patient",
+          "agent de liaison",
+          "transporteur",
+          "hébergement",
+          "infirmière",
+          "médecin",
+          "interprète"
+        ],
+        "konnaxion": [
+          "ressources de langue gouvernées par la communauté",
+          "retours anonymisés et autorisés"
+        ],
+        "orgo_checkpoints": [
+          "T0 demande transport et coucher",
+          "T1 confirmations",
+          "T2 accueil et navigation",
+          "T3 examen retardé",
+          "T4 réorganisation",
+          "T5 sortie et retour"
+        ],
+        "acceptance": [
+          "pas de réservation fictive déclarée confirmée",
+          "repas compatible avec consignes validées",
+          "recours à interprète",
+          "audio validé par locuteurs",
+          "données minimales et accès par rôle"
+        ]
+      }
+    },
+    {
+      "world_key": "ksm-health-continuity",
+      "order": 7,
+      "fr": {
+        "title": "MediKristal — une médecine augmentée par la connaissance",
+        "story": "Les professionnels examinent des observations, hypothèses, examens et contre-indications dans un modèle structuré issu de références reconnues. Ils peuvent consulter les connaissances ou utiliser des processus qualifiés orchestrés par Orgo. Les échanges minimisent les identités civiles et distinguent les observations des conclusions; les professionnels gardent l’autorité clinique."
+      },
+      "en": {
+        "title": "MediKristal — knowledge-supported medicine",
+        "story": "Professionals examine observations, hypotheses, tests and contraindications in a structured model grounded in recognized references. They may consult knowledge or use qualified processes coordinated by Orgo. Exchanges minimize civil identity data and distinguish observations from conclusions; clinical authority remains human."
+      },
+      "systems": [
+        "MediKristal",
+        "HospitalOps",
+        "Kristal",
+        "Orgo",
+        "Interaction Kernel"
+      ],
+      "native": {
+        "roles": [
+          "patient synthétique",
+          "infirmière",
+          "médecin",
+          "réviseur"
+        ],
+        "konnaxion": [
+          "retours méthodologiques sans dossier clinique",
+          "attribution des sources"
+        ],
+        "orgo_checkpoints": [
+          "T0 épisode synthétique",
+          "T1 observations",
+          "T2 contradiction",
+          "T3 revue autorisée",
+          "T4 continuité ou déconnexion"
+        ],
+        "acceptance": [
+          "pas de diagnostic autonome",
+          "version des références",
+          "autorisation révocable",
+          "aucune fuite inter-World"
+        ]
+      }
+    },
+    {
+      "world_key": "ksm-credentials",
+      "order": 8,
+      "fr": {
+        "title": "EkoH — mes compétences deviennent utiles",
+        "story": "Une personne présente les compétences qu’elle souhaite partager : métier, premiers secours, musique ou expérience communautaire. Des attestations contextualisées permettent de découvrir des contributions pertinentes. Elle choisit ses disponibilités et peut refuser une sollicitation. Le portefeuille est contrôlé par son titulaire; aucun score social global n’est créé."
+      },
+      "en": {
+        "title": "EkoH — put my skills to use",
+        "story": "A person shares selected skills such as a trade, first aid, music or community experience. Contextual attestations help discover relevant contributions. The person chooses availability and can decline requests. The portfolio remains under the holder’s control; there is no global social score."
+      },
+      "systems": [
+        "EkoH",
+        "Konnaxion",
+        "Keen Konnect",
+        "SmartVote",
+        "Kor",
+        "Orgo"
+      ],
+      "native": {
+        "roles": [
+          "titulaire",
+          "attestateur",
+          "coordonnateur",
+          "contributeur"
+        ],
+        "konnaxion": [
+          "preuves et attestations",
+          "divulgation sélective",
+          "découverte de compétences"
+        ],
+        "orgo_checkpoints": [
+          "T0 compétence déclarée",
+          "T1 attestation",
+          "T2 besoin",
+          "T3 offre volontaire",
+          "T4 retrait ou réalisation"
+        ],
+        "acceptance": [
+          "preuve distincte d’une déclaration",
+          "consentement révocable",
+          "refus sans pénalité",
+          "pas de rang global"
+        ]
+      }
+    },
+    {
+      "world_key": "ksm-vehicle-diagnostics",
+      "order": 9,
+      "fr": {
+        "title": "VehiculeDiag — comprendre avant de remplacer",
+        "story": "Un mécanicien examine le graphe fonctionnel d’un véhicule qui ne démarre pas. Les observations synthétiques écartent certaines hypothèses, et les connaissances sur les composants permettent de justifier les prochaines vérifications. Un collègue enrichit le modèle après revue. Le modèle générique ne remplace pas les consignes du constructeur."
+      },
+      "en": {
+        "title": "VehiculeDiag — understand before replacing",
+        "story": "A mechanic explores a functional graph of a vehicle that will not start. Synthetic observations eliminate some hypotheses, and component knowledge supports the next checks. A colleague enriches the model after review. The generic model does not replace manufacturer instructions."
+      },
+      "systems": [
+        "VehiculeDiag",
+        "Kristal",
+        "Kor",
+        "Konnaxion",
+        "EkoH",
+        "Orgo"
+      ],
+      "native": {
+        "roles": [
+          "mécanicien",
+          "apprenti",
+          "réviseur"
+        ],
+        "konnaxion": [
+          "hypothèses attribuées",
+          "retours des praticiens"
+        ],
+        "orgo_checkpoints": [
+          "T0 symptôme",
+          "T1 observations",
+          "T2 hypothèses",
+          "T3 revue",
+          "T4 retour d’expérience"
+        ],
+        "acceptance": [
+          "graphe natif versionné",
+          "pas de réparation dangereuse prescrite",
+          "candidat distinct du canon"
+        ]
+      }
+    },
+    {
+      "world_key": "ksm-recipes",
+      "order": 10,
+      "fr": {
+        "title": "Kristal Recipes — un atlas culinaire vivant",
+        "story": "Une famille compose un repas selon ses ingrédients et ses équipements. Les recettes représentent des transformations, des quantités et des variantes. Les cuisiniers partagent des observations et reçoivent le crédit de leurs améliorations. Une substitution candidate reste distincte d’une variante validée."
+      },
+      "en": {
+        "title": "Kristal Recipes — a living culinary atlas",
+        "story": "A family plans a meal around available ingredients and equipment. Recipes represent transformations, quantities and variants. Cooks share observations and retain credit for improvements. Candidate substitutions remain distinct from reviewed variants."
+      },
+      "systems": [
+        "Kristal Recipes",
+        "Kristal",
+        "Konnaxion",
+        "SemantiK Architect",
+        "EkoH",
+        "Orgo"
+      ],
+      "native": {
+        "roles": [
+          "cuisinier",
+          "famille",
+          "réviseur"
+        ],
+        "konnaxion": [
+          "variantes et attribution",
+          "retours et validations"
+        ],
+        "orgo_checkpoints": [
+          "T0 choix ingrédients",
+          "T1 projection quantités",
+          "T2 variante",
+          "T3 observation",
+          "T4 revue"
+        ],
+        "acceptance": [
+          "calcul reproductible",
+          "unités cohérentes",
+          "allergies non supposées résolues",
+          "attribution préservée"
+        ]
+      }
+    },
+    {
+      "world_key": "ksm-math-atlas",
+      "order": 11,
+      "fr": {
+        "title": "Kristal Math — du jeune autodidacte à l’Université Laval",
+        "story": "Un jeune travaille seul sur une idée mathématique originale, publie un raisonnement versionné et enrichit ses échanges avec l’IA à partir de Kristals. Des personnes discernent sa valeur tôt. Son professeur de mathématiques examine la démonstration, puis le département et des spécialistes poursuivent la revue. Dans ce scénario fictif, des chercheurs de l’Université Laval reconnaissent une contribution dans un périmètre explicite. L’attribution initiale, les objections, les améliorations et le crédit des soutiens précoces corroborés demeurent visibles."
+      },
+      "en": {
+        "title": "Kristal Math — from a young independent thinker to Université Laval",
+        "story": "A young independent thinker publishes a versioned original mathematical argument and uses Kristals to enrich AI conversations. Some readers see its value early. A mathematics teacher reviews it, then the department and specialists examine it further. In this fictional scenario, researchers at Université Laval recognize a contribution within explicit scope. Original attribution, objections, improvements and credit for corroborated early discernment remain visible."
+      },
+      "systems": [
+        "Kristal Math",
+        "Katalyse",
+        "Konnaxion",
+        "EkoH",
+        "SmartVote",
+        "Kompiler",
+        "Orgo"
+      ],
+      "native": {
+        "roles": [
+          "jeune chercheur",
+          "soutien précoce",
+          "professeur",
+          "département",
+          "réviseur universitaire"
+        ],
+        "konnaxion": [
+          "publication horodatée",
+          "soutiens avant validation",
+          "objections",
+          "attestations contextualisées",
+          "attribution stable"
+        ],
+        "orgo_checkpoints": [
+          "T0 publication",
+          "T1 soutiens",
+          "T2 professeur",
+          "T3 département",
+          "T4 revue universitaire simulée",
+          "T5 admission du résultat"
+        ],
+        "acceptance": [
+          "pas de vote assimilé à preuve",
+          "réfutation conservée",
+          "crédit initial inchangé",
+          "justesse des soutiens évaluée après corroboration",
+          "pas de partenariat réel allégué"
+        ]
+      }
+    },
+    {
+      "world_key": "ksm-news-evidence",
+      "order": 12,
+      "fr": {
+        "title": "Journalisme — une information qui conserve ses racines",
+        "story": "Des journalistes comparent des sources institutionnelles, des témoignages et des vidéos. Ils distinguent les faits établis, les affirmations et les interprétations. Une source corrigée déclenche des demandes de révision des publications dépendantes. Le reportage sur la performance de Jérémie peut servir d’exemple, sans partage automatique de données entre Worlds."
+      },
+      "en": {
+        "title": "Journalism — information with traceable roots",
+        "story": "Journalists compare institutional sources, testimony and video. They distinguish established facts, claims and interpretation. A corrected source triggers review requests for dependent publications. Reporting on Jérémie’s performance may serve as an example, without automatic cross-World data sharing."
+      },
+      "systems": [
+        "Kristal",
+        "Médiathèque",
+        "Konnaxion",
+        "Konstellation",
+        "ethiKos",
+        "Orgo"
+      ],
+      "native": {
+        "roles": [
+          "journaliste",
+          "éditeur",
+          "témoin",
+          "institution"
+        ],
+        "konnaxion": [
+          "articles versionnés",
+          "sources et contradictions",
+          "corrections publiques"
+        ],
+        "orgo_checkpoints": [
+          "T0 sources",
+          "T1 publication",
+          "T2 correction de source",
+          "T3 demande de revue",
+          "T4 rectification"
+        ],
+        "acceptance": [
+          "provenance persistante",
+          "pas d’autorité universelle de vérité",
+          "correction non destructive",
+          "échange public autorisé"
+        ]
+      }
+    },
+    {
+      "world_key": "ksm-jeremie",
+      "order": 13,
+      "fr": {
+        "title": "Jérémie — dix minutes de liberté",
+        "story": "Lors d’une manifestation mouvementée devant le Parlement de Québec, Jérémie danse furieusement sur les marches. Un policier consulte et imprime les références juridiques pertinentes, puis les lui remet. Après vérification de l’autorité et des conditions d’occupation, il propose une pelouse autorisée. Jérémie lui demande d’annoncer le spectacle. Ils s’entendent sur dix minutes; le policier annonce la prestation et y assiste. Le public applaudit et les vidéos deviennent virales dans la simulation. L’entente ne constitue pas une exception légale ni un permis."
+      },
+      "en": {
+        "title": "Jérémie — ten minutes of freedom",
+        "story": "During a lively demonstration at Québec’s Parliament, Jérémie dances fiercely on the steps. An officer consults and prints relevant legal references and gives them to him. After checking the competent authority and occupancy conditions, the officer suggests an authorized lawn. Jérémie asks the officer to announce the show. They agree on ten minutes; the officer announces and attends. The audience applauds and videos go viral in the simulation. The agreement is not a statutory exception or permit."
+      },
+      "systems": [
+        "PoliceOps",
+        "Kristal-Law",
+        "Kor",
+        "Orgo",
+        "Konnaxion",
+        "Kreative",
+        "Médiathèque",
+        "ethiKos"
+      ],
+      "native": {
+        "roles": [
+          "Jérémie",
+          "policier",
+          "organisateur",
+          "spectateur",
+          "journaliste"
+        ],
+        "konnaxion": [
+          "œuvre attribuée",
+          "vidéos publiques synthétiques",
+          "réactions et débat"
+        ],
+        "orgo_checkpoints": [
+          "T0 manifestation",
+          "T1 observation et recherche",
+          "T2 document imprimé",
+          "T3 autorisation et entente",
+          "T4 annonce et performance",
+          "T5 diffusion"
+        ],
+        "acceptance": [
+          "liberté d’expression distincte du risque",
+          "pas de profilage des manifestants",
+          "autorisation vérifiée ou refus",
+          "10 minutes convenues et non règle de droit",
+          "viralités synthétiques"
+        ]
+      }
+    }
+  ]
+}

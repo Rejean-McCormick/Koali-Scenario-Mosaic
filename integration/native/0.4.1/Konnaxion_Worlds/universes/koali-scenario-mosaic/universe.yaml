@@ -1,0 +1,158 @@
+universe_contract: kx-universe-pack/v1
+universe_key: koali-scenario-mosaic
+title: Koali Scenario Mosaic — 13 Worlds
+description: Démonstrations synthétiques isolées. Aucun partenariat ou résultat réel.
+pack_version: 0.4.1
+visibility: private
+default_world: ksm-roadworks
+requires:
+  world_contract: kx-world-pack/v1
+  host_contracts:
+  - kx-world-personas/v1
+worlds:
+- world_key: ksm-roadworks
+  seed_pack_key: ksm-roadworks
+  seed_version: 0.4.1
+  title: Le chantier routier adaptatif
+  description: 'Rue des Érables : les équipes se relaient. Dans Kor, les travailleurs
+    voient les tâches compatibles avec leurs compétences, leur disponibilité et leurs
+    contraintes fonctionnelles. Ils acceptent, refusent ou signalent une anomalie.
+    Orgo réorganise les tâches selon la météo, le trafic, les équipements et les dépendances.
+    Les rues ne sont fermées que lorsque les travaux et les autorisations le nécessitent.
+    Les contrôles de qualité conditionnent la réouverture.'
+  visibility: private
+- world_key: ksm-ekole
+  seed_pack_key: ksm-ekole
+  seed_version: 0.4.1
+  title: École primaire — une enfance sans exclusion
+  description: Émile, à mobilité réduite, retrouve sa classe dans un espace Roblox
+    supervisé. Les activités issues des Kristals du programme primaire se réalisent
+    en classe ou à distance. Les élèves collaborent selon leurs intérêts et leurs
+    aptitudes, sans être enfermés dans un profil. Ils peuvent revoir une explication
+    et la mettre sur pause. Les enseignants accompagnent les enfants et valident leurs
+    acquis; Orgo distribue les missions et enregistre les réussites.
+  visibility: private
+- world_key: ksm-ekole-secondary
+  seed_pack_key: ksm-ekole-secondary
+  seed_version: 0.4.1
+  title: École secondaire — des talents complémentaires
+  description: 'Une équipe conçoit une serre automatisée en réunissant des élèves
+    intéressés par les arts, les sciences, les métiers et l’organisation. Les jeunes
+    multiplient les stages supervisés dans des centres de formation professionnelle
+    et des milieux de travail. Laurence s’absente pour un décès familial : Orgo redistribue
+    les tâches urgentes, conserve son contexte et prépare une reprise progressive
+    sans divulguer sa vie privée. Les compétences et les connaissances circulent entre
+    école et métiers.'
+  visibility: private
+- world_key: ksm-university
+  seed_pack_key: ksm-university
+  seed_version: 0.4.1
+  title: Université agile — apprendre, rechercher, contribuer
+  description: Les étudiants consultent les meilleures ressources pédagogiques à leur
+    rythme. Les professeurs exercent leurs talents de synthèse, de mentorat, de recherche,
+    de curation et d’évaluation plutôt que de répéter des exposés disponibles. Orgo
+    organise des mini-colloques, des équipes interdisciplinaires et des activités
+    de certification. Les contributions individuelles et les évaluations sont conservées;
+    les étudiants peuvent s’absenter et reprendre sans perdre le fil. Les modalités
+    de certification sont expérimentales.
+  visibility: private
+- world_key: ksm-police-ops
+  seed_pack_key: ksm-police-ops
+  seed_version: 0.4.1
+  title: PoliceOps — un policier mieux informé
+  description: Lors d’un contrôle routier simulé, un policier consulte les dispositions
+    et procédures applicables, leurs exceptions et leurs versions. Il explique les
+    droits du citoyen dans une langue qualifiée, imprime les textes pertinents et
+    prépare un rapport à réviser. Une recherche locale reste disponible sans IA générative.
+  visibility: private
+- world_key: ksm-hospital-ops
+  seed_pack_key: ksm-hospital-ops
+  seed_version: 0.4.1
+  title: HospitalOps — un hôpital qui parle ma langue
+  description: Un patient innu quitte sa communauté pour plusieurs examens. Kor l’accompagne
+    en innu-aimun, à l’écrit et à l’oral, depuis le transport et l’hébergement jusqu’à
+    son retour. À l’hôpital il est guidé vers le laboratoire, l’imagerie, la cafétéria,
+    l’infirmière et le médecin. Un retard entraîne une réorganisation du rendez-vous
+    et du retour. Les consignes de sortie approuvées sont imprimées et disponibles
+    en audio. Les ressources linguistiques et les réservations sont à qualifier.
+  visibility: private
+- world_key: ksm-health-continuity
+  seed_pack_key: ksm-health-continuity
+  seed_version: 0.4.1
+  title: MediKristal — une médecine augmentée par la connaissance
+  description: Les professionnels examinent des observations, hypothèses, examens
+    et contre-indications dans un modèle structuré issu de références reconnues. Ils
+    peuvent consulter les connaissances ou utiliser des processus qualifiés orchestrés
+    par Orgo. Les échanges minimisent les identités civiles et distinguent les observations
+    des conclusions; les professionnels gardent l’autorité clinique.
+  visibility: private
+- world_key: ksm-credentials
+  seed_pack_key: ksm-credentials
+  seed_version: 0.4.1
+  title: EkoH — mes compétences deviennent utiles
+  description: 'Une personne présente les compétences qu’elle souhaite partager :
+    métier, premiers secours, musique ou expérience communautaire. Des attestations
+    contextualisées permettent de découvrir des contributions pertinentes. Elle choisit
+    ses disponibilités et peut refuser une sollicitation. Le portefeuille est contrôlé
+    par son titulaire; aucun score social global n’est créé.'
+  visibility: private
+- world_key: ksm-vehicle-diagnostics
+  seed_pack_key: ksm-vehicle-diagnostics
+  seed_version: 0.4.1
+  title: VehiculeDiag — comprendre avant de remplacer
+  description: Un mécanicien examine le graphe fonctionnel d’un véhicule qui ne démarre
+    pas. Les observations synthétiques écartent certaines hypothèses, et les connaissances
+    sur les composants permettent de justifier les prochaines vérifications. Un collègue
+    enrichit le modèle après revue. Le modèle générique ne remplace pas les consignes
+    du constructeur.
+  visibility: private
+- world_key: ksm-recipes
+  seed_pack_key: ksm-recipes
+  seed_version: 0.4.1
+  title: Kristal Recipes — un atlas culinaire vivant
+  description: Une famille compose un repas selon ses ingrédients et ses équipements.
+    Les recettes représentent des transformations, des quantités et des variantes.
+    Les cuisiniers partagent des observations et reçoivent le crédit de leurs améliorations.
+    Une substitution candidate reste distincte d’une variante validée.
+  visibility: private
+- world_key: ksm-math-atlas
+  seed_pack_key: ksm-math-atlas
+  seed_version: 0.4.1
+  title: Kristal Math — du jeune autodidacte à l’Université Laval
+  description: Un jeune travaille seul sur une idée mathématique originale, publie
+    un raisonnement versionné et enrichit ses échanges avec l’IA à partir de Kristals.
+    Des personnes discernent sa valeur tôt. Son professeur de mathématiques examine
+    la démonstration, puis le département et des spécialistes poursuivent la revue.
+    Dans ce scénario fictif, des chercheurs de l’Université Laval reconnaissent une
+    contribution dans un périmètre explicite. L’attribution initiale, les objections,
+    les améliorations et le crédit des soutiens précoces corroborés demeurent visibles.
+  visibility: private
+- world_key: ksm-news-evidence
+  seed_pack_key: ksm-news-evidence
+  seed_version: 0.4.1
+  title: Journalisme — une information qui conserve ses racines
+  description: Des journalistes comparent des sources institutionnelles, des témoignages
+    et des vidéos. Ils distinguent les faits établis, les affirmations et les interprétations.
+    Une source corrigée déclenche des demandes de révision des publications dépendantes.
+    Le reportage sur la performance de Jérémie peut servir d’exemple, sans partage
+    automatique de données entre Worlds.
+  visibility: private
+- world_key: ksm-jeremie
+  seed_pack_key: ksm-jeremie
+  seed_version: 0.4.1
+  title: Jérémie — dix minutes de liberté
+  description: Lors d’une manifestation mouvementée devant le Parlement de Québec,
+    Jérémie danse furieusement sur les marches. Un policier consulte et imprime les
+    références juridiques pertinentes, puis les lui remet. Après vérification de l’autorité
+    et des conditions d’occupation, il propose une pelouse autorisée. Jérémie lui
+    demande d’annoncer le spectacle. Ils s’entendent sur dix minutes; le policier
+    annonce la prestation et y assiste. Le public applaudit et les vidéos deviennent
+    virales dans la simulation. L’entente ne constitue pas une exception légale ni
+    un permis.
+  visibility: private
+relations: []
+subscriptions: []
+metadata:
+  synthetic: true
+  release_status: candidate
+  personal_data: synthetic_only

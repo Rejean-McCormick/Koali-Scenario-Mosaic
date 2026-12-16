@@ -1,0 +1,35 @@
+{
+  "format": "kristal.discovery/1.0",
+  "state_ref": "urn:kristal:state:ksm-police-ops",
+  "classification": {
+    "arketype_version": "1.6.0",
+    "primary_archetype": "ARK-04",
+    "supporting_archetypes": [
+      "ARK-11",
+      "ARK-14"
+    ],
+    "primary_usage": "PRF-16",
+    "usage_slug": "operations-police",
+    "usage_family": "procedures",
+    "domain": "public-safety",
+    "organization": "single"
+  },
+  "data_layout": {
+    "state_architecture": "kristal.state/9.0",
+    "native_kind": "ksm_scenario_blueprint",
+    "organization": "single",
+    "materialization_profiles": [],
+    "inventory_ref": "derived/reader-inventory.json"
+  },
+  "reader": {
+    "profile": "kristal.reader/conditional-process-v1",
+    "hints_ref": "derived/reader-profile.json"
+  },
+  "size": {
+    "class": "tiny",
+    "tracked_local_bytes": 28373,
+    "completeness": "measured_referenced_local_files"
+  },
+  "source_fingerprint": "sha256:9761950d9da6312464e0cdd49ba39490d737378c38c9b76434024292d38cf68e",
+  "authority": "noncanonical_derived_metadata_not_access_or_publication_authority"
+}

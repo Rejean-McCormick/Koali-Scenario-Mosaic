@@ -1,0 +1,127 @@
+{
+  "schema_version": "orgo.scenario.v1",
+  "scenario": {
+    "id": "ksm-recipes-t2-041",
+    "title": "[DEMO] T2 — Une substitution",
+    "description": "Il manque un ingrédient; puis-je proposer une variante? / Une substitution candidate ne constitue pas une garantie d’allergènes.",
+    "synthetic": true,
+    "epistemic_status": "synthetic_demo_fixture",
+    "correlation_id": "corr.ksm-recipes-t2.041"
+  },
+  "operations": [
+    {
+      "op": "publish_workflow",
+      "ref": "workflow.main",
+      "code": "ksm_recipes_t2_041",
+      "content": {
+        "rules": [
+          {
+            "id": "ksm_recipes_t2_041",
+            "enabled": true,
+            "match": {
+              "source": "API",
+              "type": "ksm_recipes_t2"
+            },
+            "actions": [
+              {
+                "type": "CREATE_CASE",
+                "input": {
+                  "title": "$signal.title",
+                  "description": "$signal.description",
+                  "label": "$signal.label",
+                  "severity": "$signal.severity",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-recipes",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T2",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-recipes-t2"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-recipes/T2] Documenter la variante",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-recipes",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T2",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-recipes-t2",
+                    "step_ref": "ksm-recipes-t2-task-01"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-recipes/T2] Examiner les contraintes de sécurité alimentaire",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-recipes",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T2",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-recipes-t2",
+                    "step_ref": "ksm-recipes-t2-task-02"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "op": "create_signal",
+      "ref": "signal.main",
+      "workflow_ref": "workflow.main",
+      "input": {
+        "source": "api",
+        "external_reference": "ksm-recipes-t2:0.4.1",
+        "type": "ksm_recipes_t2",
+        "category": "request",
+        "severity": "MODERATE",
+        "label": "2.11",
+        "title": "[ksm-recipes/T2] Une substitution",
+        "description": "Il manque un ingrédient; puis-je proposer une variante? / Une substitution candidate ne constitue pas une garantie d’allergènes.",
+        "payload": {
+          "synthetic": true,
+          "epistemic_status": "synthetic_demo_fixture",
+          "world_key": "ksm-recipes",
+          "universe_key": "koali-scenario-mosaic",
+          "checkpoint": "T2",
+          "release": "0.4.1",
+          "review_only": true,
+          "scenario_topic_ref": "ksm-recipes-t2"
+        }
+      }
+    },
+    {
+      "op": "wait_signal",
+      "signal_ref": "signal.main",
+      "timeout_seconds": 30
+    }
+  ]
+}

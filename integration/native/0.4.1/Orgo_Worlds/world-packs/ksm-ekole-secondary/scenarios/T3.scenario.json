@@ -1,0 +1,150 @@
+{
+  "schema_version": "orgo.scenario.v1",
+  "scenario": {
+    "id": "ksm-ekole-secondary-t3-041",
+    "title": "[DEMO] T3 — L’équipe continue",
+    "description": "Nous pouvons avancer sur les capteurs sans terminer sa documentation. / Je peux prendre une tâche urgente, avec mon accord.",
+    "synthetic": true,
+    "epistemic_status": "synthetic_demo_fixture",
+    "correlation_id": "corr.ksm-ekole-secondary-t3.041"
+  },
+  "operations": [
+    {
+      "op": "publish_workflow",
+      "ref": "workflow.main",
+      "code": "ksm_ekole_secondary_t3_041",
+      "content": {
+        "rules": [
+          {
+            "id": "ksm_ekole_secondary_t3_041",
+            "enabled": true,
+            "match": {
+              "source": "API",
+              "type": "ksm_ekole_secondary_t3"
+            },
+            "actions": [
+              {
+                "type": "CREATE_CASE",
+                "input": {
+                  "title": "$signal.title",
+                  "description": "$signal.description",
+                  "label": "$signal.label",
+                  "severity": "$signal.severity",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-ekole-secondary",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T3",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-ekole-secondary-t3"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-ekole-secondary/T3] Identifier les tâches indépendantes",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-ekole-secondary",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T3",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-ekole-secondary-t3",
+                    "step_ref": "ksm-ekole-secondary-t3-task-01"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-ekole-secondary/T3] Proposer une redistribution volontaire",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-ekole-secondary",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T3",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-ekole-secondary-t3",
+                    "step_ref": "ksm-ekole-secondary-t3-task-02"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-ekole-secondary/T3] Conserver les décisions de l’équipe",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-ekole-secondary",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T3",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-ekole-secondary-t3",
+                    "step_ref": "ksm-ekole-secondary-t3-task-03"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "op": "create_signal",
+      "ref": "signal.main",
+      "workflow_ref": "workflow.main",
+      "input": {
+        "source": "api",
+        "external_reference": "ksm-ekole-secondary-t3:0.4.1",
+        "type": "ksm_ekole_secondary_t3",
+        "category": "request",
+        "severity": "MODERATE",
+        "label": "2.11",
+        "title": "[ksm-ekole-secondary/T3] L’équipe continue",
+        "description": "Nous pouvons avancer sur les capteurs sans terminer sa documentation. / Je peux prendre une tâche urgente, avec mon accord.",
+        "payload": {
+          "synthetic": true,
+          "epistemic_status": "synthetic_demo_fixture",
+          "world_key": "ksm-ekole-secondary",
+          "universe_key": "koali-scenario-mosaic",
+          "checkpoint": "T3",
+          "release": "0.4.1",
+          "review_only": true,
+          "scenario_topic_ref": "ksm-ekole-secondary-t3"
+        }
+      }
+    },
+    {
+      "op": "wait_signal",
+      "signal_ref": "signal.main",
+      "timeout_seconds": 30
+    }
+  ]
+}

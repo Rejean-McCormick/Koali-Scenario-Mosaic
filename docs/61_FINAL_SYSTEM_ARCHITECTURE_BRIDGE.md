@@ -1,3 +1,5 @@
+> Editorial update: the 13 Worlds are now the active collection. V2 examples are retained in the archive; the 24 target chains and their qualification status are unchanged.
+
 # Final-system functional architecture — public presentation bridge
 
 **Classification:** `TARGET_DESIGN`, source-aligned public metadata; **not** a claim that the 24 functional chains, 53 repositories or 26 target owner boundaries are deployed.

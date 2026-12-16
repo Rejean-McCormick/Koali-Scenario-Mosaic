@@ -11,11 +11,11 @@
     (() => {
       const languages = navigator.languages?.length ? navigator.languages : [navigator.language || 'en'];
       const locale = languages.some((lang) => String(lang).toLowerCase().startsWith('fr')) ? 'fr' : 'en';
-      location.replace(`/${locale}/uses/`);
+      location.replace(`/${locale}/worlds/`);
     })();
   </script>
 </head>
 <body style="font-family:system-ui;background:#080b11;color:#eef3f9;padding:2rem">
-  <p><a href="/en/uses/">English</a> · <a href="/fr/uses/">Français</a></p>
+  <p><a href="/en/worlds/">English</a> · <a href="/fr/worlds/">Français</a></p>
 </body>
 </html>

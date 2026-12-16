@@ -1,0 +1,375 @@
+{
+  "format": "koali.scenario-mosaic.world/1.0-candidate",
+  "world_key": "ksm-police-ops",
+  "universe_key": "koali-scenario-mosaic",
+  "revision": "0.5.0",
+  "synthetic": true,
+  "visibility": "private",
+  "classification": {
+    "primary_archetype": "ARK-04",
+    "usage_profiles": [
+      "PRF-16"
+    ],
+    "supporting_archetypes": [
+      "ARK-14",
+      "ARK-11"
+    ],
+    "organization": "single",
+    "assembly": "operations-protocoles",
+    "classification_authority": "descriptive_only"
+  },
+  "editorial": {
+    "world_key": "ksm-police-ops",
+    "order": 5,
+    "fr": {
+      "title": "PoliceOps — un policier mieux informé",
+      "story": "Lors d’un contrôle routier simulé, un policier consulte les dispositions et procédures applicables, leurs exceptions et leurs versions. Il explique les droits du citoyen dans une langue qualifiée, imprime les textes pertinents et prépare un rapport à réviser. Une recherche locale reste disponible sans IA générative."
+    },
+    "en": {
+      "title": "PoliceOps — an informed officer",
+      "story": "During a simulated traffic stop, an officer consults applicable rules and procedures, exceptions and versions. The officer explains rights in a qualified language, prints relevant texts and prepares a report for review. Local search remains available without generative AI."
+    },
+    "systems": [
+      "PoliceOps",
+      "Kristal-Law",
+      "Kor",
+      "diK",
+      "SemantiK Architect",
+      "Orgo"
+    ]
+  },
+  "design": {
+    "roles": [
+      "policier",
+      "citoyen",
+      "réviseur"
+    ],
+    "konnaxion": [
+      "information citoyenne publique sans dossier policier",
+      "retours sur clarté"
+    ],
+    "orgo_checkpoints": [
+      "T0 contexte",
+      "T1 recherche sourcée",
+      "T2 vérification de portée",
+      "T3 impression",
+      "T4 rapport révisé"
+    ],
+    "acceptance": [
+      "aucune loi inventée",
+      "langue qualifiée ou interprète",
+      "décision humaine",
+      "mode local et version affichée"
+    ]
+  },
+  "actors": [
+    {
+      "key": "ksm-police-ops-a01",
+      "username": "demo_ksm_police_ops_01",
+      "display_name": "Alex",
+      "email": "demo_ksm_police_ops_01@example.test",
+      "role": "policier",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-police-ops-a02",
+      "username": "demo_ksm_police_ops_02",
+      "display_name": "Lina",
+      "email": "demo_ksm_police_ops_02@example.test",
+      "role": "citoyenne allophone",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-police-ops-a03",
+      "username": "demo_ksm_police_ops_03",
+      "display_name": "Sophie",
+      "email": "demo_ksm_police_ops_03@example.test",
+      "role": "superviseure",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-police-ops-a04",
+      "username": "demo_ksm_police_ops_04",
+      "display_name": "Éric",
+      "email": "demo_ksm_police_ops_04@example.test",
+      "role": "réviseur juridique",
+      "is_ethikos_elite": false
+    }
+  ],
+  "persona_profiles": {
+    "ksm-police-ops-a01": {
+      "persona_type": "simulated_person",
+      "account_type": "human",
+      "is_klone": true,
+      "simulation_eligible": true,
+      "external_referents": {
+        "scenario_actor_ref": "ksm-police-ops-a01"
+      },
+      "knowledge_projection": {
+        "authority": "synthetic_scenario_only"
+      }
+    },
+    "ksm-police-ops-a02": {
+      "persona_type": "simulated_person",
+      "account_type": "human",
+      "is_klone": true,
+      "simulation_eligible": true,
+      "external_referents": {
+        "scenario_actor_ref": "ksm-police-ops-a02"
+      },
+      "knowledge_projection": {
+        "authority": "synthetic_scenario_only"
+      }
+    },
+    "ksm-police-ops-a03": {
+      "persona_type": "simulated_person",
+      "account_type": "human",
+      "is_klone": true,
+      "simulation_eligible": true,
+      "external_referents": {
+        "scenario_actor_ref": "ksm-police-ops-a03"
+      },
+      "knowledge_projection": {
+        "authority": "synthetic_scenario_only"
+      }
+    },
+    "ksm-police-ops-a04": {
+      "persona_type": "simulated_person",
+      "account_type": "human",
+      "is_klone": true,
+      "simulation_eligible": true,
+      "external_referents": {
+        "scenario_actor_ref": "ksm-police-ops-a04"
+      },
+      "knowledge_projection": {
+        "authority": "synthetic_scenario_only"
+      }
+    }
+  },
+  "categories": [
+    {
+      "key": "ksm-police-ops",
+      "name": "PoliceOps — un policier mieux informé",
+      "description": "Récit synthétique à examiner; aucun fait réel."
+    }
+  ],
+  "scenes": [
+    {
+      "checkpoint": "T0",
+      "topic": {
+        "key": "ksm-police-ops-t0",
+        "title": "[DEMO] T0 — Un contrôle routier ordinaire",
+        "description": "Scène fictive : T0 contexte. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-police-ops"
+      },
+      "contributions": [
+        {
+          "key": "ksm-police-ops-t0-a",
+          "topic": "ksm-police-ops-t0",
+          "actor": "ksm-police-ops-a01",
+          "side": "neutral",
+          "content": "Je veux expliquer le motif de l’intervention clairement."
+        },
+        {
+          "key": "ksm-police-ops-t0-b",
+          "topic": "ksm-police-ops-t0",
+          "actor": "ksm-police-ops-a02",
+          "side": "neutral",
+          "content": "Je comprends mal le français; j’aimerais une explication dans ma langue."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-police-ops-t0-task-01",
+          "title": "Identifier les besoins de communication",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-police-ops-t0-task-02",
+          "title": "Consulter le corpus local sans inférence obligatoire",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    },
+    {
+      "checkpoint": "T1",
+      "topic": {
+        "key": "ksm-police-ops-t1",
+        "title": "[DEMO] T1 — Recherche sourcée",
+        "description": "Scène fictive : T1 recherche sourcée. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-police-ops"
+      },
+      "contributions": [
+        {
+          "key": "ksm-police-ops-t1-a",
+          "topic": "ksm-police-ops-t1",
+          "actor": "ksm-police-ops-a04",
+          "side": "neutral",
+          "content": "Une réponse doit citer le texte, sa version et ses conditions."
+        },
+        {
+          "key": "ksm-police-ops-t1-b",
+          "topic": "ksm-police-ops-t1",
+          "actor": "ksm-police-ops-a01",
+          "side": "neutral",
+          "content": "Je veux distinguer ce que j’observe de ce qui reste à vérifier."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-police-ops-t1-task-01",
+          "title": "Identifier la règle et les exceptions candidates",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-police-ops-t1-task-02",
+          "title": "Vérifier la provenance et la version",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    },
+    {
+      "checkpoint": "T2",
+      "topic": {
+        "key": "ksm-police-ops-t2",
+        "title": "[DEMO] T2 — Vérification de portée",
+        "description": "Scène fictive : T2 vérification de portée. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-police-ops"
+      },
+      "contributions": [
+        {
+          "key": "ksm-police-ops-t2-a",
+          "topic": "ksm-police-ops-t2",
+          "actor": "ksm-police-ops-a03",
+          "side": "neutral",
+          "content": "La règle doit être applicable au lieu et aux circonstances."
+        },
+        {
+          "key": "ksm-police-ops-t2-b",
+          "topic": "ksm-police-ops-t2",
+          "actor": "ksm-police-ops-a04",
+          "side": "neutral",
+          "content": "Si une référence n’est pas qualifiée, ne pas l’imprimer comme certitude."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-police-ops-t2-task-01",
+          "title": "Examiner le champ de compétence",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-police-ops-t2-task-02",
+          "title": "Vérifier la traduction ou demander un interprète",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    },
+    {
+      "checkpoint": "T3",
+      "topic": {
+        "key": "ksm-police-ops-t3",
+        "title": "[DEMO] T3 — Un document citoyen",
+        "description": "Scène fictive : T3 impression. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-police-ops"
+      },
+      "contributions": [
+        {
+          "key": "ksm-police-ops-t3-a",
+          "topic": "ksm-police-ops-t3",
+          "actor": "ksm-police-ops-a02",
+          "side": "neutral",
+          "content": "Je souhaite conserver une copie que je peux relire."
+        },
+        {
+          "key": "ksm-police-ops-t3-b",
+          "topic": "ksm-police-ops-t3",
+          "actor": "ksm-police-ops-a01",
+          "side": "neutral",
+          "content": "Je prépare un document informatif, distinct d’un constat."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-police-ops-t3-task-01",
+          "title": "Composer un document à partir des extraits vérifiés",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-police-ops-t3-task-02",
+          "title": "Soumettre la version au contrôle humain",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    },
+    {
+      "checkpoint": "T4",
+      "topic": {
+        "key": "ksm-police-ops-t4",
+        "title": "[DEMO] T4 — Rapport révisé",
+        "description": "Scène fictive : T4 rapport révisé. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-police-ops"
+      },
+      "contributions": [
+        {
+          "key": "ksm-police-ops-t4-a",
+          "topic": "ksm-police-ops-t4",
+          "actor": "ksm-police-ops-a03",
+          "side": "neutral",
+          "content": "Le rapport doit séparer les faits et les qualifications."
+        },
+        {
+          "key": "ksm-police-ops-t4-b",
+          "topic": "ksm-police-ops-t4",
+          "actor": "ksm-police-ops-a02",
+          "side": "neutral",
+          "content": "Je veux savoir comment demander une rectification."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-police-ops-t4-task-01",
+          "title": "Préparer le rapport et les références",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-police-ops-t4-task-02",
+          "title": "Examiner les voies de recours applicables",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    }
+  ],
+  "knowledge_links": [
+    {
+      "slug": "policeops",
+      "title": "PoliceOps",
+      "state_ref": "urn:kristal:state:policeops",
+      "state_logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:46b7848a7c82b0a98f735fe993dcfab545d50f47ce44f1c8bc5ab2875f9f3ca1"
+      },
+      "surface_digest": "sha256:8db7b84ed167f0acd246612d78bcdd53fded7e914e7318dd869c88087f186c0b",
+      "usage": "context_reference_only_not_evidence_of_scenario_or_authority"
+    }
+  ],
+  "knowledge_gaps": [
+    "Exact current legal rules and jurisdiction not established by this association."
+  ],
+  "execution_policy": "independent review checkpoints; no automatic runtime assignment, publication or authority"
+}

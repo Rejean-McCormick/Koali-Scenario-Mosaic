@@ -1,0 +1,31 @@
+{
+  "schema_version": "9.0",
+  "artifact_type": "kristal_state_snapshot",
+  "state_ref": "urn:kristal:state:ksm-credentials",
+  "logical_commitment": {
+    "profile": "kristal.state-commitment/jcs-sha256-v1",
+    "digest": "sha256:3223ef82d6f2b35455c0955ef8fa2b5b2ac0515a36ac6836aa1faefe69d1437d"
+  },
+  "members": [
+    {
+      "artifact_id": "urn:kristal:state:ksm-credentials:scenario",
+      "logical_contract": {
+        "id": "koali.scenario-mosaic.world",
+        "version": "1.0-candidate"
+      },
+      "logical_commitment": {
+        "profile": "kristal.logical/jcs-sha256-v1",
+        "digest": "sha256:ab13aec18e8ee0e37b09fef1c53947238a9bb7836f4b1e4372b1c7c21e293347"
+      }
+    }
+  ],
+  "references": [],
+  "parents": [],
+  "scope": {
+    "universe": "koali-scenario-mosaic",
+    "revision": "0.5.0",
+    "synthetic": true,
+    "visibility": "private",
+    "world": "ksm-credentials"
+  }
+}

@@ -3,7 +3,7 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
 const scenarioText=defineCollection({
-  loader:glob({pattern:'**/SCN-*.md',base:'./src/content/scenarios',generateId:({entry})=>entry.replace(/\.md$/,'')}),
+  loader:glob({pattern:'**/SCN-*.md',base:'./src/content/archive/scenarios-v2',generateId:({entry})=>entry.replace(/\.md$/,'')}),
   schema:z.object({
     id:z.string().regex(/^SCN-\d{3}$/),title:z.string(),locale:z.enum(['en','fr']),
     problem_family:z.string(),problem_family_label:z.string(),scenario_type:z.string(),hook:z.string(),

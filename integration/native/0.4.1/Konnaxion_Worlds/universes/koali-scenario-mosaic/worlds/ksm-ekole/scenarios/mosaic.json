@@ -1,0 +1,249 @@
+{
+  "schema_version": "ethikos-demo-scenario/v3",
+  "scenario_key": "ksm-ekole",
+  "scenario_title": "École primaire — une enfance sans exclusion",
+  "mode": "replace_scenario",
+  "metadata": {
+    "description": "Émile, à mobilité réduite, retrouve sa classe dans un espace Roblox supervisé. Les activités issues des Kristals du programme primaire se réalisent en classe ou à distance. Les élèves collaborent selon leurs intérêts et leurs aptitudes, sans être enfermés dans un profil. Ils peuvent revoir une explication et la mettre sur pause. Les enseignants accompagnent les enfants et valident leurs acquis; Orgo distribue les missions et enregistre les réussites.",
+    "language": "fr",
+    "world_key": "ksm-ekole",
+    "universe_key": "koali-scenario-mosaic",
+    "simulation": true,
+    "simulation_only": true,
+    "persona_contract": "kx-world-personas/v1",
+    "persona_projection": {
+      "mode": "identity_binding_only",
+      "epistemic_authority": "external"
+    },
+    "actor_profiles": {
+      "ksm-ekole-a01": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-ekole-a01"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-ekole-a02": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-ekole-a02"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-ekole-a03": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-ekole-a03"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-ekole-a04": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-ekole-a04"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-ekole-a05": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-ekole-a05"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      }
+    },
+    "checkpoint_policy": "Static narrative review; not runtime state or attestations."
+  },
+  "actors": [
+    {
+      "key": "ksm-ekole-a01",
+      "username": "demo_ksm_ekole_01",
+      "display_name": "Émile",
+      "email": "demo_ksm_ekole_01@example.test",
+      "role": "élève fictif",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-ekole-a02",
+      "username": "demo_ksm_ekole_02",
+      "display_name": "Amira",
+      "email": "demo_ksm_ekole_02@example.test",
+      "role": "élève fictive",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-ekole-a03",
+      "username": "demo_ksm_ekole_03",
+      "display_name": "Julie",
+      "email": "demo_ksm_ekole_03@example.test",
+      "role": "enseignante",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-ekole-a04",
+      "username": "demo_ksm_ekole_04",
+      "display_name": "Sophie",
+      "email": "demo_ksm_ekole_04@example.test",
+      "role": "parent fictif",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-ekole-a05",
+      "username": "demo_ksm_ekole_05",
+      "display_name": "Hugo",
+      "email": "demo_ksm_ekole_05@example.test",
+      "role": "animateur",
+      "is_ethikos_elite": false
+    }
+  ],
+  "categories": [
+    {
+      "key": "ksm-ekole",
+      "name": "École primaire — une enfance sans exclusion",
+      "description": "Récit synthétique à examiner; aucun fait réel."
+    }
+  ],
+  "topics": [
+    {
+      "key": "ksm-ekole-t0",
+      "title": "[DEMO] T0 — Une activité pour tous",
+      "description": "Scène fictive : T0 activité accessible. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-ekole"
+    },
+    {
+      "key": "ksm-ekole-t1",
+      "title": "[DEMO] T1 — Une ville virtuelle",
+      "description": "Scène fictive : T1 mission virtuelle. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-ekole"
+    },
+    {
+      "key": "ksm-ekole-t2",
+      "title": "[DEMO] T2 — Une journée manquée",
+      "description": "Scène fictive : T2 absence ou obstacle. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-ekole"
+    },
+    {
+      "key": "ksm-ekole-t3",
+      "title": "[DEMO] T3 — Reprendre sans perdre le fil",
+      "description": "Scène fictive : T3 reprise. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-ekole"
+    },
+    {
+      "key": "ksm-ekole-t4",
+      "title": "[DEMO] T4 — Une réussite reconnue",
+      "description": "Scène fictive : T4 validation pédagogique. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-ekole"
+    }
+  ],
+  "stances": [],
+  "arguments": [
+    {
+      "key": "ksm-ekole-t0-a",
+      "topic": "ksm-ekole-t0",
+      "actor": "ksm-ekole-a03",
+      "side": "neutral",
+      "content": "Le cours peut être mis sur pause et repris; je suis disponible pour aider les enfants."
+    },
+    {
+      "key": "ksm-ekole-t0-b",
+      "topic": "ksm-ekole-t0",
+      "actor": "ksm-ekole-a04",
+      "side": "neutral",
+      "content": "Émile doit pouvoir participer sans avoir à expliquer sa situation médicale."
+    },
+    {
+      "key": "ksm-ekole-t1-a",
+      "topic": "ksm-ekole-t1",
+      "actor": "ksm-ekole-a01",
+      "side": "neutral",
+      "content": "Je peux rejoindre mes camarades dans Roblox et concevoir des passages accessibles."
+    },
+    {
+      "key": "ksm-ekole-t1-b",
+      "topic": "ksm-ekole-t1",
+      "actor": "ksm-ekole-a02",
+      "side": "neutral",
+      "content": "Je veux dessiner les bâtiments et expliquer mes choix."
+    },
+    {
+      "key": "ksm-ekole-t2-a",
+      "topic": "ksm-ekole-t2",
+      "actor": "ksm-ekole-a04",
+      "side": "neutral",
+      "content": "Émile ne pourra pas être présent aujourd’hui."
+    },
+    {
+      "key": "ksm-ekole-t2-b",
+      "topic": "ksm-ekole-t2",
+      "actor": "ksm-ekole-a03",
+      "side": "neutral",
+      "content": "Gardons ses acquis et rendons le projet accessible à son retour."
+    },
+    {
+      "key": "ksm-ekole-t3-a",
+      "topic": "ksm-ekole-t3",
+      "actor": "ksm-ekole-a01",
+      "side": "neutral",
+      "content": "Je voudrais voir ce que les autres ont fait et reprendre mon travail."
+    },
+    {
+      "key": "ksm-ekole-t3-b",
+      "topic": "ksm-ekole-t3",
+      "actor": "ksm-ekole-a05",
+      "side": "neutral",
+      "content": "Un résumé et une alternative hors plateforme doivent être disponibles."
+    },
+    {
+      "key": "ksm-ekole-t4-a",
+      "topic": "ksm-ekole-t4",
+      "actor": "ksm-ekole-a03",
+      "side": "neutral",
+      "content": "Le plan d’accessibilité mérite un retour pédagogique, pas un score social."
+    },
+    {
+      "key": "ksm-ekole-t4-b",
+      "topic": "ksm-ekole-t4",
+      "actor": "ksm-ekole-a02",
+      "side": "neutral",
+      "content": "Notre projet est meilleur grâce aux idées de chacun."
+    }
+  ],
+  "argument_sources": [],
+  "consultations": [],
+  "consultation_votes": [],
+  "impact_items": [],
+  "ekoh_profiles": [],
+  "consultation_relevance": [],
+  "topic_relevance": [],
+  "reading_exclusions": []
+}

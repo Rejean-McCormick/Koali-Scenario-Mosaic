@@ -1,0 +1,32 @@
+{
+  "schema_version": "9.0",
+  "artifact_type": "kristal_materialization_manifest",
+  "materialization_id": "urn:kristal:materialization:ksm-jeremie:urn-kristal-state-ksm-jeremie-scenario-ac6681cee6",
+  "source": {
+    "artifact_id": "urn:kristal:state:ksm-jeremie:scenario",
+    "logical_contract": {
+      "id": "koali.scenario-mosaic.world",
+      "version": "1.0-candidate"
+    },
+    "logical_commitment": {
+      "profile": "kristal.logical/jcs-sha256-v1",
+      "digest": "sha256:e5b3c57c6d743d0d974e1394bfd7f3bffd4fcdbe53de716f2c23b79892fb8413"
+    }
+  },
+  "profile": "kristal.materialization/inline-json/1",
+  "segments": [
+    {
+      "segment_key": "all",
+      "record_count": 1,
+      "blob": {
+        "media_type": "application/vnd.kristal.logical-artifact+json",
+        "digest": "sha256:5ab8ccf1faff1657746aaceea604e7c70f9b6017b79efe29c2a2d9f3ed26b2cf",
+        "size": 18948
+      }
+    }
+  ],
+  "reconstructability": {
+    "lossless": true,
+    "profile": "koali.scenario-mosaic.world/1.0-candidate"
+  }
+}

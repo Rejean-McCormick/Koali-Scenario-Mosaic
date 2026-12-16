@@ -1,0 +1,21 @@
+world_contract: kx-world-pack/v1
+world_key: ksm-math-atlas
+title: Kristal Math — du jeune autodidacte à l’Université Laval
+description: Un jeune travaille seul sur une idée mathématique originale, publie un
+  raisonnement versionné et enrichit ses échanges avec l’IA à partir de Kristals.
+  Des personnes discernent sa valeur tôt. Son professeur de mathématiques examine
+  la démonstration, puis le département et des spécialistes poursuivent la revue.
+  Dans ce scénario fictif, des chercheurs de l’Université Laval reconnaissent une
+  contribution dans un périmètre explicite. L’attribution initiale, les objections,
+  les améliorations et le crédit des soutiens précoces corroborés demeurent visibles.
+pack_version: 0.4.1
+requires:
+  ethikos_scenario_schema: ethikos-demo-scenario/v3
+  host_contracts:
+  - kx-world-personas/v1
+scenarios:
+- scenarios/mosaic.json
+metadata:
+  language: fr
+  synthetic: true
+  release_status: candidate

@@ -1,0 +1,51 @@
+/* World dashboard: original Scenario Mosaic skin and interaction, with six
+   thematic territories and only the descriptive facets supported by the data. */
+.world-mosaic .family-public,.world-mosaic .family-health,.world-mosaic .family-daily{--cell:var(--territory-tone-a)}
+.world-mosaic .family-education,.world-mosaic .family-contribution,.world-mosaic .family-knowledge{--cell:var(--territory-tone-b)}
+.world-mosaic .preview-profile[data-family="public"],.world-mosaic .preview-profile[data-family="health"],.world-mosaic .preview-profile[data-family="daily"]{--a:var(--territory-tone-a)}
+.world-mosaic .preview-profile[data-family="education"],.world-mosaic .preview-profile[data-family="contribution"],.world-mosaic .preview-profile[data-family="knowledge"]{--a:var(--territory-tone-b)}
+.world-mosaic .mosaic-cell .world-cell-label{fill:#dce5ef;font-size:14px;font-weight:650;pointer-events:none}
+.world-mosaic .mosaic-cell.is-active .world-cell-label,.world-mosaic .mosaic-cell:focus-visible .world-cell-label{fill:white}
+.world-mosaic .mosaic-cell:focus-visible polygon{stroke:white;stroke-width:2}
+.world-mosaic .territory-label{font-size:clamp(.84rem,1.14vw,1.06rem);opacity:.72}
+.world-mosaic .mosaic-canvas[data-active-territory="public"] [data-territory-id="public"],
+.world-mosaic .mosaic-canvas[data-active-territory="education"] [data-territory-id="education"],
+.world-mosaic .mosaic-canvas[data-active-territory="health"] [data-territory-id="health"],
+.world-mosaic .mosaic-canvas[data-active-territory="contribution"] [data-territory-id="contribution"],
+.world-mosaic .mosaic-canvas[data-active-territory="daily"] [data-territory-id="daily"],
+.world-mosaic .mosaic-canvas[data-active-territory="knowledge"] [data-territory-id="knowledge"]{opacity:1}
+.world-mosaic .preview-copy{display:flex;flex-direction:column;gap:.42rem}
+.world-mosaic .preview-summary{flex:0 0 auto}
+.world-mosaic .preview-metrics-row{grid-template-columns:minmax(88px,.65fr) minmax(0,2fr);flex:0 0 auto;margin:0}
+.world-mosaic .preview-metric:last-child{justify-content:center}
+.world-mosaic .preview-metric:last-child strong{white-space:normal}
+.world-mosaic .preview-koali{flex:1 1 auto;min-height:0;overflow:auto;margin:0}
+.world-mosaic .preview-koali p{display:block;-webkit-line-clamp:unset;overflow:visible}
+.world-mosaic .world-full-link{display:inline-flex;align-self:flex-start;flex:0 0 auto;margin-top:0;font-weight:700;color:#a5dcd2}
+.world-mosaic .world-full-link[hidden]{display:none}
+.world-mosaic .preview-profile{display:flex;flex-direction:column;min-height:0}
+.world-mosaic .profile-systems{flex:1 1 0;min-height:0;overflow:hidden}
+.world-mosaic .system-route-list{height:100%;max-height:100%;overflow:auto;overscroll-behavior:contain;padding-right:4px;scrollbar-width:thin}
+.world-mosaic .system-route{flex:0 0 auto}
+.world-mosaic .system-route small{min-height:0}
+.world-mosaic .world-status,.world-mosaic .world-no-results{text-align:center;color:var(--ui-text-muted);font-size:.75rem;margin:.35rem 0}
+.world-mosaic .mosaic-controls{flex-wrap:wrap}
+.world-mosaic .mosaic-canvas{height:clamp(250px,34vh,330px);max-width:100%;aspect-ratio:1000/340}
+@container scenario-layout (min-width:1120px){
+  .world-mosaic .scenario-preview{height:350px;min-height:350px;max-height:350px}
+  .world-mosaic .preview-profile .system-route-list{display:grid;grid-template-columns:1fr;align-content:start}
+}
+@container scenario-layout (min-width:721px) and (max-width:1119px){
+  .world-mosaic .scenario-preview{height:490px;min-height:490px;max-height:490px}
+  .world-mosaic .preview-profile .system-route-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-content:start}
+}
+@media(max-width:900px){.world-mosaic .mosaic-canvas{height:270px;max-width:none;min-width:795px}.world-mosaic .mosaic-scroll{overflow-x:auto;justify-content:flex-start}}
+@media(max-width:720px){
+  .world-mosaic .scenario-preview{height:auto;min-height:0;max-height:none}
+  .world-mosaic .profile-systems,.world-mosaic .system-route-list{height:auto;max-height:none;overflow:visible}
+  .world-mosaic .preview-koali{overflow:visible}
+  .world-mosaic .mosaic-canvas{height:270px;min-width:795px}
+}
+.world-mosaic.has-no-results .scenario-preview{opacity:.3}
+.world-mosaic .mosaic-canvas{width:min(100%,970px);height:auto;aspect-ratio:1000/340}
+@media(max-width:900px){.world-mosaic .mosaic-canvas{width:795px;height:auto;min-width:795px;max-width:none}}

@@ -57,7 +57,7 @@ const steps=[1,2,3,4];
     </div>
     <div class="preview-mechanisms" data-preview-mechanisms>{selected?mechanisms.slice(0,4).map((m:string)=><span>{m}</span>):null}</div>
     <div class="preview-koali" data-preview-koali-wrap hidden={!selected}><span>{s.koaliResponse}</span><p data-preview-koali>{selected?portal!.koaliHelp:''}</p></div>
-    {selected?<a class="preview-cta" href={`/${locale}/uses/`}>← {s.detailBack}</a>:<a class="preview-cta touch-full-link" data-preview-link hidden>{s.openExample}<span aria-hidden="true"> →</span></a>}
+    {selected?<a class="preview-cta" href={`/${locale}/archive/`}>← {s.detailBack}</a>:<a class="preview-cta touch-full-link" data-preview-link hidden>{s.openExample}<span aria-hidden="true"> →</span></a>}
   </div>
   <aside class="preview-profile" data-preview-profile data-family={selected?data.problem_family:undefined}>
     <div class="profile-heading"><span class="profile-title">{s.insideKoali}</span><span class="profile-section-label">{s.systemPath}</span></div>

@@ -1,0 +1,164 @@
+{
+  "version": "0.4.1",
+  "status": "native_schema_and_plan_pass_not_runtime",
+  "worlds": [
+    {
+      "world": "ksm-roadworks",
+      "actors": 5,
+      "topics": 6,
+      "arguments": 12,
+      "orgo_tasks_planned": 18,
+      "checkpoints": 6,
+      "kx_schema": "PASS",
+      "orgo_validate_plan": "PASS",
+      "orgo_worlds_bridge": "PASS"
+    },
+    {
+      "world": "ksm-ekole",
+      "actors": 5,
+      "topics": 5,
+      "arguments": 10,
+      "orgo_tasks_planned": 10,
+      "checkpoints": 5,
+      "kx_schema": "PASS",
+      "orgo_validate_plan": "PASS",
+      "orgo_worlds_bridge": "PASS"
+    },
+    {
+      "world": "ksm-ekole-secondary",
+      "actors": 5,
+      "topics": 6,
+      "arguments": 12,
+      "orgo_tasks_planned": 15,
+      "checkpoints": 6,
+      "kx_schema": "PASS",
+      "orgo_validate_plan": "PASS",
+      "orgo_worlds_bridge": "PASS"
+    },
+    {
+      "world": "ksm-university",
+      "actors": 5,
+      "topics": 5,
+      "arguments": 10,
+      "orgo_tasks_planned": 12,
+      "checkpoints": 5,
+      "kx_schema": "PASS",
+      "orgo_validate_plan": "PASS",
+      "orgo_worlds_bridge": "PASS"
+    },
+    {
+      "world": "ksm-police-ops",
+      "actors": 4,
+      "topics": 5,
+      "arguments": 10,
+      "orgo_tasks_planned": 10,
+      "checkpoints": 5,
+      "kx_schema": "PASS",
+      "orgo_validate_plan": "PASS",
+      "orgo_worlds_bridge": "PASS"
+    },
+    {
+      "world": "ksm-hospital-ops",
+      "actors": 5,
+      "topics": 6,
+      "arguments": 12,
+      "orgo_tasks_planned": 13,
+      "checkpoints": 6,
+      "kx_schema": "PASS",
+      "orgo_validate_plan": "PASS",
+      "orgo_worlds_bridge": "PASS"
+    },
+    {
+      "world": "ksm-health-continuity",
+      "actors": 4,
+      "topics": 5,
+      "arguments": 10,
+      "orgo_tasks_planned": 10,
+      "checkpoints": 5,
+      "kx_schema": "PASS",
+      "orgo_validate_plan": "PASS",
+      "orgo_worlds_bridge": "PASS"
+    },
+    {
+      "world": "ksm-credentials",
+      "actors": 4,
+      "topics": 5,
+      "arguments": 10,
+      "orgo_tasks_planned": 10,
+      "checkpoints": 5,
+      "kx_schema": "PASS",
+      "orgo_validate_plan": "PASS",
+      "orgo_worlds_bridge": "PASS"
+    },
+    {
+      "world": "ksm-vehicle-diagnostics",
+      "actors": 3,
+      "topics": 5,
+      "arguments": 10,
+      "orgo_tasks_planned": 10,
+      "checkpoints": 5,
+      "kx_schema": "PASS",
+      "orgo_validate_plan": "PASS",
+      "orgo_worlds_bridge": "PASS"
+    },
+    {
+      "world": "ksm-recipes",
+      "actors": 3,
+      "topics": 5,
+      "arguments": 10,
+      "orgo_tasks_planned": 10,
+      "checkpoints": 5,
+      "kx_schema": "PASS",
+      "orgo_validate_plan": "PASS",
+      "orgo_worlds_bridge": "PASS"
+    },
+    {
+      "world": "ksm-math-atlas",
+      "actors": 6,
+      "topics": 6,
+      "arguments": 12,
+      "orgo_tasks_planned": 13,
+      "checkpoints": 6,
+      "kx_schema": "PASS",
+      "orgo_validate_plan": "PASS",
+      "orgo_worlds_bridge": "PASS"
+    },
+    {
+      "world": "ksm-news-evidence",
+      "actors": 4,
+      "topics": 5,
+      "arguments": 10,
+      "orgo_tasks_planned": 10,
+      "checkpoints": 5,
+      "kx_schema": "PASS",
+      "orgo_validate_plan": "PASS",
+      "orgo_worlds_bridge": "PASS"
+    },
+    {
+      "world": "ksm-jeremie",
+      "actors": 5,
+      "topics": 6,
+      "arguments": 12,
+      "orgo_tasks_planned": 12,
+      "checkpoints": 6,
+      "kx_schema": "PASS",
+      "orgo_validate_plan": "PASS",
+      "orgo_worlds_bridge": "PASS"
+    }
+  ],
+  "totals": {
+    "worlds": 13,
+    "actors": 58,
+    "topics": 70,
+    "arguments": 140,
+    "orgo_tasks_planned": 153,
+    "checkpoints": 70
+  },
+  "limitations": [
+    "No Django/PostgreSQL runtime in sandbox; no DB writes",
+    "Orgo API and worker not contacted; actual execution not verified",
+    "EkoH scores and live attestations not injected; no native assignment engine qualification",
+    "Child personas are fictional and adult-supervised review only; no live accounts or Roblox connection",
+    "No legal applicability, clinical, linguistic, scientific or partner certification claimed"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "format": "orgo.world.pack.v1",
+  "world": {
+    "key": "ksm-roadworks",
+    "title": "Le chantier routier adaptatif",
+    "description": "Rue des Érables : les équipes se relaient. Dans Kor, les travailleurs voient les tâches compatibles avec leurs compétences, leur disponibilité et leurs contraintes fonctionnelles. Ils acceptent, refusent ou signalent une anomalie. Orgo réorganise les tâches selon la météo, le trafic, les équipements et les dépendances. Les rues ne sont fermées que lorsque les travaux et les autorisations le nécessitent. Les contrôles de qualité conditionnent la réouverture.",
+    "synthetic": true,
+    "release": "0.4.1"
+  },
+  "target": {
+    "product": "Orgo",
+    "injector_schema": "orgo.scenario.v1",
+    "default_api_url": "http://127.0.0.1:4000/api/v3",
+    "organization_key": null,
+    "write_boundary": "Orgo/tools/scenario-injector only"
+  },
+  "checkpoint_order": [
+    "T0",
+    "T1",
+    "T2",
+    "T3",
+    "T4",
+    "T5"
+  ],
+  "checkpoints": {
+    "T0": {
+      "scenario": "scenarios/T0.scenario.json",
+      "mutates_orgo": true,
+      "status": "synthetic_review_only"
+    },
+    "T1": {
+      "scenario": "scenarios/T1.scenario.json",
+      "mutates_orgo": true,
+      "status": "synthetic_review_only"
+    },
+    "T2": {
+      "scenario": "scenarios/T2.scenario.json",
+      "mutates_orgo": true,
+      "status": "synthetic_review_only"
+    },
+    "T3": {
+      "scenario": "scenarios/T3.scenario.json",
+      "mutates_orgo": true,
+      "status": "synthetic_review_only"
+    },
+    "T4": {
+      "scenario": "scenarios/T4.scenario.json",
+      "mutates_orgo": true,
+      "status": "synthetic_review_only"
+    },
+    "T5": {
+      "scenario": "scenarios/T5.scenario.json",
+      "mutates_orgo": true,
+      "status": "synthetic_review_only"
+    }
+  },
+  "invariants": [
+    "Synthetic review tasks only; no assignment to real people or minors",
+    "Each checkpoint is an independent case; sequencing is manual and not enforced by the injector",
+    "No authority, credential, clinical action or external notification implied by completion",
+    "Dedicated sandbox organization required before runtime injection"
+  ]
+}

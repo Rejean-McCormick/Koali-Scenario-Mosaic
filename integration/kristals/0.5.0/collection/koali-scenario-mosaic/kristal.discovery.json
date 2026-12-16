@@ -1,0 +1,27 @@
+{
+  "format": "kristal.discovery/1.0",
+  "state_ref": "urn:kristal:state:koali-scenario-mosaic",
+  "classification": {
+    "primary_archetype": "ARK-02",
+    "arketype_version": "1.6.0",
+    "organization": "federation"
+  },
+  "data_layout": {
+    "state_architecture": "kristal.state/9.0",
+    "native_kind": "ksm_scenario_collection",
+    "organization": "federation",
+    "materialization_profiles": [],
+    "inventory_ref": "derived/reader-inventory.json"
+  },
+  "reader": {
+    "profile": "kristal.reader/federated-resolution-v1",
+    "hints_ref": "derived/reader-profile.json"
+  },
+  "size": {
+    "class": "tiny",
+    "tracked_local_bytes": 13598,
+    "completeness": "measured_referenced_local_files"
+  },
+  "source_fingerprint": "sha256:92601483a8dcbfbb1713003ed5d3062c4a4ec91b32214764b8b814632c7efcc3",
+  "authority": "noncanonical_derived_metadata_not_access_or_publication_authority"
+}

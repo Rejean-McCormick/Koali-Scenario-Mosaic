@@ -1,0 +1,36 @@
+{
+  "format": "kristal.discovery/1.0",
+  "state_ref": "urn:kristal:state:ksm-credentials",
+  "classification": {
+    "arketype_version": "1.6.0",
+    "primary_archetype": "ARK-19",
+    "supporting_archetypes": [
+      "ARK-17",
+      "ARK-16",
+      "ARK-11"
+    ],
+    "primary_usage": "PRF-24",
+    "usage_slug": "kristal-ekoh",
+    "usage_family": "evidence",
+    "domain": "workplace",
+    "organization": "single"
+  },
+  "data_layout": {
+    "state_architecture": "kristal.state/9.0",
+    "native_kind": "ksm_scenario_blueprint",
+    "organization": "single",
+    "materialization_profiles": [],
+    "inventory_ref": "derived/reader-inventory.json"
+  },
+  "reader": {
+    "profile": "kristal.reader/generic-v1",
+    "hints_ref": "derived/reader-profile.json"
+  },
+  "size": {
+    "class": "tiny",
+    "tracked_local_bytes": 27427,
+    "completeness": "measured_referenced_local_files"
+  },
+  "source_fingerprint": "sha256:1a069c7ffab8ca71a734bb0f926b366e6d77b39fe03ea0a67077749a6ed100dc",
+  "authority": "noncanonical_derived_metadata_not_access_or_publication_authority"
+}

@@ -1,0 +1,40 @@
+{
+  "files": {
+    "src/data/world-mosaic-presentation.v1.json": {
+      "before": null,
+      "after": "1732931d9b29709754f455623d864d2c500002496ad35bab7e9feff0908c90d0"
+    },
+    "src/lib/world-mosaic.mjs": {
+      "before": null,
+      "after": "89020657be101a1b52d451bd52ff976bccc8993f8f5f25500a2c4003b8a69736"
+    },
+    "src/components/WorldMosaic.astro": {
+      "before": null,
+      "after": "c0fd756a9472cc684d5ddddf598c4ccce62432a25247cb44e24b5c245e799bd9"
+    },
+    "src/pages/[lang]/worlds/index.astro": {
+      "before": "9e4184b45701674bede6b748d6cdb5c5ef4b935a76f085b5ffe46e57a8c7bfb3",
+      "after": "f31fb09747783909ae2a11b4121bf272bd4f3636cd18c3ba347d070a3f8a1861"
+    },
+    "src/styles/world-mosaic.css": {
+      "before": null,
+      "after": "da838df14c0737795e772a54caeae1b1e4a59472c62fcc6bcad40db84271dfd9"
+    },
+    "src/scripts/mosaic.ts": {
+      "before": "8b5f02806e92b82ba55fe93023034f8c526e7ba1d83a1d34664a66e106a39475",
+      "after": "cd71a1bf0a7dcb9f00373eee810d2d20be979885e7d54864291b7138aaba2e2a"
+    },
+    "scripts/worlds_preview.py": {
+      "before": "da0f399c733b3f10f3ae2532bc0d9ed52ceacc7984487aa8229efc15d73a5522",
+      "after": "99dcfdfc4e94939082321c197d1f165c8f6bb60286ea248fb4776defc567e3eb"
+    },
+    "scripts/validate-world-dashboard.mjs": {
+      "before": null,
+      "after": "a040ca20c2df99205ea49c40528cab58d40f5b6e3d1b5252e358a7cc38ce30a2"
+    },
+    "scripts/test-dashboard-interactions.mjs": {
+      "before": null,
+      "after": "9fa048c9bd271fd55f777b048f6a90b6d6f53121c77d4f3c5270e5952317424e"
+    }
+  }
+}

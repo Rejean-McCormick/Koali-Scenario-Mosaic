@@ -1,0 +1,424 @@
+{
+  "schema_version": "9.0",
+  "artifact_type": "kristal_logical_artifact",
+  "artifact_id": "urn:kristal:state:ksm-ekole:scenario",
+  "logical_contract": {
+    "id": "koali.scenario-mosaic.world",
+    "version": "1.0-candidate"
+  },
+  "payload": {
+    "format": "koali.scenario-mosaic.world/1.0-candidate",
+    "world_key": "ksm-ekole",
+    "universe_key": "koali-scenario-mosaic",
+    "revision": "0.5.0",
+    "synthetic": true,
+    "visibility": "private",
+    "classification": {
+      "primary_archetype": "ARK-15",
+      "usage_profiles": [
+        "PRF-22"
+      ],
+      "supporting_archetypes": [
+        "ARK-14",
+        "ARK-10",
+        "ARK-01",
+        "ARK-13",
+        "ARK-09",
+        "ARK-11"
+      ],
+      "organization": "hybrid",
+      "assembly": "situation-pedagogique-orchestrable",
+      "classification_authority": "descriptive_only"
+    },
+    "editorial": {
+      "world_key": "ksm-ekole",
+      "order": 2,
+      "fr": {
+        "title": "École primaire — une enfance sans exclusion",
+        "story": "Émile, à mobilité réduite, retrouve sa classe dans un espace Roblox supervisé. Les activités issues des Kristals du programme primaire se réalisent en classe ou à distance. Les élèves collaborent selon leurs intérêts et leurs aptitudes, sans être enfermés dans un profil. Ils peuvent revoir une explication et la mettre sur pause. Les enseignants accompagnent les enfants et valident leurs acquis; Orgo distribue les missions et enregistre les réussites."
+      },
+      "en": {
+        "title": "Primary school — everyone can participate",
+        "story": "Émile, a child with limited mobility, joins classmates in a supervised Roblox environment. Activities drawn from primary curriculum Kristals can be completed in class or remotely. Children collaborate around interests and abilities without being locked into profiles. Explanations can be paused and replayed. Teachers mentor and assess learning; Orgo distributes missions and records accomplishments."
+      },
+      "systems": [
+        "Ékole",
+        "Ékole Québec",
+        "Akor",
+        "Kristal",
+        "Orgo",
+        "Kor",
+        "Roblox"
+      ]
+    },
+    "design": {
+      "roles": [
+        "élève",
+        "enseignant",
+        "parent autorisé",
+        "animateur"
+      ],
+      "konnaxion": [
+        "équipes pédagogiques supervisées",
+        "productions attribuées",
+        "observations privées"
+      ],
+      "orgo_checkpoints": [
+        "T0 activité accessible",
+        "T1 mission virtuelle",
+        "T2 absence ou obstacle",
+        "T3 reprise",
+        "T4 validation pédagogique"
+      ],
+      "acceptance": [
+        "alternative accessible sans Roblox",
+        "modération et confidentialité des mineurs",
+        "aucune pénalité automatique liée au handicap",
+        "validation humaine des acquis"
+      ]
+    },
+    "actors": [
+      {
+        "key": "ksm-ekole-a01",
+        "username": "demo_ksm_ekole_01",
+        "display_name": "Émile",
+        "email": "demo_ksm_ekole_01@example.test",
+        "role": "élève fictif",
+        "is_ethikos_elite": false
+      },
+      {
+        "key": "ksm-ekole-a02",
+        "username": "demo_ksm_ekole_02",
+        "display_name": "Amira",
+        "email": "demo_ksm_ekole_02@example.test",
+        "role": "élève fictive",
+        "is_ethikos_elite": false
+      },
+      {
+        "key": "ksm-ekole-a03",
+        "username": "demo_ksm_ekole_03",
+        "display_name": "Julie",
+        "email": "demo_ksm_ekole_03@example.test",
+        "role": "enseignante",
+        "is_ethikos_elite": false
+      },
+      {
+        "key": "ksm-ekole-a04",
+        "username": "demo_ksm_ekole_04",
+        "display_name": "Sophie",
+        "email": "demo_ksm_ekole_04@example.test",
+        "role": "parent fictif",
+        "is_ethikos_elite": false
+      },
+      {
+        "key": "ksm-ekole-a05",
+        "username": "demo_ksm_ekole_05",
+        "display_name": "Hugo",
+        "email": "demo_ksm_ekole_05@example.test",
+        "role": "animateur",
+        "is_ethikos_elite": false
+      }
+    ],
+    "persona_profiles": {
+      "ksm-ekole-a01": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-ekole-a01"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-ekole-a02": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-ekole-a02"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-ekole-a03": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-ekole-a03"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-ekole-a04": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-ekole-a04"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-ekole-a05": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-ekole-a05"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      }
+    },
+    "categories": [
+      {
+        "key": "ksm-ekole",
+        "name": "École primaire — une enfance sans exclusion",
+        "description": "Récit synthétique à examiner; aucun fait réel."
+      }
+    ],
+    "scenes": [
+      {
+        "checkpoint": "T0",
+        "topic": {
+          "key": "ksm-ekole-t0",
+          "title": "[DEMO] T0 — Une activité pour tous",
+          "description": "Scène fictive : T0 activité accessible. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-ekole"
+        },
+        "contributions": [
+          {
+            "key": "ksm-ekole-t0-a",
+            "topic": "ksm-ekole-t0",
+            "actor": "ksm-ekole-a03",
+            "side": "neutral",
+            "content": "Le cours peut être mis sur pause et repris; je suis disponible pour aider les enfants."
+          },
+          {
+            "key": "ksm-ekole-t0-b",
+            "topic": "ksm-ekole-t0",
+            "actor": "ksm-ekole-a04",
+            "side": "neutral",
+            "content": "Émile doit pouvoir participer sans avoir à expliquer sa situation médicale."
+          }
+        ],
+        "reference_material": [],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-ekole-t0-task-01",
+            "title": "Préparer les ressources Ékole et leurs alternatives accessibles",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-ekole-t0-task-02",
+            "title": "Examiner le dispositif de modération avec les adultes",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      },
+      {
+        "checkpoint": "T1",
+        "topic": {
+          "key": "ksm-ekole-t1",
+          "title": "[DEMO] T1 — Une ville virtuelle",
+          "description": "Scène fictive : T1 mission virtuelle. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-ekole"
+        },
+        "contributions": [
+          {
+            "key": "ksm-ekole-t1-a",
+            "topic": "ksm-ekole-t1",
+            "actor": "ksm-ekole-a01",
+            "side": "neutral",
+            "content": "Je peux rejoindre mes camarades dans Roblox et concevoir des passages accessibles."
+          },
+          {
+            "key": "ksm-ekole-t1-b",
+            "topic": "ksm-ekole-t1",
+            "actor": "ksm-ekole-a02",
+            "side": "neutral",
+            "content": "Je veux dessiner les bâtiments et expliquer mes choix."
+          }
+        ],
+        "reference_material": [],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-ekole-t1-task-01",
+            "title": "Préparer une mission de classe supervisée",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-ekole-t1-task-02",
+            "title": "Proposer des rôles complémentaires à la revue enseignante",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      },
+      {
+        "checkpoint": "T2",
+        "topic": {
+          "key": "ksm-ekole-t2",
+          "title": "[DEMO] T2 — Une journée manquée",
+          "description": "Scène fictive : T2 absence ou obstacle. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-ekole"
+        },
+        "contributions": [
+          {
+            "key": "ksm-ekole-t2-a",
+            "topic": "ksm-ekole-t2",
+            "actor": "ksm-ekole-a04",
+            "side": "neutral",
+            "content": "Émile ne pourra pas être présent aujourd’hui."
+          },
+          {
+            "key": "ksm-ekole-t2-b",
+            "topic": "ksm-ekole-t2",
+            "actor": "ksm-ekole-a03",
+            "side": "neutral",
+            "content": "Gardons ses acquis et rendons le projet accessible à son retour."
+          }
+        ],
+        "reference_material": [],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-ekole-t2-task-01",
+            "title": "Suspendre les sollicitations non nécessaires",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-ekole-t2-task-02",
+            "title": "Réorganiser les petites missions sans pénalité",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      },
+      {
+        "checkpoint": "T3",
+        "topic": {
+          "key": "ksm-ekole-t3",
+          "title": "[DEMO] T3 — Reprendre sans perdre le fil",
+          "description": "Scène fictive : T3 reprise. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-ekole"
+        },
+        "contributions": [
+          {
+            "key": "ksm-ekole-t3-a",
+            "topic": "ksm-ekole-t3",
+            "actor": "ksm-ekole-a01",
+            "side": "neutral",
+            "content": "Je voudrais voir ce que les autres ont fait et reprendre mon travail."
+          },
+          {
+            "key": "ksm-ekole-t3-b",
+            "topic": "ksm-ekole-t3",
+            "actor": "ksm-ekole-a05",
+            "side": "neutral",
+            "content": "Un résumé et une alternative hors plateforme doivent être disponibles."
+          }
+        ],
+        "reference_material": [],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-ekole-t3-task-01",
+            "title": "Préparer un résumé des réalisations",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-ekole-t3-task-02",
+            "title": "Reprendre les activités choisies avec l’enseignante",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      },
+      {
+        "checkpoint": "T4",
+        "topic": {
+          "key": "ksm-ekole-t4",
+          "title": "[DEMO] T4 — Une réussite reconnue",
+          "description": "Scène fictive : T4 validation pédagogique. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-ekole"
+        },
+        "contributions": [
+          {
+            "key": "ksm-ekole-t4-a",
+            "topic": "ksm-ekole-t4",
+            "actor": "ksm-ekole-a03",
+            "side": "neutral",
+            "content": "Le plan d’accessibilité mérite un retour pédagogique, pas un score social."
+          },
+          {
+            "key": "ksm-ekole-t4-b",
+            "topic": "ksm-ekole-t4",
+            "actor": "ksm-ekole-a02",
+            "side": "neutral",
+            "content": "Notre projet est meilleur grâce aux idées de chacun."
+          }
+        ],
+        "reference_material": [],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-ekole-t4-task-01",
+            "title": "Examiner les productions individuelles et collectives",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-ekole-t4-task-02",
+            "title": "Consigner la réussite après validation humaine",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      }
+    ],
+    "knowledge_links": [
+      {
+        "slug": "scolqc",
+        "title": "ScolQc — Éducation Québec",
+        "state_ref": "urn:kristal:state:education-quebec",
+        "state_logical_commitment": {
+          "profile": "kristal.state-commitment/jcs-sha256-v1",
+          "digest": "sha256:76020a229f3db812d3b10c3f51ebc56818281966bd0dd93c562003e0541a71b9"
+        },
+        "surface_digest": "sha256:f4938b5b4be9b014cf1eb5b8f625b115baf907b5312d66f9d1afdbd7ec0b64f3",
+        "usage": "context_reference_only_not_evidence_of_scenario_or_authority"
+      },
+      {
+        "slug": "education",
+        "title": "Education",
+        "state_ref": "urn:kristal:state:kristal-education",
+        "state_logical_commitment": {
+          "profile": "kristal.state-commitment/jcs-sha256-v1",
+          "digest": "sha256:5fcde752fe96e4564e2ac316bd02a1655e5e87ce12f51a15d0c1cb355bbea3f3"
+        },
+        "surface_digest": "sha256:2415eae2fb6b4b94e8adf5d119ee68efa752a4de431da19977ea4b2e2f87f919",
+        "usage": "context_reference_only_not_evidence_of_scenario_or_authority"
+      }
+    ],
+    "knowledge_gaps": [],
+    "execution_policy": "independent review checkpoints; no automatic runtime assignment, publication or authority"
+  },
+  "logical_commitment": {
+    "profile": "kristal.logical/jcs-sha256-v1",
+    "digest": "sha256:edcc2a67834a42676f2f441650680e3e65e1bbd5dfddb1e74c37abc2f4e762b4"
+  }
+}

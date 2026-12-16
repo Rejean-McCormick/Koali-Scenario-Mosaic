@@ -11,7 +11,7 @@ all_data={}
 errors=[]
 real_cases=json.loads((ROOT/'src/data/real-cases.json').read_text(encoding='utf-8'))
 for lang in langs:
-    files=sorted((ROOT/'src/content/scenarios'/lang).glob('SCN-*.md'))
+    files=sorted((ROOT/'src/content/archive/scenarios-v2'/lang).glob('SCN-*.md'))
     if len(files)!=36: errors.append(f'{lang}: expected 36 scenarios, found {len(files)}')
     for p in files:
         text=p.read_text(encoding='utf-8')
@@ -38,7 +38,7 @@ for lang in langs:
 for family in expected_families:
     fallback=ROOT/'public/scenarios/fallback'/f'{family}.svg'
     if not fallback.exists(): errors.append(f'missing family image fallback: {fallback}')
-for p in sorted((ROOT/'src/content/scenarios/fr').glob('SCN-*.md')):
+for p in sorted((ROOT/'src/content/archive/scenarios-v2/fr').glob('SCN-*.md')):
     text=p.read_text(encoding='utf-8')
     section=re.search(r'## Ce qui casse\n\n([\s\S]*?)(?=\n## )',text)
     if section and re.search(r'\b[a-z]+_[a-z_]+\b',section.group(1)): errors.append(f'{p}: internal mechanism id exposed in French body')

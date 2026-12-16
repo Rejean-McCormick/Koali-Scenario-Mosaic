@@ -1,0 +1,21 @@
+{
+  "format": "kristal.local-build-receipt/3.2.0",
+  "kit_version": "4.0.0-draft.4",
+  "workspace_format": "kristal.local-workspace/3.2.0",
+  "state_ref": "urn:kristal:state:ksm-roadworks",
+  "state_logical_commitment": {
+    "profile": "kristal.state-commitment/jcs-sha256-v1",
+    "digest": "sha256:30e0a00ca0a9b132590b96f75cf38749ca6865a42805b68a872812da6fd7d114"
+  },
+  "generated_logical_artifacts": 1,
+  "precomputed_logical_artifacts": 0,
+  "imported_materialization_manifests": 0,
+  "materialization_profiles": [
+    "kristal.materialization/inline-json/1"
+  ],
+  "materialization_features": {
+    "segmentation": false,
+    "factorization": false
+  },
+  "note": "Build receipt is operational metadata and is not part of the state logical commitment."
+}

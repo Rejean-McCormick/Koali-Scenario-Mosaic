@@ -1,0 +1,63 @@
+{
+  "format": "orgo.world.pack.v1",
+  "world": {
+    "key": "ksm-math-atlas",
+    "title": "Kristal Math — du jeune autodidacte à l’Université Laval",
+    "description": "Un jeune travaille seul sur une idée mathématique originale, publie un raisonnement versionné et enrichit ses échanges avec l’IA à partir de Kristals. Des personnes discernent sa valeur tôt. Son professeur de mathématiques examine la démonstration, puis le département et des spécialistes poursuivent la revue. Dans ce scénario fictif, des chercheurs de l’Université Laval reconnaissent une contribution dans un périmètre explicite. L’attribution initiale, les objections, les améliorations et le crédit des soutiens précoces corroborés demeurent visibles.",
+    "synthetic": true,
+    "release": "0.4.1"
+  },
+  "target": {
+    "product": "Orgo",
+    "injector_schema": "orgo.scenario.v1",
+    "default_api_url": "http://127.0.0.1:4000/api/v3",
+    "organization_key": null,
+    "write_boundary": "Orgo/tools/scenario-injector only"
+  },
+  "checkpoint_order": [
+    "T0",
+    "T1",
+    "T2",
+    "T3",
+    "T4",
+    "T5"
+  ],
+  "checkpoints": {
+    "T0": {
+      "scenario": "scenarios/T0.scenario.json",
+      "mutates_orgo": true,
+      "status": "synthetic_review_only"
+    },
+    "T1": {
+      "scenario": "scenarios/T1.scenario.json",
+      "mutates_orgo": true,
+      "status": "synthetic_review_only"
+    },
+    "T2": {
+      "scenario": "scenarios/T2.scenario.json",
+      "mutates_orgo": true,
+      "status": "synthetic_review_only"
+    },
+    "T3": {
+      "scenario": "scenarios/T3.scenario.json",
+      "mutates_orgo": true,
+      "status": "synthetic_review_only"
+    },
+    "T4": {
+      "scenario": "scenarios/T4.scenario.json",
+      "mutates_orgo": true,
+      "status": "synthetic_review_only"
+    },
+    "T5": {
+      "scenario": "scenarios/T5.scenario.json",
+      "mutates_orgo": true,
+      "status": "synthetic_review_only"
+    }
+  },
+  "invariants": [
+    "Synthetic review tasks only; no assignment to real people or minors",
+    "Each checkpoint is an independent case; sequencing is manual and not enforced by the injector",
+    "No authority, credential, clinical action or external notification implied by completion",
+    "Dedicated sandbox organization required before runtime injection"
+  ]
+}

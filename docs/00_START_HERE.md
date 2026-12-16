@@ -1,3 +1,7 @@
+# Current collection — 13 Worlds
+
+Start at [project README](../README.md). Source: `src/data/mosaic-worlds.v1.json`. Native candidate: `integration/native/0.4.1/`. The V2 guide below documents the archive, not current navigation.
+
 # START HERE — Koali Scenario Mosaic V2
 
 **Active source:** 36 canonical bilingual sociotechnical problems (`SCN-001`…`SCN-036`). This is the actual corpus in the 23 November 2026 code snapshot, not the older 120-scenario V1/v4.x presentation model.

@@ -1,0 +1,229 @@
+{
+  "schema_version": "ethikos-demo-scenario/v3",
+  "scenario_key": "ksm-police-ops",
+  "scenario_title": "PoliceOps — un policier mieux informé",
+  "mode": "replace_scenario",
+  "metadata": {
+    "description": "Lors d’un contrôle routier simulé, un policier consulte les dispositions et procédures applicables, leurs exceptions et leurs versions. Il explique les droits du citoyen dans une langue qualifiée, imprime les textes pertinents et prépare un rapport à réviser. Une recherche locale reste disponible sans IA générative.",
+    "language": "fr",
+    "world_key": "ksm-police-ops",
+    "universe_key": "koali-scenario-mosaic",
+    "simulation": true,
+    "simulation_only": true,
+    "persona_contract": "kx-world-personas/v1",
+    "persona_projection": {
+      "mode": "identity_binding_only",
+      "epistemic_authority": "external"
+    },
+    "actor_profiles": {
+      "ksm-police-ops-a01": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-police-ops-a01"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-police-ops-a02": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-police-ops-a02"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-police-ops-a03": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-police-ops-a03"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-police-ops-a04": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-police-ops-a04"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      }
+    },
+    "checkpoint_policy": "Static narrative review; not runtime state or attestations."
+  },
+  "actors": [
+    {
+      "key": "ksm-police-ops-a01",
+      "username": "demo_ksm_police_ops_01",
+      "display_name": "Alex",
+      "email": "demo_ksm_police_ops_01@example.test",
+      "role": "policier",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-police-ops-a02",
+      "username": "demo_ksm_police_ops_02",
+      "display_name": "Lina",
+      "email": "demo_ksm_police_ops_02@example.test",
+      "role": "citoyenne allophone",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-police-ops-a03",
+      "username": "demo_ksm_police_ops_03",
+      "display_name": "Sophie",
+      "email": "demo_ksm_police_ops_03@example.test",
+      "role": "superviseure",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-police-ops-a04",
+      "username": "demo_ksm_police_ops_04",
+      "display_name": "Éric",
+      "email": "demo_ksm_police_ops_04@example.test",
+      "role": "réviseur juridique",
+      "is_ethikos_elite": false
+    }
+  ],
+  "categories": [
+    {
+      "key": "ksm-police-ops",
+      "name": "PoliceOps — un policier mieux informé",
+      "description": "Récit synthétique à examiner; aucun fait réel."
+    }
+  ],
+  "topics": [
+    {
+      "key": "ksm-police-ops-t0",
+      "title": "[DEMO] T0 — Un contrôle routier ordinaire",
+      "description": "Scène fictive : T0 contexte. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-police-ops"
+    },
+    {
+      "key": "ksm-police-ops-t1",
+      "title": "[DEMO] T1 — Recherche sourcée",
+      "description": "Scène fictive : T1 recherche sourcée. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-police-ops"
+    },
+    {
+      "key": "ksm-police-ops-t2",
+      "title": "[DEMO] T2 — Vérification de portée",
+      "description": "Scène fictive : T2 vérification de portée. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-police-ops"
+    },
+    {
+      "key": "ksm-police-ops-t3",
+      "title": "[DEMO] T3 — Un document citoyen",
+      "description": "Scène fictive : T3 impression. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-police-ops"
+    },
+    {
+      "key": "ksm-police-ops-t4",
+      "title": "[DEMO] T4 — Rapport révisé",
+      "description": "Scène fictive : T4 rapport révisé. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-police-ops"
+    }
+  ],
+  "stances": [],
+  "arguments": [
+    {
+      "key": "ksm-police-ops-t0-a",
+      "topic": "ksm-police-ops-t0",
+      "actor": "ksm-police-ops-a01",
+      "side": "neutral",
+      "content": "Je veux expliquer le motif de l’intervention clairement."
+    },
+    {
+      "key": "ksm-police-ops-t0-b",
+      "topic": "ksm-police-ops-t0",
+      "actor": "ksm-police-ops-a02",
+      "side": "neutral",
+      "content": "Je comprends mal le français; j’aimerais une explication dans ma langue."
+    },
+    {
+      "key": "ksm-police-ops-t1-a",
+      "topic": "ksm-police-ops-t1",
+      "actor": "ksm-police-ops-a04",
+      "side": "neutral",
+      "content": "Une réponse doit citer le texte, sa version et ses conditions."
+    },
+    {
+      "key": "ksm-police-ops-t1-b",
+      "topic": "ksm-police-ops-t1",
+      "actor": "ksm-police-ops-a01",
+      "side": "neutral",
+      "content": "Je veux distinguer ce que j’observe de ce qui reste à vérifier."
+    },
+    {
+      "key": "ksm-police-ops-t2-a",
+      "topic": "ksm-police-ops-t2",
+      "actor": "ksm-police-ops-a03",
+      "side": "neutral",
+      "content": "La règle doit être applicable au lieu et aux circonstances."
+    },
+    {
+      "key": "ksm-police-ops-t2-b",
+      "topic": "ksm-police-ops-t2",
+      "actor": "ksm-police-ops-a04",
+      "side": "neutral",
+      "content": "Si une référence n’est pas qualifiée, ne pas l’imprimer comme certitude."
+    },
+    {
+      "key": "ksm-police-ops-t3-a",
+      "topic": "ksm-police-ops-t3",
+      "actor": "ksm-police-ops-a02",
+      "side": "neutral",
+      "content": "Je souhaite conserver une copie que je peux relire."
+    },
+    {
+      "key": "ksm-police-ops-t3-b",
+      "topic": "ksm-police-ops-t3",
+      "actor": "ksm-police-ops-a01",
+      "side": "neutral",
+      "content": "Je prépare un document informatif, distinct d’un constat."
+    },
+    {
+      "key": "ksm-police-ops-t4-a",
+      "topic": "ksm-police-ops-t4",
+      "actor": "ksm-police-ops-a03",
+      "side": "neutral",
+      "content": "Le rapport doit séparer les faits et les qualifications."
+    },
+    {
+      "key": "ksm-police-ops-t4-b",
+      "topic": "ksm-police-ops-t4",
+      "actor": "ksm-police-ops-a02",
+      "side": "neutral",
+      "content": "Je veux savoir comment demander une rectification."
+    }
+  ],
+  "argument_sources": [],
+  "consultations": [],
+  "consultation_votes": [],
+  "impact_items": [],
+  "ekoh_profiles": [],
+  "consultation_relevance": [],
+  "topic_relevance": [],
+  "reading_exclusions": []
+}

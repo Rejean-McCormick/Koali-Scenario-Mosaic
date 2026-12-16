@@ -1,0 +1,150 @@
+{
+  "schema_version": "orgo.scenario.v1",
+  "scenario": {
+    "id": "ksm-roadworks-t2-041",
+    "title": "[DEMO] T2 — Une anomalie et un refus",
+    "description": "Une conduite imprévue bloque mon activité. Je signale le problème et refuse cette tâche sans pénalité. / Les travaux indépendants peuvent continuer. La tâche bloquée doit être revue.",
+    "synthetic": true,
+    "epistemic_status": "synthetic_demo_fixture",
+    "correlation_id": "corr.ksm-roadworks-t2.041"
+  },
+  "operations": [
+    {
+      "op": "publish_workflow",
+      "ref": "workflow.main",
+      "code": "ksm_roadworks_t2_041",
+      "content": {
+        "rules": [
+          {
+            "id": "ksm_roadworks_t2_041",
+            "enabled": true,
+            "match": {
+              "source": "API",
+              "type": "ksm_roadworks_t2"
+            },
+            "actions": [
+              {
+                "type": "CREATE_CASE",
+                "input": {
+                  "title": "$signal.title",
+                  "description": "$signal.description",
+                  "label": "$signal.label",
+                  "severity": "$signal.severity",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-roadworks",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T2",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-roadworks-t2"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-roadworks/T2] Consigner le signalement sans diagnostic personnel",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-roadworks",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T2",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-roadworks-t2",
+                    "step_ref": "ksm-roadworks-t2-task-01"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-roadworks/T2] Suspendre les tâches dépendantes",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-roadworks",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T2",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-roadworks-t2",
+                    "step_ref": "ksm-roadworks-t2-task-02"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-roadworks/T2] Solliciter une expertise et une relève",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-roadworks",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T2",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-roadworks-t2",
+                    "step_ref": "ksm-roadworks-t2-task-03"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "op": "create_signal",
+      "ref": "signal.main",
+      "workflow_ref": "workflow.main",
+      "input": {
+        "source": "api",
+        "external_reference": "ksm-roadworks-t2:0.4.1",
+        "type": "ksm_roadworks_t2",
+        "category": "request",
+        "severity": "MODERATE",
+        "label": "2.11",
+        "title": "[ksm-roadworks/T2] Une anomalie et un refus",
+        "description": "Une conduite imprévue bloque mon activité. Je signale le problème et refuse cette tâche sans pénalité. / Les travaux indépendants peuvent continuer. La tâche bloquée doit être revue.",
+        "payload": {
+          "synthetic": true,
+          "epistemic_status": "synthetic_demo_fixture",
+          "world_key": "ksm-roadworks",
+          "universe_key": "koali-scenario-mosaic",
+          "checkpoint": "T2",
+          "release": "0.4.1",
+          "review_only": true,
+          "scenario_topic_ref": "ksm-roadworks-t2"
+        }
+      }
+    },
+    {
+      "op": "wait_signal",
+      "signal_ref": "signal.main",
+      "timeout_seconds": 30
+    }
+  ]
+}

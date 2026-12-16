@@ -1,0 +1,19 @@
+world_contract: kx-world-pack/v1
+world_key: ksm-vehicle-diagnostics
+title: VehiculeDiag — comprendre avant de remplacer
+description: Un mécanicien examine le graphe fonctionnel d’un véhicule qui ne démarre
+  pas. Les observations synthétiques écartent certaines hypothèses, et les connaissances
+  sur les composants permettent de justifier les prochaines vérifications. Un collègue
+  enrichit le modèle après revue. Le modèle générique ne remplace pas les consignes
+  du constructeur.
+pack_version: 0.4.1
+requires:
+  ethikos_scenario_schema: ethikos-demo-scenario/v3
+  host_contracts:
+  - kx-world-personas/v1
+scenarios:
+- scenarios/mosaic.json
+metadata:
+  language: fr
+  synthetic: true
+  release_status: candidate

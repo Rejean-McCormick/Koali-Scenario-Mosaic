@@ -1,0 +1,229 @@
+{
+  "schema_version": "ethikos-demo-scenario/v3",
+  "scenario_key": "ksm-credentials",
+  "scenario_title": "EkoH — mes compétences deviennent utiles",
+  "mode": "replace_scenario",
+  "metadata": {
+    "description": "Une personne présente les compétences qu’elle souhaite partager : métier, premiers secours, musique ou expérience communautaire. Des attestations contextualisées permettent de découvrir des contributions pertinentes. Elle choisit ses disponibilités et peut refuser une sollicitation. Le portefeuille est contrôlé par son titulaire; aucun score social global n’est créé.",
+    "language": "fr",
+    "world_key": "ksm-credentials",
+    "universe_key": "koali-scenario-mosaic",
+    "simulation": true,
+    "simulation_only": true,
+    "persona_contract": "kx-world-personas/v1",
+    "persona_projection": {
+      "mode": "identity_binding_only",
+      "epistemic_authority": "external"
+    },
+    "actor_profiles": {
+      "ksm-credentials-a01": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-credentials-a01"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-credentials-a02": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-credentials-a02"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-credentials-a03": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-credentials-a03"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-credentials-a04": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-credentials-a04"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      }
+    },
+    "checkpoint_policy": "Static narrative review; not runtime state or attestations."
+  },
+  "actors": [
+    {
+      "key": "ksm-credentials-a01",
+      "username": "demo_ksm_credentials_01",
+      "display_name": "Camille",
+      "email": "demo_ksm_credentials_01@example.test",
+      "role": "citoyenne",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-credentials-a02",
+      "username": "demo_ksm_credentials_02",
+      "display_name": "Nadia",
+      "email": "demo_ksm_credentials_02@example.test",
+      "role": "formatrice",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-credentials-a03",
+      "username": "demo_ksm_credentials_03",
+      "display_name": "Luc",
+      "email": "demo_ksm_credentials_03@example.test",
+      "role": "coordonnateur",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-credentials-a04",
+      "username": "demo_ksm_credentials_04",
+      "display_name": "Éloi",
+      "email": "demo_ksm_credentials_04@example.test",
+      "role": "bénévole",
+      "is_ethikos_elite": false
+    }
+  ],
+  "categories": [
+    {
+      "key": "ksm-credentials",
+      "name": "EkoH — mes compétences deviennent utiles",
+      "description": "Récit synthétique à examiner; aucun fait réel."
+    }
+  ],
+  "topics": [
+    {
+      "key": "ksm-credentials-t0",
+      "title": "[DEMO] T0 — Ce que je sais faire",
+      "description": "Scène fictive : T0 compétence déclarée. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-credentials"
+    },
+    {
+      "key": "ksm-credentials-t1",
+      "title": "[DEMO] T1 — Une attestation examinée",
+      "description": "Scène fictive : T1 attestation. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-credentials"
+    },
+    {
+      "key": "ksm-credentials-t2",
+      "title": "[DEMO] T2 — Un besoin collectif",
+      "description": "Scène fictive : T2 besoin. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-credentials"
+    },
+    {
+      "key": "ksm-credentials-t3",
+      "title": "[DEMO] T3 — Une offre, pas une obligation",
+      "description": "Scène fictive : T3 offre volontaire. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-credentials"
+    },
+    {
+      "key": "ksm-credentials-t4",
+      "title": "[DEMO] T4 — Retrait ou réalisation",
+      "description": "Scène fictive : T4 retrait ou réalisation. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-credentials"
+    }
+  ],
+  "stances": [],
+  "arguments": [
+    {
+      "key": "ksm-credentials-t0-a",
+      "topic": "ksm-credentials-t0",
+      "actor": "ksm-credentials-a01",
+      "side": "neutral",
+      "content": "Je sais réparer, cuisiner et organiser des activités. Je choisis ce que je partage."
+    },
+    {
+      "key": "ksm-credentials-t0-b",
+      "topic": "ksm-credentials-t0",
+      "actor": "ksm-credentials-a02",
+      "side": "neutral",
+      "content": "Une déclaration et une attestation ne sont pas équivalentes."
+    },
+    {
+      "key": "ksm-credentials-t1-a",
+      "topic": "ksm-credentials-t1",
+      "actor": "ksm-credentials-a02",
+      "side": "neutral",
+      "content": "Je confirme seulement la compétence que j’ai pu examiner."
+    },
+    {
+      "key": "ksm-credentials-t1-b",
+      "topic": "ksm-credentials-t1",
+      "actor": "ksm-credentials-a01",
+      "side": "neutral",
+      "content": "Je conserve le contrôle sur les usages de cette preuve."
+    },
+    {
+      "key": "ksm-credentials-t2-a",
+      "topic": "ksm-credentials-t2",
+      "actor": "ksm-credentials-a03",
+      "side": "neutral",
+      "content": "Nous cherchons des personnes pour une activité communautaire."
+    },
+    {
+      "key": "ksm-credentials-t2-b",
+      "topic": "ksm-credentials-t2",
+      "actor": "ksm-credentials-a04",
+      "side": "neutral",
+      "content": "Je peux contribuer si les conditions sont compatibles."
+    },
+    {
+      "key": "ksm-credentials-t3-a",
+      "topic": "ksm-credentials-t3",
+      "actor": "ksm-credentials-a01",
+      "side": "neutral",
+      "content": "Je choisis de recevoir certaines sollicitations."
+    },
+    {
+      "key": "ksm-credentials-t3-b",
+      "topic": "ksm-credentials-t3",
+      "actor": "ksm-credentials-a03",
+      "side": "neutral",
+      "content": "Une acceptation ne devient une affectation qu’après confirmation."
+    },
+    {
+      "key": "ksm-credentials-t4-a",
+      "topic": "ksm-credentials-t4",
+      "actor": "ksm-credentials-a04",
+      "side": "neutral",
+      "content": "Je dois me retirer; mon retrait ne doit pas effacer mes acquis."
+    },
+    {
+      "key": "ksm-credentials-t4-b",
+      "topic": "ksm-credentials-t4",
+      "actor": "ksm-credentials-a02",
+      "side": "neutral",
+      "content": "Une contribution réussie sera reconnue sur preuve."
+    }
+  ],
+  "argument_sources": [],
+  "consultations": [],
+  "consultation_votes": [],
+  "impact_items": [],
+  "ekoh_profiles": [],
+  "consultation_relevance": [],
+  "topic_relevance": [],
+  "reading_exclusions": []
+}

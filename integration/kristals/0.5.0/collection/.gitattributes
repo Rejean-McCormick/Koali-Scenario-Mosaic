@@ -1,0 +1,2 @@
+# Native materialization byte digests require exact JSON bytes.
+*.json -text

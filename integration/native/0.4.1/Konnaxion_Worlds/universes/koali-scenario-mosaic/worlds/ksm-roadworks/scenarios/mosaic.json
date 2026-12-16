@@ -1,0 +1,270 @@
+{
+  "schema_version": "ethikos-demo-scenario/v3",
+  "scenario_key": "ksm-roadworks",
+  "scenario_title": "Le chantier routier adaptatif",
+  "mode": "replace_scenario",
+  "metadata": {
+    "description": "Rue des Érables : les équipes se relaient. Dans Kor, les travailleurs voient les tâches compatibles avec leurs compétences, leur disponibilité et leurs contraintes fonctionnelles. Ils acceptent, refusent ou signalent une anomalie. Orgo réorganise les tâches selon la météo, le trafic, les équipements et les dépendances. Les rues ne sont fermées que lorsque les travaux et les autorisations le nécessitent. Les contrôles de qualité conditionnent la réouverture.",
+    "language": "fr",
+    "world_key": "ksm-roadworks",
+    "universe_key": "koali-scenario-mosaic",
+    "simulation": true,
+    "simulation_only": true,
+    "persona_contract": "kx-world-personas/v1",
+    "persona_projection": {
+      "mode": "identity_binding_only",
+      "epistemic_authority": "external"
+    },
+    "actor_profiles": {
+      "ksm-roadworks-a01": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-roadworks-a01"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-roadworks-a02": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-roadworks-a02"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-roadworks-a03": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-roadworks-a03"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-roadworks-a04": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-roadworks-a04"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-roadworks-a05": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-roadworks-a05"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      }
+    },
+    "checkpoint_policy": "Static narrative review; not runtime state or attestations."
+  },
+  "actors": [
+    {
+      "key": "ksm-roadworks-a01",
+      "username": "demo_ksm_roadworks_01",
+      "display_name": "Martin",
+      "email": "demo_ksm_roadworks_01@example.test",
+      "role": "travailleur",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-roadworks-a02",
+      "username": "demo_ksm_roadworks_02",
+      "display_name": "Nadia",
+      "email": "demo_ksm_roadworks_02@example.test",
+      "role": "contremaître",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-roadworks-a03",
+      "username": "demo_ksm_roadworks_03",
+      "display_name": "Luc",
+      "email": "demo_ksm_roadworks_03@example.test",
+      "role": "inspecteur",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-roadworks-a04",
+      "username": "demo_ksm_roadworks_04",
+      "display_name": "Joëlle",
+      "email": "demo_ksm_roadworks_04@example.test",
+      "role": "responsable routier",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-roadworks-a05",
+      "username": "demo_ksm_roadworks_05",
+      "display_name": "Mireille",
+      "email": "demo_ksm_roadworks_05@example.test",
+      "role": "citoyenne",
+      "is_ethikos_elite": false
+    }
+  ],
+  "categories": [
+    {
+      "key": "ksm-roadworks",
+      "name": "Le chantier routier adaptatif",
+      "description": "Récit synthétique à examiner; aucun fait réel."
+    }
+  ],
+  "topics": [
+    {
+      "key": "ksm-roadworks-t0",
+      "title": "[DEMO] T0 — Préparer la rue des Érables",
+      "description": "Scène fictive : T0 préparation. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-roadworks"
+    },
+    {
+      "key": "ksm-roadworks-t1",
+      "title": "[DEMO] T1 — Fermeture conditionnelle",
+      "description": "Scène fictive : T1 fermeture autorisée. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-roadworks"
+    },
+    {
+      "key": "ksm-roadworks-t2",
+      "title": "[DEMO] T2 — Une anomalie et un refus",
+      "description": "Scène fictive : T2 anomalie et refus. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-roadworks"
+    },
+    {
+      "key": "ksm-roadworks-t3",
+      "title": "[DEMO] T3 — Chaleur et changement d’équipe",
+      "description": "Scène fictive : T3 chaleur et relève. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-roadworks"
+    },
+    {
+      "key": "ksm-roadworks-t4",
+      "title": "[DEMO] T4 — Inspection avant ouverture",
+      "description": "Scène fictive : T4 inspection. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-roadworks"
+    },
+    {
+      "key": "ksm-roadworks-t5",
+      "title": "[DEMO] T5 — La rue rendue aux citoyens",
+      "description": "Scène fictive : T5 réouverture. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-roadworks"
+    }
+  ],
+  "stances": [],
+  "arguments": [
+    {
+      "key": "ksm-roadworks-t0-a",
+      "topic": "ksm-roadworks-t0",
+      "actor": "ksm-roadworks-a02",
+      "side": "neutral",
+      "content": "Les équipes se relaient; préparons les matériaux avant de fermer la rue."
+    },
+    {
+      "key": "ksm-roadworks-t0-b",
+      "topic": "ksm-roadworks-t0",
+      "actor": "ksm-roadworks-a05",
+      "side": "neutral",
+      "content": "Je dois pouvoir accéder à mon commerce. Annoncez les plages de fermeture."
+    },
+    {
+      "key": "ksm-roadworks-t1-a",
+      "topic": "ksm-roadworks-t1",
+      "actor": "ksm-roadworks-a04",
+      "side": "neutral",
+      "content": "La fermeture du secteur A est soumise à la disponibilité des ressources et à l’autorisation."
+    },
+    {
+      "key": "ksm-roadworks-t1-b",
+      "topic": "ksm-roadworks-t1",
+      "actor": "ksm-roadworks-a01",
+      "side": "neutral",
+      "content": "Je choisis une tâche compatible avec mes qualifications et ma période de présence."
+    },
+    {
+      "key": "ksm-roadworks-t2-a",
+      "topic": "ksm-roadworks-t2",
+      "actor": "ksm-roadworks-a01",
+      "side": "neutral",
+      "content": "Une conduite imprévue bloque mon activité. Je signale le problème et refuse cette tâche sans pénalité."
+    },
+    {
+      "key": "ksm-roadworks-t2-b",
+      "topic": "ksm-roadworks-t2",
+      "actor": "ksm-roadworks-a02",
+      "side": "neutral",
+      "content": "Les travaux indépendants peuvent continuer. La tâche bloquée doit être revue."
+    },
+    {
+      "key": "ksm-roadworks-t3-a",
+      "topic": "ksm-roadworks-t3",
+      "actor": "ksm-roadworks-a02",
+      "side": "neutral",
+      "content": "Une chaleur excessive impose de revoir le programme; les pauses restent protégées."
+    },
+    {
+      "key": "ksm-roadworks-t3-b",
+      "topic": "ksm-roadworks-t3",
+      "actor": "ksm-roadworks-a01",
+      "side": "neutral",
+      "content": "Je suis disponible en atelier plutôt que dehors cet après-midi."
+    },
+    {
+      "key": "ksm-roadworks-t4-a",
+      "topic": "ksm-roadworks-t4",
+      "actor": "ksm-roadworks-a03",
+      "side": "neutral",
+      "content": "La fin déclarée d’une tâche ne remplace pas une inspection."
+    },
+    {
+      "key": "ksm-roadworks-t4-b",
+      "topic": "ksm-roadworks-t4",
+      "actor": "ksm-roadworks-a04",
+      "side": "neutral",
+      "content": "La prochaine fenêtre de circulation est à confirmer."
+    },
+    {
+      "key": "ksm-roadworks-t5-a",
+      "topic": "ksm-roadworks-t5",
+      "actor": "ksm-roadworks-a05",
+      "side": "neutral",
+      "content": "Je veux savoir quand l’accès est rétabli, pas seulement quand le projet sera terminé."
+    },
+    {
+      "key": "ksm-roadworks-t5-b",
+      "topic": "ksm-roadworks-t5",
+      "actor": "ksm-roadworks-a02",
+      "side": "neutral",
+      "content": "Les écarts de durée serviront au prochain chantier après revue."
+    }
+  ],
+  "argument_sources": [],
+  "consultations": [],
+  "consultation_votes": [],
+  "impact_items": [],
+  "ekoh_profiles": [],
+  "consultation_relevance": [],
+  "topic_relevance": [],
+  "reading_exclusions": []
+}

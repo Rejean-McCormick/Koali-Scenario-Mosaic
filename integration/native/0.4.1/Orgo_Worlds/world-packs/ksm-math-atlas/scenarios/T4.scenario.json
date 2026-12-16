@@ -1,0 +1,127 @@
+{
+  "schema_version": "orgo.scenario.v1",
+  "scenario": {
+    "id": "ksm-math-atlas-t4-041",
+    "title": "[DEMO] T4 — Université Laval — revue fictive",
+    "description": "Dans cette simulation, je représente une revue scientifique, pas une approbation réelle de l’Université Laval. / Le prestige ne remplace pas la vérification.",
+    "synthetic": true,
+    "epistemic_status": "synthetic_demo_fixture",
+    "correlation_id": "corr.ksm-math-atlas-t4.041"
+  },
+  "operations": [
+    {
+      "op": "publish_workflow",
+      "ref": "workflow.main",
+      "code": "ksm_math_atlas_t4_041",
+      "content": {
+        "rules": [
+          {
+            "id": "ksm_math_atlas_t4_041",
+            "enabled": true,
+            "match": {
+              "source": "API",
+              "type": "ksm_math_atlas_t4"
+            },
+            "actions": [
+              {
+                "type": "CREATE_CASE",
+                "input": {
+                  "title": "$signal.title",
+                  "description": "$signal.description",
+                  "label": "$signal.label",
+                  "severity": "$signal.severity",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-math-atlas",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T4",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-math-atlas-t4"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-math-atlas/T4] Préparer un dossier de preuve reproductible",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-math-atlas",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T4",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-math-atlas-t4",
+                    "step_ref": "ksm-math-atlas-t4-task-01"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-math-atlas/T4] Examiner la reconnaissance scientifique simulée",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-math-atlas",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T4",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-math-atlas-t4",
+                    "step_ref": "ksm-math-atlas-t4-task-02"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "op": "create_signal",
+      "ref": "signal.main",
+      "workflow_ref": "workflow.main",
+      "input": {
+        "source": "api",
+        "external_reference": "ksm-math-atlas-t4:0.4.1",
+        "type": "ksm_math_atlas_t4",
+        "category": "request",
+        "severity": "MODERATE",
+        "label": "2.11",
+        "title": "[ksm-math-atlas/T4] Université Laval — revue fictive",
+        "description": "Dans cette simulation, je représente une revue scientifique, pas une approbation réelle de l’Université Laval. / Le prestige ne remplace pas la vérification.",
+        "payload": {
+          "synthetic": true,
+          "epistemic_status": "synthetic_demo_fixture",
+          "world_key": "ksm-math-atlas",
+          "universe_key": "koali-scenario-mosaic",
+          "checkpoint": "T4",
+          "release": "0.4.1",
+          "review_only": true,
+          "scenario_topic_ref": "ksm-math-atlas-t4"
+        }
+      }
+    },
+    {
+      "op": "wait_signal",
+      "signal_ref": "signal.main",
+      "timeout_seconds": 30
+    }
+  ]
+}

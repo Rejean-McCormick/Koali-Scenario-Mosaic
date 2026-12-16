@@ -1,0 +1,127 @@
+{
+  "schema_version": "orgo.scenario.v1",
+  "scenario": {
+    "id": "ksm-vehicle-diagnostics-t4-041",
+    "title": "[DEMO] T4 — Le prochain mécanicien bénéficie de notre expérience",
+    "description": "Je propose une amélioration au modèle. / Elle doit être examinée avant admission dans le canon.",
+    "synthetic": true,
+    "epistemic_status": "synthetic_demo_fixture",
+    "correlation_id": "corr.ksm-vehicle-diagnostics-t4.041"
+  },
+  "operations": [
+    {
+      "op": "publish_workflow",
+      "ref": "workflow.main",
+      "code": "ksm_vehicle_diagnostics_t4_041",
+      "content": {
+        "rules": [
+          {
+            "id": "ksm_vehicle_diagnostics_t4_041",
+            "enabled": true,
+            "match": {
+              "source": "API",
+              "type": "ksm_vehicle_diagnostics_t4"
+            },
+            "actions": [
+              {
+                "type": "CREATE_CASE",
+                "input": {
+                  "title": "$signal.title",
+                  "description": "$signal.description",
+                  "label": "$signal.label",
+                  "severity": "$signal.severity",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-vehicle-diagnostics",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T4",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-vehicle-diagnostics-t4"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-vehicle-diagnostics/T4] Documenter le retour d’expérience",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-vehicle-diagnostics",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T4",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-vehicle-diagnostics-t4",
+                    "step_ref": "ksm-vehicle-diagnostics-t4-task-01"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-vehicle-diagnostics/T4] Soumettre la modification à revue",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-vehicle-diagnostics",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T4",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-vehicle-diagnostics-t4",
+                    "step_ref": "ksm-vehicle-diagnostics-t4-task-02"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "op": "create_signal",
+      "ref": "signal.main",
+      "workflow_ref": "workflow.main",
+      "input": {
+        "source": "api",
+        "external_reference": "ksm-vehicle-diagnostics-t4:0.4.1",
+        "type": "ksm_vehicle_diagnostics_t4",
+        "category": "request",
+        "severity": "MODERATE",
+        "label": "2.11",
+        "title": "[ksm-vehicle-diagnostics/T4] Le prochain mécanicien bénéficie de notre expérience",
+        "description": "Je propose une amélioration au modèle. / Elle doit être examinée avant admission dans le canon.",
+        "payload": {
+          "synthetic": true,
+          "epistemic_status": "synthetic_demo_fixture",
+          "world_key": "ksm-vehicle-diagnostics",
+          "universe_key": "koali-scenario-mosaic",
+          "checkpoint": "T4",
+          "release": "0.4.1",
+          "review_only": true,
+          "scenario_topic_ref": "ksm-vehicle-diagnostics-t4"
+        }
+      }
+    },
+    {
+      "op": "wait_signal",
+      "signal_ref": "signal.main",
+      "timeout_seconds": 30
+    }
+  ]
+}

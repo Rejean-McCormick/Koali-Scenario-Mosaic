@@ -1,0 +1,127 @@
+{
+  "schema_version": "orgo.scenario.v1",
+  "scenario": {
+    "id": "ksm-health-continuity-t1-041",
+    "title": "[DEMO] T1 — Observations structurées",
+    "description": "Je distingue l’observation de l’hypothèse. / Le système doit conserver la provenance et l’incertitude.",
+    "synthetic": true,
+    "epistemic_status": "synthetic_demo_fixture",
+    "correlation_id": "corr.ksm-health-continuity-t1.041"
+  },
+  "operations": [
+    {
+      "op": "publish_workflow",
+      "ref": "workflow.main",
+      "code": "ksm_health_continuity_t1_041",
+      "content": {
+        "rules": [
+          {
+            "id": "ksm_health_continuity_t1_041",
+            "enabled": true,
+            "match": {
+              "source": "API",
+              "type": "ksm_health_continuity_t1"
+            },
+            "actions": [
+              {
+                "type": "CREATE_CASE",
+                "input": {
+                  "title": "$signal.title",
+                  "description": "$signal.description",
+                  "label": "$signal.label",
+                  "severity": "$signal.severity",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-health-continuity",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T1",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-health-continuity-t1"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-health-continuity/T1] Consigner des observations synthétiques",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-health-continuity",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T1",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-health-continuity-t1",
+                    "step_ref": "ksm-health-continuity-t1-task-01"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-health-continuity/T1] Examiner les sources reconnues",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-health-continuity",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T1",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-health-continuity-t1",
+                    "step_ref": "ksm-health-continuity-t1-task-02"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "op": "create_signal",
+      "ref": "signal.main",
+      "workflow_ref": "workflow.main",
+      "input": {
+        "source": "api",
+        "external_reference": "ksm-health-continuity-t1:0.4.1",
+        "type": "ksm_health_continuity_t1",
+        "category": "request",
+        "severity": "MODERATE",
+        "label": "2.11",
+        "title": "[ksm-health-continuity/T1] Observations structurées",
+        "description": "Je distingue l’observation de l’hypothèse. / Le système doit conserver la provenance et l’incertitude.",
+        "payload": {
+          "synthetic": true,
+          "epistemic_status": "synthetic_demo_fixture",
+          "world_key": "ksm-health-continuity",
+          "universe_key": "koali-scenario-mosaic",
+          "checkpoint": "T1",
+          "release": "0.4.1",
+          "review_only": true,
+          "scenario_topic_ref": "ksm-health-continuity-t1"
+        }
+      }
+    },
+    {
+      "op": "wait_signal",
+      "signal_ref": "signal.main",
+      "timeout_seconds": 30
+    }
+  ]
+}

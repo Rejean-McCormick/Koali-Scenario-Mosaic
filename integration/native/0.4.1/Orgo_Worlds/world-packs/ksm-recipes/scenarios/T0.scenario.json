@@ -1,0 +1,127 @@
+{
+  "schema_version": "orgo.scenario.v1",
+  "scenario": {
+    "id": "ksm-recipes-t0-041",
+    "title": "[DEMO] T0 — Que cuisiner avec ce que nous avons?",
+    "description": "Nous sommes trois et avons des ingrédients disponibles. / Le Kristal représente les transformations et les variantes.",
+    "synthetic": true,
+    "epistemic_status": "synthetic_demo_fixture",
+    "correlation_id": "corr.ksm-recipes-t0.041"
+  },
+  "operations": [
+    {
+      "op": "publish_workflow",
+      "ref": "workflow.main",
+      "code": "ksm_recipes_t0_041",
+      "content": {
+        "rules": [
+          {
+            "id": "ksm_recipes_t0_041",
+            "enabled": true,
+            "match": {
+              "source": "API",
+              "type": "ksm_recipes_t0"
+            },
+            "actions": [
+              {
+                "type": "CREATE_CASE",
+                "input": {
+                  "title": "$signal.title",
+                  "description": "$signal.description",
+                  "label": "$signal.label",
+                  "severity": "$signal.severity",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-recipes",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T0",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-recipes-t0"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-recipes/T0] Sélectionner une recette candidate",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-recipes",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T0",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-recipes-t0",
+                    "step_ref": "ksm-recipes-t0-task-01"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-recipes/T0] Vérifier les unités et contraintes alimentaires",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-recipes",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T0",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-recipes-t0",
+                    "step_ref": "ksm-recipes-t0-task-02"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "op": "create_signal",
+      "ref": "signal.main",
+      "workflow_ref": "workflow.main",
+      "input": {
+        "source": "api",
+        "external_reference": "ksm-recipes-t0:0.4.1",
+        "type": "ksm_recipes_t0",
+        "category": "request",
+        "severity": "MODERATE",
+        "label": "2.11",
+        "title": "[ksm-recipes/T0] Que cuisiner avec ce que nous avons?",
+        "description": "Nous sommes trois et avons des ingrédients disponibles. / Le Kristal représente les transformations et les variantes.",
+        "payload": {
+          "synthetic": true,
+          "epistemic_status": "synthetic_demo_fixture",
+          "world_key": "ksm-recipes",
+          "universe_key": "koali-scenario-mosaic",
+          "checkpoint": "T0",
+          "release": "0.4.1",
+          "review_only": true,
+          "scenario_topic_ref": "ksm-recipes-t0"
+        }
+      }
+    },
+    {
+      "op": "wait_signal",
+      "signal_ref": "signal.main",
+      "timeout_seconds": 30
+    }
+  ]
+}

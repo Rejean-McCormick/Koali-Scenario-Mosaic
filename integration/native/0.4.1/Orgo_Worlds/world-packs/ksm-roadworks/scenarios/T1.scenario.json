@@ -1,0 +1,150 @@
+{
+  "schema_version": "orgo.scenario.v1",
+  "scenario": {
+    "id": "ksm-roadworks-t1-041",
+    "title": "[DEMO] T1 — Fermeture conditionnelle",
+    "description": "La fermeture du secteur A est soumise à la disponibilité des ressources et à l’autorisation. / Je choisis une tâche compatible avec mes qualifications et ma période de présence.",
+    "synthetic": true,
+    "epistemic_status": "synthetic_demo_fixture",
+    "correlation_id": "corr.ksm-roadworks-t1.041"
+  },
+  "operations": [
+    {
+      "op": "publish_workflow",
+      "ref": "workflow.main",
+      "code": "ksm_roadworks_t1_041",
+      "content": {
+        "rules": [
+          {
+            "id": "ksm_roadworks_t1_041",
+            "enabled": true,
+            "match": {
+              "source": "API",
+              "type": "ksm_roadworks_t1"
+            },
+            "actions": [
+              {
+                "type": "CREATE_CASE",
+                "input": {
+                  "title": "$signal.title",
+                  "description": "$signal.description",
+                  "label": "$signal.label",
+                  "severity": "$signal.severity",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-roadworks",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T1",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-roadworks-t1"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-roadworks/T1] Vérifier le plan autorisé",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-roadworks",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T1",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-roadworks-t1",
+                    "step_ref": "ksm-roadworks-t1-task-01"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-roadworks/T1] Présenter les offres compatibles",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-roadworks",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T1",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-roadworks-t1",
+                    "step_ref": "ksm-roadworks-t1-task-02"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-roadworks/T1] Confirmer la fermeture uniquement après feu vert",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-roadworks",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T1",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-roadworks-t1",
+                    "step_ref": "ksm-roadworks-t1-task-03"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "op": "create_signal",
+      "ref": "signal.main",
+      "workflow_ref": "workflow.main",
+      "input": {
+        "source": "api",
+        "external_reference": "ksm-roadworks-t1:0.4.1",
+        "type": "ksm_roadworks_t1",
+        "category": "request",
+        "severity": "MODERATE",
+        "label": "2.11",
+        "title": "[ksm-roadworks/T1] Fermeture conditionnelle",
+        "description": "La fermeture du secteur A est soumise à la disponibilité des ressources et à l’autorisation. / Je choisis une tâche compatible avec mes qualifications et ma période de présence.",
+        "payload": {
+          "synthetic": true,
+          "epistemic_status": "synthetic_demo_fixture",
+          "world_key": "ksm-roadworks",
+          "universe_key": "koali-scenario-mosaic",
+          "checkpoint": "T1",
+          "release": "0.4.1",
+          "review_only": true,
+          "scenario_topic_ref": "ksm-roadworks-t1"
+        }
+      }
+    },
+    {
+      "op": "wait_signal",
+      "signal_ref": "signal.main",
+      "timeout_seconds": 30
+    }
+  ]
+}

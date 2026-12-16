@@ -1,0 +1,290 @@
+{
+  "schema_version": "ethikos-demo-scenario/v3",
+  "scenario_key": "ksm-math-atlas",
+  "scenario_title": "Kristal Math — du jeune autodidacte à l’Université Laval",
+  "mode": "replace_scenario",
+  "metadata": {
+    "description": "Un jeune travaille seul sur une idée mathématique originale, publie un raisonnement versionné et enrichit ses échanges avec l’IA à partir de Kristals. Des personnes discernent sa valeur tôt. Son professeur de mathématiques examine la démonstration, puis le département et des spécialistes poursuivent la revue. Dans ce scénario fictif, des chercheurs de l’Université Laval reconnaissent une contribution dans un périmètre explicite. L’attribution initiale, les objections, les améliorations et le crédit des soutiens précoces corroborés demeurent visibles.",
+    "language": "fr",
+    "world_key": "ksm-math-atlas",
+    "universe_key": "koali-scenario-mosaic",
+    "simulation": true,
+    "simulation_only": true,
+    "persona_contract": "kx-world-personas/v1",
+    "persona_projection": {
+      "mode": "identity_binding_only",
+      "epistemic_authority": "external"
+    },
+    "actor_profiles": {
+      "ksm-math-atlas-a01": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-math-atlas-a01"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-math-atlas-a02": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-math-atlas-a02"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-math-atlas-a03": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-math-atlas-a03"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-math-atlas-a04": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-math-atlas-a04"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-math-atlas-a05": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-math-atlas-a05"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-math-atlas-a06": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-math-atlas-a06"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      }
+    },
+    "checkpoint_policy": "Static narrative review; not runtime state or attestations."
+  },
+  "actors": [
+    {
+      "key": "ksm-math-atlas-a01",
+      "username": "demo_ksm_math_atlas_01",
+      "display_name": "Julien",
+      "email": "demo_ksm_math_atlas_01@example.test",
+      "role": "jeune autodidacte",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-math-atlas-a02",
+      "username": "demo_ksm_math_atlas_02",
+      "display_name": "Léa",
+      "email": "demo_ksm_math_atlas_02@example.test",
+      "role": "première lectrice",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-math-atlas-a03",
+      "username": "demo_ksm_math_atlas_03",
+      "display_name": "Elias",
+      "email": "demo_ksm_math_atlas_03@example.test",
+      "role": "professeur de mathématiques",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-math-atlas-a04",
+      "username": "demo_ksm_math_atlas_04",
+      "display_name": "Maya",
+      "email": "demo_ksm_math_atlas_04@example.test",
+      "role": "membre du département",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-math-atlas-a05",
+      "username": "demo_ksm_math_atlas_05",
+      "display_name": "Sophie",
+      "email": "demo_ksm_math_atlas_05@example.test",
+      "role": "chercheuse universitaire fictive",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-math-atlas-a06",
+      "username": "demo_ksm_math_atlas_06",
+      "display_name": "Noah",
+      "email": "demo_ksm_math_atlas_06@example.test",
+      "role": "lecteur sceptique",
+      "is_ethikos_elite": false
+    }
+  ],
+  "categories": [
+    {
+      "key": "ksm-math-atlas",
+      "name": "Kristal Math — du jeune autodidacte à l’Université Laval",
+      "description": "Récit synthétique à examiner; aucun fait réel."
+    }
+  ],
+  "topics": [
+    {
+      "key": "ksm-math-atlas-t0",
+      "title": "[DEMO] T0 — Une idée publiée par un jeune seul",
+      "description": "Scène fictive : T0 publication. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-math-atlas"
+    },
+    {
+      "key": "ksm-math-atlas-t1",
+      "title": "[DEMO] T1 — Les premiers soutiens",
+      "description": "Scène fictive : T1 soutiens. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-math-atlas"
+    },
+    {
+      "key": "ksm-math-atlas-t2",
+      "title": "[DEMO] T2 — Le professeur examine",
+      "description": "Scène fictive : T2 professeur. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-math-atlas"
+    },
+    {
+      "key": "ksm-math-atlas-t3",
+      "title": "[DEMO] T3 — Le département approfondit",
+      "description": "Scène fictive : T3 département. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-math-atlas"
+    },
+    {
+      "key": "ksm-math-atlas-t4",
+      "title": "[DEMO] T4 — Université Laval — revue fictive",
+      "description": "Scène fictive : T4 revue universitaire simulée. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-math-atlas"
+    },
+    {
+      "key": "ksm-math-atlas-t5",
+      "title": "[DEMO] T5 — Une contribution admise dans le scénario",
+      "description": "Scène fictive : T5 admission du résultat. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-math-atlas"
+    }
+  ],
+  "stances": [],
+  "arguments": [
+    {
+      "key": "ksm-math-atlas-t0-a",
+      "topic": "ksm-math-atlas-t0",
+      "actor": "ksm-math-atlas-a01",
+      "side": "neutral",
+      "content": "Je propose une relation entre des raisonnements déjà cartographiés; mon texte est une conjecture à examiner."
+    },
+    {
+      "key": "ksm-math-atlas-t0-b",
+      "topic": "ksm-math-atlas-t0",
+      "actor": "ksm-math-atlas-a06",
+      "side": "neutral",
+      "content": "Un calcul fini ne suffit pas comme preuve générale."
+    },
+    {
+      "key": "ksm-math-atlas-t1-a",
+      "topic": "ksm-math-atlas-t1",
+      "actor": "ksm-math-atlas-a02",
+      "side": "neutral",
+      "content": "Je pense que son approche est féconde; je motive mon jugement avant toute reconnaissance officielle."
+    },
+    {
+      "key": "ksm-math-atlas-t1-b",
+      "topic": "ksm-math-atlas-t1",
+      "actor": "ksm-math-atlas-a06",
+      "side": "neutral",
+      "content": "Je demande un contre-exemple ou une démonstration."
+    },
+    {
+      "key": "ksm-math-atlas-t2-a",
+      "topic": "ksm-math-atlas-t2",
+      "actor": "ksm-math-atlas-a03",
+      "side": "neutral",
+      "content": "Je peux vérifier un lemme dans le périmètre de mon expertise."
+    },
+    {
+      "key": "ksm-math-atlas-t2-b",
+      "topic": "ksm-math-atlas-t2",
+      "actor": "ksm-math-atlas-a01",
+      "side": "neutral",
+      "content": "Je conserve mon crédit et je corrige le point soulevé."
+    },
+    {
+      "key": "ksm-math-atlas-t3-a",
+      "topic": "ksm-math-atlas-t3",
+      "actor": "ksm-math-atlas-a04",
+      "side": "neutral",
+      "content": "Nous demandons une vérification indépendante des étapes restantes."
+    },
+    {
+      "key": "ksm-math-atlas-t3-b",
+      "topic": "ksm-math-atlas-t3",
+      "actor": "ksm-math-atlas-a02",
+      "side": "neutral",
+      "content": "Mon soutien initial reste consultable même si le résultat évolue."
+    },
+    {
+      "key": "ksm-math-atlas-t4-a",
+      "topic": "ksm-math-atlas-t4",
+      "actor": "ksm-math-atlas-a05",
+      "side": "neutral",
+      "content": "Dans cette simulation, je représente une revue scientifique, pas une approbation réelle de l’Université Laval."
+    },
+    {
+      "key": "ksm-math-atlas-t4-b",
+      "topic": "ksm-math-atlas-t4",
+      "actor": "ksm-math-atlas-a04",
+      "side": "neutral",
+      "content": "Le prestige ne remplace pas la vérification."
+    },
+    {
+      "key": "ksm-math-atlas-t5-a",
+      "topic": "ksm-math-atlas-t5",
+      "actor": "ksm-math-atlas-a01",
+      "side": "neutral",
+      "content": "L’idée originale reste attribuée; les corrections sont reconnues séparément."
+    },
+    {
+      "key": "ksm-math-atlas-t5-b",
+      "topic": "ksm-math-atlas-t5",
+      "actor": "ksm-math-atlas-a03",
+      "side": "neutral",
+      "content": "Les soutiens précoces justifiés peuvent recevoir une reconnaissance distincte après confirmation."
+    }
+  ],
+  "argument_sources": [],
+  "consultations": [],
+  "consultation_votes": [],
+  "impact_items": [],
+  "ekoh_profiles": [],
+  "consultation_relevance": [],
+  "topic_relevance": [],
+  "reading_exclusions": []
+}

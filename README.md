@@ -2,7 +2,15 @@
 > **Référence de développement multilingue :** [Architecture multilingue du dépôt](docs/MULTILINGUE_ARCHITECTURE.md). Elle décrit le fonctionnement cible achevé et prévaut sur les anciennes orientations linguistiques. Les [adaptations et vérifications du code](docs/CODE_A_METTRE_A_JOUR_MULTILINGUE.md) sont suivies séparément. Les états de version, preuves historiques, verrous et contrats d’exécution propriétaires restent inchangés.
 <!-- koa-multilingual-v6-20261129:end -->
 
-# Koali Scenario Mosaic V2
+# Koali Scenario Mosaic — 13 Worlds (current)
+
+**Current collection:** `src/data/mosaic-worlds.v1.json` (13 bilingual Worlds). Start at `/fr/worlds/` or `/en/worlds/`; `/`, localized roots and `/uses/` indexes route to the new collection. Individual World pages use `/[lang]/worlds/[world_key]/`. The historical 36-card mosaic is at `/[lang]/archive/`; existing `SCN-*` detail URLs remain valid. Original 120- and 36-scenario English ZIPs are preserved in `docs/archive/corpora/`.
+
+Native candidate 0.4.1 lives in `integration/native/0.4.1/`; see [integration guide](integration/README.md). These are candidates, not deployed Worlds. No automatic activation.
+
+The following V2 documentation is historical (the archive still uses its layout and validators).
+
+# Archived V2
 
 **Koali, the Sociotechnical Operating System**
 
@@ -27,8 +35,8 @@ V1 organized 120 examples into eight equal capability territories. V2 intentiona
 The localized Markdown files are the source of truth:
 
 ```text
-src/content/scenarios/en/SCN-001.md ... SCN-036.md
-src/content/scenarios/fr/SCN-001.md ... SCN-036.md
+src/content/archive/scenarios-v2/en/SCN-001.md ... SCN-036.md
+src/content/archive/scenarios-v2/fr/SCN-001.md ... SCN-036.md
 ```
 
 Each file contains both the localized narrative and the V2 metadata used by the interface:

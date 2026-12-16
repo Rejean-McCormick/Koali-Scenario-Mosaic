@@ -1,0 +1,270 @@
+{
+  "schema_version": "ethikos-demo-scenario/v3",
+  "scenario_key": "ksm-ekole-secondary",
+  "scenario_title": "École secondaire — des talents complémentaires",
+  "mode": "replace_scenario",
+  "metadata": {
+    "description": "Une équipe conçoit une serre automatisée en réunissant des élèves intéressés par les arts, les sciences, les métiers et l’organisation. Les jeunes multiplient les stages supervisés dans des centres de formation professionnelle et des milieux de travail. Laurence s’absente pour un décès familial : Orgo redistribue les tâches urgentes, conserve son contexte et prépare une reprise progressive sans divulguer sa vie privée. Les compétences et les connaissances circulent entre école et métiers.",
+    "language": "fr",
+    "world_key": "ksm-ekole-secondary",
+    "universe_key": "koali-scenario-mosaic",
+    "simulation": true,
+    "simulation_only": true,
+    "persona_contract": "kx-world-personas/v1",
+    "persona_projection": {
+      "mode": "identity_binding_only",
+      "epistemic_authority": "external"
+    },
+    "actor_profiles": {
+      "ksm-ekole-secondary-a01": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-ekole-secondary-a01"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-ekole-secondary-a02": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-ekole-secondary-a02"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-ekole-secondary-a03": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-ekole-secondary-a03"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-ekole-secondary-a04": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-ekole-secondary-a04"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-ekole-secondary-a05": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-ekole-secondary-a05"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      }
+    },
+    "checkpoint_policy": "Static narrative review; not runtime state or attestations."
+  },
+  "actors": [
+    {
+      "key": "ksm-ekole-secondary-a01",
+      "username": "demo_ksm_ekole_secondary_01",
+      "display_name": "Nathan",
+      "email": "demo_ksm_ekole_secondary_01@example.test",
+      "role": "élève fictif",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-ekole-secondary-a02",
+      "username": "demo_ksm_ekole_secondary_02",
+      "display_name": "Laurence",
+      "email": "demo_ksm_ekole_secondary_02@example.test",
+      "role": "élève fictive",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-ekole-secondary-a03",
+      "username": "demo_ksm_ekole_secondary_03",
+      "display_name": "Elias",
+      "email": "demo_ksm_ekole_secondary_03@example.test",
+      "role": "enseignant",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-ekole-secondary-a04",
+      "username": "demo_ksm_ekole_secondary_04",
+      "display_name": "André",
+      "email": "demo_ksm_ekole_secondary_04@example.test",
+      "role": "mentor professionnel",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-ekole-secondary-a05",
+      "username": "demo_ksm_ekole_secondary_05",
+      "display_name": "Rosalie",
+      "email": "demo_ksm_ekole_secondary_05@example.test",
+      "role": "élève fictive",
+      "is_ethikos_elite": false
+    }
+  ],
+  "categories": [
+    {
+      "key": "ksm-ekole-secondary",
+      "name": "École secondaire — des talents complémentaires",
+      "description": "Récit synthétique à examiner; aucun fait réel."
+    }
+  ],
+  "topics": [
+    {
+      "key": "ksm-ekole-secondary-t0",
+      "title": "[DEMO] T0 — Une serre, plusieurs talents",
+      "description": "Scène fictive : T0 équipe et mission. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-ekole-secondary"
+    },
+    {
+      "key": "ksm-ekole-secondary-t1",
+      "title": "[DEMO] T1 — Des stages pour découvrir les métiers",
+      "description": "Scène fictive : T1 stage approuvé. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-ekole-secondary"
+    },
+    {
+      "key": "ksm-ekole-secondary-t2",
+      "title": "[DEMO] T2 — Une absence pour deuil",
+      "description": "Scène fictive : T2 absence. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-ekole-secondary"
+    },
+    {
+      "key": "ksm-ekole-secondary-t3",
+      "title": "[DEMO] T3 — L’équipe continue",
+      "description": "Scène fictive : T3 redistribution. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-ekole-secondary"
+    },
+    {
+      "key": "ksm-ekole-secondary-t4",
+      "title": "[DEMO] T4 — Laurence retrouve son projet",
+      "description": "Scène fictive : T4 retour. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-ekole-secondary"
+    },
+    {
+      "key": "ksm-ekole-secondary-t5",
+      "title": "[DEMO] T5 — Le savoir circule",
+      "description": "Scène fictive : T5 bilan. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-ekole-secondary"
+    }
+  ],
+  "stances": [],
+  "arguments": [
+    {
+      "key": "ksm-ekole-secondary-t0-a",
+      "topic": "ksm-ekole-secondary-t0",
+      "actor": "ksm-ekole-secondary-a01",
+      "side": "neutral",
+      "content": "Je veux programmer les capteurs; Rosalie peut travailler le design."
+    },
+    {
+      "key": "ksm-ekole-secondary-t0-b",
+      "topic": "ksm-ekole-secondary-t0",
+      "actor": "ksm-ekole-secondary-a05",
+      "side": "neutral",
+      "content": "Je veux aussi découvrir l’électronique, pas rester enfermée dans mon profil."
+    },
+    {
+      "key": "ksm-ekole-secondary-t1-a",
+      "topic": "ksm-ekole-secondary-t1",
+      "actor": "ksm-ekole-secondary-a04",
+      "side": "neutral",
+      "content": "Notre atelier accueille un petit groupe pour une immersion encadrée."
+    },
+    {
+      "key": "ksm-ekole-secondary-t1-b",
+      "topic": "ksm-ekole-secondary-t1",
+      "actor": "ksm-ekole-secondary-a03",
+      "side": "neutral",
+      "content": "La sécurité, l’accord et les objectifs pédagogiques doivent être vérifiés."
+    },
+    {
+      "key": "ksm-ekole-secondary-t2-a",
+      "topic": "ksm-ekole-secondary-t2",
+      "actor": "ksm-ekole-secondary-a02",
+      "side": "neutral",
+      "content": "Je dois m’absenter quelques jours. Je ne souhaite pas partager les détails."
+    },
+    {
+      "key": "ksm-ekole-secondary-t2-b",
+      "topic": "ksm-ekole-secondary-t2",
+      "actor": "ksm-ekole-secondary-a03",
+      "side": "neutral",
+      "content": "Ses acquis restent valides et elle ne doit pas perdre sa place."
+    },
+    {
+      "key": "ksm-ekole-secondary-t3-a",
+      "topic": "ksm-ekole-secondary-t3",
+      "actor": "ksm-ekole-secondary-a01",
+      "side": "neutral",
+      "content": "Nous pouvons avancer sur les capteurs sans terminer sa documentation."
+    },
+    {
+      "key": "ksm-ekole-secondary-t3-b",
+      "topic": "ksm-ekole-secondary-t3",
+      "actor": "ksm-ekole-secondary-a05",
+      "side": "neutral",
+      "content": "Je peux prendre une tâche urgente, avec mon accord."
+    },
+    {
+      "key": "ksm-ekole-secondary-t4-a",
+      "topic": "ksm-ekole-secondary-t4",
+      "actor": "ksm-ekole-secondary-a02",
+      "side": "neutral",
+      "content": "Je veux reprendre progressivement et savoir ce qui a changé."
+    },
+    {
+      "key": "ksm-ekole-secondary-t4-b",
+      "topic": "ksm-ekole-secondary-t4",
+      "actor": "ksm-ekole-secondary-a03",
+      "side": "neutral",
+      "content": "Nous allons choisir les activités qui lui permettront de retrouver le fil."
+    },
+    {
+      "key": "ksm-ekole-secondary-t5-a",
+      "topic": "ksm-ekole-secondary-t5",
+      "actor": "ksm-ekole-secondary-a04",
+      "side": "neutral",
+      "content": "Le stagiaire a remarqué une amélioration possible de notre méthode."
+    },
+    {
+      "key": "ksm-ekole-secondary-t5-b",
+      "topic": "ksm-ekole-secondary-t5",
+      "actor": "ksm-ekole-secondary-a03",
+      "side": "neutral",
+      "content": "Examinons cette observation avant de l’intégrer aux ressources de cours."
+    }
+  ],
+  "argument_sources": [],
+  "consultations": [],
+  "consultation_votes": [],
+  "impact_items": [],
+  "ekoh_profiles": [],
+  "consultation_relevance": [],
+  "topic_relevance": [],
+  "reading_exclusions": []
+}

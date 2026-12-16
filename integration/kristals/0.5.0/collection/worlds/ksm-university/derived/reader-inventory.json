@@ -1,0 +1,57 @@
+{
+  "format": "kristal.reader-inventory/1.0",
+  "state_ref": "urn:kristal:state:ksm-university",
+  "source_fingerprint": "sha256:b9e7548b50c4254a7859135908331f3356db280589e9f9288b66cfb8aafccf6b",
+  "size_class": "tiny",
+  "measurement": {
+    "status": "measured_referenced_local_files",
+    "scope": "registered canonical sources, materialization descriptors/blobs, and built v9 payloads",
+    "external_or_unlocated_blob_count": 0,
+    "missing_local_blob_count": 0,
+    "not_measured": [
+      "unregistered workspace files",
+      "external payloads",
+      "JSON nesting depth",
+      "largest JSONL record"
+    ]
+  },
+  "storage": {
+    "tracked_local_bytes": 32129,
+    "tracked_file_count": 3,
+    "max_tracked_file_bytes": 16105,
+    "materialization_segment_count": 0,
+    "max_json_depth": null,
+    "max_record_bytes": null
+  },
+  "cardinality": {
+    "canonical_artifacts": 1,
+    "external_references": 1,
+    "entities": null,
+    "relations": null,
+    "sub_kristals": null
+  },
+  "files": [
+    {
+      "path": "build/v9/artifacts/urn-kristal-state-ksm-university-scenario-53bfc84cd1.logical-artifact.json",
+      "role": "generated_logical_artifact",
+      "media_type": "application/json",
+      "size_bytes": 16105,
+      "sha256": "sha256:701198c176d415b657ce349f9ff9cf7a69f3ad1a4d4a7d08180714d016d941ae"
+    },
+    {
+      "path": "build/v9/state-snapshot.json",
+      "role": "state_candidate",
+      "media_type": "application/json",
+      "size_bytes": 1166,
+      "sha256": "sha256:6d896282baebe3cc7bb1e0154162362201feafb02de3ddc17c102fdf688dc228"
+    },
+    {
+      "path": "canon/domain/scenario.json",
+      "role": "canonical_source",
+      "media_type": "application/json",
+      "size_bytes": 14858,
+      "sha256": "sha256:01da02fa9c0de953314d1da2121214f8700c442da213fc6bab1702f79d7ea88e"
+    }
+  ],
+  "segments": []
+}

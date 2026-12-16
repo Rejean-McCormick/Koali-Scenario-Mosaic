@@ -1,0 +1,127 @@
+{
+  "schema_version": "orgo.scenario.v1",
+  "scenario": {
+    "id": "ksm-math-atlas-t0-041",
+    "title": "[DEMO] T0 — Une idée publiée par un jeune seul",
+    "description": "Je propose une relation entre des raisonnements déjà cartographiés; mon texte est une conjecture à examiner. / Un calcul fini ne suffit pas comme preuve générale.",
+    "synthetic": true,
+    "epistemic_status": "synthetic_demo_fixture",
+    "correlation_id": "corr.ksm-math-atlas-t0.041"
+  },
+  "operations": [
+    {
+      "op": "publish_workflow",
+      "ref": "workflow.main",
+      "code": "ksm_math_atlas_t0_041",
+      "content": {
+        "rules": [
+          {
+            "id": "ksm_math_atlas_t0_041",
+            "enabled": true,
+            "match": {
+              "source": "API",
+              "type": "ksm_math_atlas_t0"
+            },
+            "actions": [
+              {
+                "type": "CREATE_CASE",
+                "input": {
+                  "title": "$signal.title",
+                  "description": "$signal.description",
+                  "label": "$signal.label",
+                  "severity": "$signal.severity",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-math-atlas",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T0",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-math-atlas-t0"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-math-atlas/T0] Conserver la version originale et son auteur",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-math-atlas",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T0",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-math-atlas-t0",
+                    "step_ref": "ksm-math-atlas-t0-task-01"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-math-atlas/T0] Préparer la liste des hypothèses et dépendances",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-math-atlas",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T0",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-math-atlas-t0",
+                    "step_ref": "ksm-math-atlas-t0-task-02"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "op": "create_signal",
+      "ref": "signal.main",
+      "workflow_ref": "workflow.main",
+      "input": {
+        "source": "api",
+        "external_reference": "ksm-math-atlas-t0:0.4.1",
+        "type": "ksm_math_atlas_t0",
+        "category": "request",
+        "severity": "MODERATE",
+        "label": "2.11",
+        "title": "[ksm-math-atlas/T0] Une idée publiée par un jeune seul",
+        "description": "Je propose une relation entre des raisonnements déjà cartographiés; mon texte est une conjecture à examiner. / Un calcul fini ne suffit pas comme preuve générale.",
+        "payload": {
+          "synthetic": true,
+          "epistemic_status": "synthetic_demo_fixture",
+          "world_key": "ksm-math-atlas",
+          "universe_key": "koali-scenario-mosaic",
+          "checkpoint": "T0",
+          "release": "0.4.1",
+          "review_only": true,
+          "scenario_topic_ref": "ksm-math-atlas-t0"
+        }
+      }
+    },
+    {
+      "op": "wait_signal",
+      "signal_ref": "signal.main",
+      "timeout_seconds": 30
+    }
+  ]
+}

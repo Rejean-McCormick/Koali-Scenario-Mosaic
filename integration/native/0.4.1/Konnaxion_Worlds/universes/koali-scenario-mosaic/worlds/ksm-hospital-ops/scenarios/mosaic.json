@@ -1,0 +1,270 @@
+{
+  "schema_version": "ethikos-demo-scenario/v3",
+  "scenario_key": "ksm-hospital-ops",
+  "scenario_title": "HospitalOps — un hôpital qui parle ma langue",
+  "mode": "replace_scenario",
+  "metadata": {
+    "description": "Un patient innu quitte sa communauté pour plusieurs examens. Kor l’accompagne en innu-aimun, à l’écrit et à l’oral, depuis le transport et l’hébergement jusqu’à son retour. À l’hôpital il est guidé vers le laboratoire, l’imagerie, la cafétéria, l’infirmière et le médecin. Un retard entraîne une réorganisation du rendez-vous et du retour. Les consignes de sortie approuvées sont imprimées et disponibles en audio. Les ressources linguistiques et les réservations sont à qualifier.",
+    "language": "fr",
+    "world_key": "ksm-hospital-ops",
+    "universe_key": "koali-scenario-mosaic",
+    "simulation": true,
+    "simulation_only": true,
+    "persona_contract": "kx-world-personas/v1",
+    "persona_projection": {
+      "mode": "identity_binding_only",
+      "epistemic_authority": "external"
+    },
+    "actor_profiles": {
+      "ksm-hospital-ops-a01": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-hospital-ops-a01"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-hospital-ops-a02": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-hospital-ops-a02"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-hospital-ops-a03": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-hospital-ops-a03"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-hospital-ops-a04": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-hospital-ops-a04"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-hospital-ops-a05": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-hospital-ops-a05"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      }
+    },
+    "checkpoint_policy": "Static narrative review; not runtime state or attestations."
+  },
+  "actors": [
+    {
+      "key": "ksm-hospital-ops-a01",
+      "username": "demo_ksm_hospital_ops_01",
+      "display_name": "Mathieu",
+      "email": "demo_ksm_hospital_ops_01@example.test",
+      "role": "patient innu fictif",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-hospital-ops-a02",
+      "username": "demo_ksm_hospital_ops_02",
+      "display_name": "Anne",
+      "email": "demo_ksm_hospital_ops_02@example.test",
+      "role": "coordonnatrice",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-hospital-ops-a03",
+      "username": "demo_ksm_hospital_ops_03",
+      "display_name": "Marie",
+      "email": "demo_ksm_hospital_ops_03@example.test",
+      "role": "infirmière",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-hospital-ops-a04",
+      "username": "demo_ksm_hospital_ops_04",
+      "display_name": "Paul",
+      "email": "demo_ksm_hospital_ops_04@example.test",
+      "role": "agent de transport",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-hospital-ops-a05",
+      "username": "demo_ksm_hospital_ops_05",
+      "display_name": "Élise",
+      "email": "demo_ksm_hospital_ops_05@example.test",
+      "role": "réviseuse linguistique",
+      "is_ethikos_elite": false
+    }
+  ],
+  "categories": [
+    {
+      "key": "ksm-hospital-ops",
+      "name": "HospitalOps — un hôpital qui parle ma langue",
+      "description": "Récit synthétique à examiner; aucun fait réel."
+    }
+  ],
+  "topics": [
+    {
+      "key": "ksm-hospital-ops-t0",
+      "title": "[DEMO] T0 — Avant de quitter la communauté",
+      "description": "Scène fictive : T0 demande transport et coucher. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-hospital-ops"
+    },
+    {
+      "key": "ksm-hospital-ops-t1",
+      "title": "[DEMO] T1 — Transport et hébergement confirmés",
+      "description": "Scène fictive : T1 confirmations. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-hospital-ops"
+    },
+    {
+      "key": "ksm-hospital-ops-t2",
+      "title": "[DEMO] T2 — Accueil et orientation intérieure",
+      "description": "Scène fictive : T2 accueil et navigation. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-hospital-ops"
+    },
+    {
+      "key": "ksm-hospital-ops-t3",
+      "title": "[DEMO] T3 — L’examen est retardé",
+      "description": "Scène fictive : T3 examen retardé. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-hospital-ops"
+    },
+    {
+      "key": "ksm-hospital-ops-t4",
+      "title": "[DEMO] T4 — Le parcours est réorganisé",
+      "description": "Scène fictive : T4 réorganisation. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-hospital-ops"
+    },
+    {
+      "key": "ksm-hospital-ops-t5",
+      "title": "[DEMO] T5 — Le retour dans la communauté",
+      "description": "Scène fictive : T5 sortie et retour. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-hospital-ops"
+    }
+  ],
+  "stances": [],
+  "arguments": [
+    {
+      "key": "ksm-hospital-ops-t0-a",
+      "topic": "ksm-hospital-ops-t0",
+      "actor": "ksm-hospital-ops-a01",
+      "side": "neutral",
+      "content": "Je préfère recevoir les informations écrites et parlées en innu-aimun. J’ai besoin d’un transport et d’un coucher."
+    },
+    {
+      "key": "ksm-hospital-ops-t0-b",
+      "topic": "ksm-hospital-ops-t0",
+      "actor": "ksm-hospital-ops-a02",
+      "side": "neutral",
+      "content": "Nous devons confirmer la prise en charge et les besoins, sans présumer de leur couverture."
+    },
+    {
+      "key": "ksm-hospital-ops-t1-a",
+      "topic": "ksm-hospital-ops-t1",
+      "actor": "ksm-hospital-ops-a04",
+      "side": "neutral",
+      "content": "Les options doivent être confirmées avant de présenter une réservation comme acquise."
+    },
+    {
+      "key": "ksm-hospital-ops-t1-b",
+      "topic": "ksm-hospital-ops-t1",
+      "actor": "ksm-hospital-ops-a05",
+      "side": "neutral",
+      "content": "Les instructions doivent être relues par des locuteurs qualifiés."
+    },
+    {
+      "key": "ksm-hospital-ops-t2-a",
+      "topic": "ksm-hospital-ops-t2",
+      "actor": "ksm-hospital-ops-a01",
+      "side": "neutral",
+      "content": "Je veux trouver le laboratoire, l’imagerie, la cafétéria et le bureau de l’infirmière."
+    },
+    {
+      "key": "ksm-hospital-ops-t2-b",
+      "topic": "ksm-hospital-ops-t2",
+      "actor": "ksm-hospital-ops-a03",
+      "side": "neutral",
+      "content": "Les consignes de préparation et de déplacement doivent être compatibles."
+    },
+    {
+      "key": "ksm-hospital-ops-t3-a",
+      "topic": "ksm-hospital-ops-t3",
+      "actor": "ksm-hospital-ops-a03",
+      "side": "neutral",
+      "content": "Le rendez-vous change; les consignes alimentaires restent soumises à validation."
+    },
+    {
+      "key": "ksm-hospital-ops-t3-b",
+      "topic": "ksm-hospital-ops-t3",
+      "actor": "ksm-hospital-ops-a01",
+      "side": "neutral",
+      "content": "Mon transport de retour risque de partir avant la fin."
+    },
+    {
+      "key": "ksm-hospital-ops-t4-a",
+      "topic": "ksm-hospital-ops-t4",
+      "actor": "ksm-hospital-ops-a02",
+      "side": "neutral",
+      "content": "Je propose une solution de retour ou une nuit supplémentaire à confirmer."
+    },
+    {
+      "key": "ksm-hospital-ops-t4-b",
+      "topic": "ksm-hospital-ops-t4",
+      "actor": "ksm-hospital-ops-a04",
+      "side": "neutral",
+      "content": "Je dois vérifier la disponibilité avant de confirmer."
+    },
+    {
+      "key": "ksm-hospital-ops-t5-a",
+      "topic": "ksm-hospital-ops-t5",
+      "actor": "ksm-hospital-ops-a01",
+      "side": "neutral",
+      "content": "Je souhaite pouvoir relire et réécouter les instructions chez moi."
+    },
+    {
+      "key": "ksm-hospital-ops-t5-b",
+      "topic": "ksm-hospital-ops-t5",
+      "actor": "ksm-hospital-ops-a05",
+      "side": "neutral",
+      "content": "Les versions doivent conserver le sens et être approuvées; sinon un interprète intervient."
+    }
+  ],
+  "argument_sources": [],
+  "consultations": [],
+  "consultation_votes": [],
+  "impact_items": [],
+  "ekoh_profiles": [],
+  "consultation_relevance": [],
+  "topic_relevance": [],
+  "reading_exclusions": []
+}

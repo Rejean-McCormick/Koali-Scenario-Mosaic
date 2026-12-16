@@ -1,0 +1,57 @@
+{
+  "format": "kristal.reader-inventory/1.0",
+  "state_ref": "urn:kristal:state:ksm-recipes",
+  "source_fingerprint": "sha256:e31a046166f39d5142a3be5992f7154105819c21aa2086d3bd44cb42be665154",
+  "size_class": "tiny",
+  "measurement": {
+    "status": "measured_referenced_local_files",
+    "scope": "registered canonical sources, materialization descriptors/blobs, and built v9 payloads",
+    "external_or_unlocated_blob_count": 0,
+    "missing_local_blob_count": 0,
+    "not_measured": [
+      "unregistered workspace files",
+      "external payloads",
+      "JSON nesting depth",
+      "largest JSONL record"
+    ]
+  },
+  "storage": {
+    "tracked_local_bytes": 26131,
+    "tracked_file_count": 3,
+    "max_tracked_file_bytes": 13051,
+    "materialization_segment_count": 0,
+    "max_json_depth": null,
+    "max_record_bytes": null
+  },
+  "cardinality": {
+    "canonical_artifacts": 1,
+    "external_references": 1,
+    "entities": null,
+    "relations": null,
+    "sub_kristals": null
+  },
+  "files": [
+    {
+      "path": "build/v9/artifacts/urn-kristal-state-ksm-recipes-scenario-59c35c57cb.logical-artifact.json",
+      "role": "generated_logical_artifact",
+      "media_type": "application/json",
+      "size_bytes": 13051,
+      "sha256": "sha256:40198bbabde9f732e69696982b8e0b9ee2ea5efc2d55f6c2207aa82d48a629a6"
+    },
+    {
+      "path": "build/v9/state-snapshot.json",
+      "role": "state_candidate",
+      "media_type": "application/json",
+      "size_bytes": 1147,
+      "sha256": "sha256:e4050b5c7d5083805f8ccafbacc6298a0a321aa864c80e550ef289fdbbeea5e0"
+    },
+    {
+      "path": "canon/domain/scenario.json",
+      "role": "canonical_source",
+      "media_type": "application/json",
+      "size_bytes": 11933,
+      "sha256": "sha256:cde1f9c98ecc7b7c5f605e30894fa55be483878fe7f3cfdfb0b5c77124a4d12b"
+    }
+  ],
+  "segments": []
+}

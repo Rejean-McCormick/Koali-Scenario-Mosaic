@@ -1,0 +1,20 @@
+world_contract: kx-world-pack/v1
+world_key: ksm-ekole
+title: École primaire — une enfance sans exclusion
+description: Émile, à mobilité réduite, retrouve sa classe dans un espace Roblox supervisé.
+  Les activités issues des Kristals du programme primaire se réalisent en classe ou
+  à distance. Les élèves collaborent selon leurs intérêts et leurs aptitudes, sans
+  être enfermés dans un profil. Ils peuvent revoir une explication et la mettre sur
+  pause. Les enseignants accompagnent les enfants et valident leurs acquis; Orgo distribue
+  les missions et enregistre les réussites.
+pack_version: 0.4.1
+requires:
+  ethikos_scenario_schema: ethikos-demo-scenario/v3
+  host_contracts:
+  - kx-world-personas/v1
+scenarios:
+- scenarios/mosaic.json
+metadata:
+  language: fr
+  synthetic: true
+  release_status: candidate

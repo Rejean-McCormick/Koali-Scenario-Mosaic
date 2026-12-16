@@ -1,0 +1,57 @@
+{
+  "format": "kristal.reader-inventory/1.0",
+  "state_ref": "urn:kristal:state:ksm-news-evidence",
+  "source_fingerprint": "sha256:22fc61de6a15a5e531d4f14855707328091bd1a895acb8c09ed68efb76954b5a",
+  "size_class": "tiny",
+  "measurement": {
+    "status": "measured_referenced_local_files",
+    "scope": "registered canonical sources, materialization descriptors/blobs, and built v9 payloads",
+    "external_or_unlocated_blob_count": 0,
+    "missing_local_blob_count": 0,
+    "not_measured": [
+      "unregistered workspace files",
+      "external payloads",
+      "JSON nesting depth",
+      "largest JSONL record"
+    ]
+  },
+  "storage": {
+    "tracked_local_bytes": 28873,
+    "tracked_file_count": 3,
+    "max_tracked_file_bytes": 14444,
+    "materialization_segment_count": 0,
+    "max_json_depth": null,
+    "max_record_bytes": null
+  },
+  "cardinality": {
+    "canonical_artifacts": 1,
+    "external_references": 1,
+    "entities": null,
+    "relations": null,
+    "sub_kristals": null
+  },
+  "files": [
+    {
+      "path": "build/v9/artifacts/urn-kristal-state-ksm-news-evidence-scenario-f2f7767cf8.logical-artifact.json",
+      "role": "generated_logical_artifact",
+      "media_type": "application/json",
+      "size_bytes": 14444,
+      "sha256": "sha256:1f6e6712e8906a2276eab5e70dc4616014ed4a2910528888432f1e01b7516235"
+    },
+    {
+      "path": "build/v9/state-snapshot.json",
+      "role": "state_candidate",
+      "media_type": "application/json",
+      "size_bytes": 1163,
+      "sha256": "sha256:180225a14c1698ffac0b071de0296e070bee8d94a727d359ecf03dbadef9d012"
+    },
+    {
+      "path": "canon/domain/scenario.json",
+      "role": "canonical_source",
+      "media_type": "application/json",
+      "size_bytes": 13266,
+      "sha256": "sha256:acfa4329095aa2c035729b061c7bb0ee15a0e3749410c88176a5a23fbd9fe9ac"
+    }
+  ],
+  "segments": []
+}

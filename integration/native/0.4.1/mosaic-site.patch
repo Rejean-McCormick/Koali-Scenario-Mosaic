@@ -1,0 +1,316 @@
+diff --git a/src/layouts/BaseLayout.astro b/src/layouts/BaseLayout.astro
+index 19fdf81..5ace2a2 100644
+--- a/src/layouts/BaseLayout.astro
++++ b/src/layouts/BaseLayout.astro
+@@ -36,6 +36,7 @@ if (alternateHref === pathname) alternateHref = `/${alternate}/uses/`;
+         </span>
+       </a>
+       <nav class="language-switcher" aria-label={locale === 'fr' ? 'Langue' : 'Language'}>
++        <a class="architecture-nav-link" href={`/${locale}/worlds/`} aria-current={pathname.startsWith(`/${locale}/worlds/`) ? 'page' : undefined}>{locale === 'fr' ? '13 mondes' : '13 worlds'}</a>
+         <a class="architecture-nav-link" href={`/${locale}/architecture/`} aria-current={pathname.startsWith(`/${locale}/architecture/`) ? 'page' : undefined}>{locale === 'fr' ? 'Architecture' : 'Architecture'}</a>
+         <a class:list={[{active: locale === 'en'}]} href={locale === 'en' ? pathname : alternateHref} lang="en" hreflang="en">EN</a>
+         <span aria-hidden="true">/</span>
+diff --git a/src/data/mosaic-worlds.v1.json b/src/data/mosaic-worlds.v1.json
+new file mode 100644
+index 0000000..c364394
+--- /dev/null
++++ b/src/data/mosaic-worlds.v1.json
+@@ -0,0 +1,267 @@
++[
++  {
++    "world_key": "ksm-roadworks",
++    "order": 1,
++    "fr": {
++      "title": "Le chantier routier adaptatif",
++      "story": "Rue des Érables : les équipes se relaient. Dans Kor, les travailleurs voient les tâches compatibles avec leurs compétences, leur disponibilité et leurs contraintes fonctionnelles. Ils acceptent, refusent ou signalent une anomalie. Orgo réorganise les tâches selon la météo, le trafic, les équipements et les dépendances. Les rues ne sont fermées que lorsque les travaux et les autorisations le nécessitent. Les contrôles de qualité conditionnent la réouverture."
++    },
++    "en": {
++      "title": "The adaptive roadworks site",
++      "story": "On fictional Maple Street, crews rotate. Workers see offers in Kor matched to skills, availability and functional constraints; they accept, decline or report problems. Orgo adapts to weather, traffic, equipment and dependencies. Roads are closed only when work and authorization require it; quality checks gate reopening."
++    },
++    "systems": [
++      "Orgo",
++      "Kor",
++      "EkoH",
++      "Kristal",
++      "Konnaxion"
++    ]
++  },
++  {
++    "world_key": "ksm-ekole",
++    "order": 2,
++    "fr": {
++      "title": "École primaire — une enfance sans exclusion",
++      "story": "Émile, à mobilité réduite, retrouve sa classe dans un espace Roblox supervisé. Les activités issues des Kristals du programme primaire se réalisent en classe ou à distance. Les élèves collaborent selon leurs intérêts et leurs aptitudes, sans être enfermés dans un profil. Ils peuvent revoir une explication et la mettre sur pause. Les enseignants accompagnent les enfants et valident leurs acquis; Orgo distribue les missions et enregistre les réussites."
++    },
++    "en": {
++      "title": "Primary school — everyone can participate",
++      "story": "Émile, a child with limited mobility, joins classmates in a supervised Roblox environment. Activities drawn from primary curriculum Kristals can be completed in class or remotely. Children collaborate around interests and abilities without being locked into profiles. Explanations can be paused and replayed. Teachers mentor and assess learning; Orgo distributes missions and records accomplishments."
++    },
++    "systems": [
++      "Ékole",
++      "Ékole Québec",
++      "Akor",
++      "Kristal",
++      "Orgo",
++      "Kor",
++      "Roblox"
++    ]
++  },
++  {
++    "world_key": "ksm-ekole-secondary",
++    "order": 3,
++    "fr": {
++      "title": "École secondaire — des talents complémentaires",
++      "story": "Une équipe conçoit une serre automatisée en réunissant des élèves intéressés par les arts, les sciences, les métiers et l’organisation. Les jeunes multiplient les stages supervisés dans des centres de formation professionnelle et des milieux de travail. Laurence s’absente pour un décès familial : Orgo redistribue les tâches urgentes, conserve son contexte et prépare une reprise progressive sans divulguer sa vie privée. Les compétences et les connaissances circulent entre école et métiers."
++    },
++    "en": {
++      "title": "Secondary school — complementary talents",
++      "story": "A team builds an automated greenhouse by bringing together students interested in arts, science, trades and coordination. Students take supervised placements in vocational schools and workplaces. Laurence takes bereavement leave: Orgo redistributes urgent tasks, preserves context and prepares a gradual return without disclosing her private life. Skills and knowledge flow between school and trades."
++    },
++    "systems": [
++      "Ékole",
++      "Akor",
++      "Orgo",
++      "EkoH",
++      "Konnaxion",
++      "Kor",
++      "Kristal"
++    ]
++  },
++  {
++    "world_key": "ksm-university",
++    "order": 4,
++    "fr": {
++      "title": "Université agile — apprendre, rechercher, contribuer",
++      "story": "Les étudiants consultent les meilleures ressources pédagogiques à leur rythme. Les professeurs exercent leurs talents de synthèse, de mentorat, de recherche, de curation et d’évaluation plutôt que de répéter des exposés disponibles. Orgo organise des mini-colloques, des équipes interdisciplinaires et des activités de certification. Les contributions individuelles et les évaluations sont conservées; les étudiants peuvent s’absenter et reprendre sans perdre le fil. Les modalités de certification sont expérimentales."
++    },
++    "en": {
++      "title": "Agile university — learn, research, contribute",
++      "story": "Students use high-quality learning resources at their own pace. Professors exercise synthesis, mentoring, research, curation and assessment skills rather than repeat available lectures. Orgo coordinates mini-colloquia, interdisciplinary teams and certification activities. Individual contributions and assessments are preserved; students can take leave and resume. Certification arrangements are experimental."
++    },
++    "systems": [
++      "Ékole",
++      "Akor",
++      "Orgo",
++      "EkoH",
++      "SmartVote",
++      "Konnaxion",
++      "Katalyse",
++      "Kristal"
++    ]
++  },
++  {
++    "world_key": "ksm-police-ops",
++    "order": 5,
++    "fr": {
++      "title": "PoliceOps — un policier mieux informé",
++      "story": "Lors d’un contrôle routier simulé, un policier consulte les dispositions et procédures applicables, leurs exceptions et leurs versions. Il explique les droits du citoyen dans une langue qualifiée, imprime les textes pertinents et prépare un rapport à réviser. Une recherche locale reste disponible sans IA générative."
++    },
++    "en": {
++      "title": "PoliceOps — an informed officer",
++      "story": "During a simulated traffic stop, an officer consults applicable rules and procedures, exceptions and versions. The officer explains rights in a qualified language, prints relevant texts and prepares a report for review. Local search remains available without generative AI."
++    },
++    "systems": [
++      "PoliceOps",
++      "Kristal-Law",
++      "Kor",
++      "diK",
++      "SemantiK Architect",
++      "Orgo"
++    ]
++  },
++  {
++    "world_key": "ksm-hospital-ops",
++    "order": 6,
++    "fr": {
++      "title": "HospitalOps — un hôpital qui parle ma langue",
++      "story": "Un patient innu quitte sa communauté pour plusieurs examens. Kor l’accompagne en innu-aimun, à l’écrit et à l’oral, depuis le transport et l’hébergement jusqu’à son retour. À l’hôpital il est guidé vers le laboratoire, l’imagerie, la cafétéria, l’infirmière et le médecin. Un retard entraîne une réorganisation du rendez-vous et du retour. Les consignes de sortie approuvées sont imprimées et disponibles en audio. Les ressources linguistiques et les réservations sont à qualifier."
++    },
++    "en": {
++      "title": "HospitalOps — a hospital that speaks my language",
++      "story": "An Innu patient travels from his community for several tests. Kor supports him in written and spoken Innu-aimun from transport and accommodation through the return trip. At the hospital it guides him to the laboratory, imaging, cafeteria, nurse and physician. A delay triggers rescheduling of visits and return transport. Approved discharge instructions are available in print and audio. Language resources and bookings require qualification."
++    },
++    "systems": [
++      "HospitalOps",
++      "MediKristal",
++      "Orgo",
++      "Kor",
++      "diK",
++      "SemantiK Architect"
++    ]
++  },
++  {
++    "world_key": "ksm-health-continuity",
++    "order": 7,
++    "fr": {
++      "title": "MediKristal — une médecine augmentée par la connaissance",
++      "story": "Les professionnels examinent des observations, hypothèses, examens et contre-indications dans un modèle structuré issu de références reconnues. Ils peuvent consulter les connaissances ou utiliser des processus qualifiés orchestrés par Orgo. Les échanges minimisent les identités civiles et distinguent les observations des conclusions; les professionnels gardent l’autorité clinique."
++    },
++    "en": {
++      "title": "MediKristal — knowledge-supported medicine",
++      "story": "Professionals examine observations, hypotheses, tests and contraindications in a structured model grounded in recognized references. They may consult knowledge or use qualified processes coordinated by Orgo. Exchanges minimize civil identity data and distinguish observations from conclusions; clinical authority remains human."
++    },
++    "systems": [
++      "MediKristal",
++      "HospitalOps",
++      "Kristal",
++      "Orgo",
++      "Interaction Kernel"
++    ]
++  },
++  {
++    "world_key": "ksm-credentials",
++    "order": 8,
++    "fr": {
++      "title": "EkoH — mes compétences deviennent utiles",
++      "story": "Une personne présente les compétences qu’elle souhaite partager : métier, premiers secours, musique ou expérience communautaire. Des attestations contextualisées permettent de découvrir des contributions pertinentes. Elle choisit ses disponibilités et peut refuser une sollicitation. Le portefeuille est contrôlé par son titulaire; aucun score social global n’est créé."
++    },
++    "en": {
++      "title": "EkoH — put my skills to use",
++      "story": "A person shares selected skills such as a trade, first aid, music or community experience. Contextual attestations help discover relevant contributions. The person chooses availability and can decline requests. The portfolio remains under the holder’s control; there is no global social score."
++    },
++    "systems": [
++      "EkoH",
++      "Konnaxion",
++      "Keen Konnect",
++      "SmartVote",
++      "Kor",
++      "Orgo"
++    ]
++  },
++  {
++    "world_key": "ksm-vehicle-diagnostics",
++    "order": 9,
++    "fr": {
++      "title": "VehiculeDiag — comprendre avant de remplacer",
++      "story": "Un mécanicien examine le graphe fonctionnel d’un véhicule qui ne démarre pas. Les observations synthétiques écartent certaines hypothèses, et les connaissances sur les composants permettent de justifier les prochaines vérifications. Un collègue enrichit le modèle après revue. Le modèle générique ne remplace pas les consignes du constructeur."
++    },
++    "en": {
++      "title": "VehiculeDiag — understand before replacing",
++      "story": "A mechanic explores a functional graph of a vehicle that will not start. Synthetic observations eliminate some hypotheses, and component knowledge supports the next checks. A colleague enriches the model after review. The generic model does not replace manufacturer instructions."
++    },
++    "systems": [
++      "VehiculeDiag",
++      "Kristal",
++      "Kor",
++      "Konnaxion",
++      "EkoH",
++      "Orgo"
++    ]
++  },
++  {
++    "world_key": "ksm-recipes",
++    "order": 10,
++    "fr": {
++      "title": "Kristal Recipes — un atlas culinaire vivant",
++      "story": "Une famille compose un repas selon ses ingrédients et ses équipements. Les recettes représentent des transformations, des quantités et des variantes. Les cuisiniers partagent des observations et reçoivent le crédit de leurs améliorations. Une substitution candidate reste distincte d’une variante validée."
++    },
++    "en": {
++      "title": "Kristal Recipes — a living culinary atlas",
++      "story": "A family plans a meal around available ingredients and equipment. Recipes represent transformations, quantities and variants. Cooks share observations and retain credit for improvements. Candidate substitutions remain distinct from reviewed variants."
++    },
++    "systems": [
++      "Kristal Recipes",
++      "Kristal",
++      "Konnaxion",
++      "SemantiK Architect",
++      "EkoH",
++      "Orgo"
++    ]
++  },
++  {
++    "world_key": "ksm-math-atlas",
++    "order": 11,
++    "fr": {
++      "title": "Kristal Math — du jeune autodidacte à l’Université Laval",
++      "story": "Un jeune travaille seul sur une idée mathématique originale, publie un raisonnement versionné et enrichit ses échanges avec l’IA à partir de Kristals. Des personnes discernent sa valeur tôt. Son professeur de mathématiques examine la démonstration, puis le département et des spécialistes poursuivent la revue. Dans ce scénario fictif, des chercheurs de l’Université Laval reconnaissent une contribution dans un périmètre explicite. L’attribution initiale, les objections, les améliorations et le crédit des soutiens précoces corroborés demeurent visibles."
++    },
++    "en": {
++      "title": "Kristal Math — from a young independent thinker to Université Laval",
++      "story": "A young independent thinker publishes a versioned original mathematical argument and uses Kristals to enrich AI conversations. Some readers see its value early. A mathematics teacher reviews it, then the department and specialists examine it further. In this fictional scenario, researchers at Université Laval recognize a contribution within explicit scope. Original attribution, objections, improvements and credit for corroborated early discernment remain visible."
++    },
++    "systems": [
++      "Kristal Math",
++      "Katalyse",
++      "Konnaxion",
++      "EkoH",
++      "SmartVote",
++      "Kompiler",
++      "Orgo"
++    ]
++  },
++  {
++    "world_key": "ksm-news-evidence",
++    "order": 12,
++    "fr": {
++      "title": "Journalisme — une information qui conserve ses racines",
++      "story": "Des journalistes comparent des sources institutionnelles, des témoignages et des vidéos. Ils distinguent les faits établis, les affirmations et les interprétations. Une source corrigée déclenche des demandes de révision des publications dépendantes. Le reportage sur la performance de Jérémie peut servir d’exemple, sans partage automatique de données entre Worlds."
++    },
++    "en": {
++      "title": "Journalism — information with traceable roots",
++      "story": "Journalists compare institutional sources, testimony and video. They distinguish established facts, claims and interpretation. A corrected source triggers review requests for dependent publications. Reporting on Jérémie’s performance may serve as an example, without automatic cross-World data sharing."
++    },
++    "systems": [
++      "Kristal",
++      "Médiathèque",
++      "Konnaxion",
++      "Konstellation",
++      "ethiKos",
++      "Orgo"
++    ]
++  },
++  {
++    "world_key": "ksm-jeremie",
++    "order": 13,
++    "fr": {
++      "title": "Jérémie — dix minutes de liberté",
++      "story": "Lors d’une manifestation mouvementée devant le Parlement de Québec, Jérémie danse furieusement sur les marches. Un policier consulte et imprime les références juridiques pertinentes, puis les lui remet. Après vérification de l’autorité et des conditions d’occupation, il propose une pelouse autorisée. Jérémie lui demande d’annoncer le spectacle. Ils s’entendent sur dix minutes; le policier annonce la prestation et y assiste. Le public applaudit et les vidéos deviennent virales dans la simulation. L’entente ne constitue pas une exception légale ni un permis."
++    },
++    "en": {
++      "title": "Jérémie — ten minutes of freedom",
++      "story": "During a lively demonstration at Québec’s Parliament, Jérémie dances fiercely on the steps. An officer consults and prints relevant legal references and gives them to him. After checking the competent authority and occupancy conditions, the officer suggests an authorized lawn. Jérémie asks the officer to announce the show. They agree on ten minutes; the officer announces and attends. The audience applauds and videos go viral in the simulation. The agreement is not a statutory exception or permit."
++    },
++    "systems": [
++      "PoliceOps",
++      "Kristal-Law",
++      "Kor",
++      "Orgo",
++      "Konnaxion",
++      "Kreative",
++      "Médiathèque",
++      "ethiKos"
++    ]
++  }
++]
+diff --git a/src/pages/[lang]/worlds/index.astro b/src/pages/[lang]/worlds/index.astro
+new file mode 100644
+index 0000000..7c59b2d
+--- /dev/null
++++ b/src/pages/[lang]/worlds/index.astro
+@@ -0,0 +1,25 @@
++---
++import BaseLayout from '../../../layouts/BaseLayout.astro';
++import { locales, type Locale } from '../../../i18n/ui';
++import worlds from '../../../data/mosaic-worlds.v1.json';
++export function getStaticPaths(){ return locales.map((lang) => ({params:{lang}})); }
++const locale = Astro.params.lang as Locale;
++const fr = locale === 'fr';
++const title = fr ? '13 mondes à découvrir' : '13 worlds to discover';
++---
++<BaseLayout locale={locale} title={`${title} | Koali`} description={fr ? 'Treize situations humaines simulées, en préparation pour Koali.' : 'Thirteen human situations in preparation for Koali.'}>
++  <section class="worlds">
++    <a href={`/${locale}/uses/`}>{fr ? 'Atlas des 36 problèmes' : '36-problem atlas'}</a>
++    <h1>{title}</h1>
++    <p>{fr ? 'Des situations reconnaissables, de la vie quotidienne aux services publics. Collection candidate : les intégrations natives et les partenariats ne sont pas confirmés.' : 'Recognizable situations from daily life to public services. Candidate collection: native integrations and partnerships are not confirmed.'}</p>
++    <nav class="tiles" aria-label={fr ? 'Mondes' : 'Worlds'}>
++      {worlds.map(w => <a class="tile" href={`#${w.world_key}`}><span class="num" aria-hidden="true">{String(w.order).padStart(2,'0')}</span><strong>{w[locale].title}</strong></a>)}
++    </nav>
++    <div class="details">
++      {worlds.map(w => <article id={w.world_key}><h2>{String(w.order).padStart(2,'0')} — {w[locale].title}</h2><p>{w[locale].story}</p><p class="systems">{w.systems.join(' · ')}</p><small>{fr ? 'World proposé — accès natif non qualifié.' : 'Proposed World — native access not qualified.'}</small></article>)}
++    </div>
++  </section>
++</BaseLayout>
++<style>
++.worlds{max-width:1100px;margin:0 auto;padding:2rem 1rem 4rem;line-height:1.55}.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:.8rem;margin:2rem 0}.tile{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:125px;text-align:center;padding:1rem;border:1px solid #1e6864;border-radius:12px;color:inherit;text-decoration:none}.tile:hover,.tile:focus-visible{outline:3px solid #1e6864;outline-offset:3px}.num{display:grid;place-items:center;width:38px;height:44px;background:#1e6864;color:white;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);margin-bottom:.5rem}.details{display:grid;gap:1rem}.details article{scroll-margin-top:2rem;border:1px solid #1e68646b;border-radius:10px;padding:1rem 1.4rem}.details h2{font-size:1.25rem;margin:0 0 .6rem}.systems{font-weight:600;color:inherit}small{opacity:.85}
++</style>

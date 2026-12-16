@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { locales, type Locale } from '../../../i18n/ui';
+import worlds from '../../../data/mosaic-worlds.v1.json';
+export function getStaticPaths(){ return locales.map((lang) => ({params:{lang}})); }
+const locale = Astro.params.lang as Locale;
+const fr = locale === 'fr';
+const title = fr ? '13 mondes à découvrir' : '13 worlds to discover';
+---
+<BaseLayout locale={locale} title={`${title} | Koali`} description={fr ? 'Treize situations humaines simulées, en préparation pour Koali.' : 'Thirteen human situations in preparation for Koali.'}>
+  <section class="worlds">
+    <p class="archive-link"><a href={`/${locale}/archive/`}>{fr ? 'Archives — les 36 scénarios historiques' : 'Archive — 36 historical scenarios'}</a></p>
+    <h1>{title}</h1>
+    <p>{fr ? 'Des situations reconnaissables, de la vie quotidienne aux services publics. Collection actuelle de scénarios : les intégrations natives et les partenariats ne sont pas confirmés.' : 'Recognizable situations from daily life to public services. Current scenario collection: native integrations and partnerships are not confirmed.'}</p>
+    <nav class="tiles" aria-label={fr ? 'Mondes' : 'Worlds'}>
+      {worlds.map(w => <a class="tile" href={`#${w.world_key}`}><span class="num" aria-hidden="true">{String(w.order).padStart(2,'0')}</span><strong>{w[locale].title}</strong></a>)}
+    </nav>
+    <div class="details">
+      {worlds.map(w => <article id={w.world_key}><h2>{String(w.order).padStart(2,'0')} — {w[locale].title}</h2><p>{w[locale].story}</p><p class="systems">{w.systems.join(' · ')}</p><small>{fr ? 'Pack natif candidat — accès runtime non qualifié.' : 'Native candidate pack — runtime access not qualified.'}</small> <a class="world-link" href={`/${locale}/worlds/${w.world_key}/`}>{fr ? 'Fiche du World' : 'World details'}</a></article>)}
+    </div>
+  </section>
+</BaseLayout>
+<style>
+.worlds{max-width:1100px;margin:0 auto;padding:2rem 1rem 4rem;line-height:1.55}.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:.8rem;margin:2rem 0}.tile{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:125px;text-align:center;padding:1rem;border:1px solid #1e6864;border-radius:12px;color:inherit;text-decoration:none}.tile:hover,.tile:focus-visible{outline:3px solid #1e6864;outline-offset:3px}.num{display:grid;place-items:center;width:38px;height:44px;background:#1e6864;color:white;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);margin-bottom:.5rem}.details{display:grid;gap:1rem}.details article{scroll-margin-top:2rem;border:1px solid #1e68646b;border-radius:10px;padding:1rem 1.4rem}.details h2{font-size:1.25rem;margin:0 0 .6rem}.systems{font-weight:600;color:inherit}small{opacity:.85}
+</style>

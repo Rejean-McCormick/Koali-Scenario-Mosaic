@@ -1,0 +1,127 @@
+{
+  "schema_version": "orgo.scenario.v1",
+  "scenario": {
+    "id": "ksm-health-continuity-t3-041",
+    "title": "[DEMO] T3 — Revue par le professionnel",
+    "description": "L’automatisation ne peut franchir une étape non qualifiée. / Une aide consultative reste utile lorsque le workflow n’est pas admis.",
+    "synthetic": true,
+    "epistemic_status": "synthetic_demo_fixture",
+    "correlation_id": "corr.ksm-health-continuity-t3.041"
+  },
+  "operations": [
+    {
+      "op": "publish_workflow",
+      "ref": "workflow.main",
+      "code": "ksm_health_continuity_t3_041",
+      "content": {
+        "rules": [
+          {
+            "id": "ksm_health_continuity_t3_041",
+            "enabled": true,
+            "match": {
+              "source": "API",
+              "type": "ksm_health_continuity_t3"
+            },
+            "actions": [
+              {
+                "type": "CREATE_CASE",
+                "input": {
+                  "title": "$signal.title",
+                  "description": "$signal.description",
+                  "label": "$signal.label",
+                  "severity": "$signal.severity",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-health-continuity",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T3",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-health-continuity-t3"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-health-continuity/T3] Vérifier les limites du modèle",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-health-continuity",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T3",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-health-continuity-t3",
+                    "step_ref": "ksm-health-continuity-t3-task-01"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-health-continuity/T3] Soumettre les conclusions au clinicien",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-health-continuity",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T3",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-health-continuity-t3",
+                    "step_ref": "ksm-health-continuity-t3-task-02"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "op": "create_signal",
+      "ref": "signal.main",
+      "workflow_ref": "workflow.main",
+      "input": {
+        "source": "api",
+        "external_reference": "ksm-health-continuity-t3:0.4.1",
+        "type": "ksm_health_continuity_t3",
+        "category": "request",
+        "severity": "MODERATE",
+        "label": "2.11",
+        "title": "[ksm-health-continuity/T3] Revue par le professionnel",
+        "description": "L’automatisation ne peut franchir une étape non qualifiée. / Une aide consultative reste utile lorsque le workflow n’est pas admis.",
+        "payload": {
+          "synthetic": true,
+          "epistemic_status": "synthetic_demo_fixture",
+          "world_key": "ksm-health-continuity",
+          "universe_key": "koali-scenario-mosaic",
+          "checkpoint": "T3",
+          "release": "0.4.1",
+          "review_only": true,
+          "scenario_topic_ref": "ksm-health-continuity-t3"
+        }
+      }
+    },
+    {
+      "op": "wait_signal",
+      "signal_ref": "signal.main",
+      "timeout_seconds": 30
+    }
+  ]
+}

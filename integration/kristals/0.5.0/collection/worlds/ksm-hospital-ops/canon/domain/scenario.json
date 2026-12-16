@@ -1,0 +1,447 @@
+{
+  "format": "koali.scenario-mosaic.world/1.0-candidate",
+  "world_key": "ksm-hospital-ops",
+  "universe_key": "koali-scenario-mosaic",
+  "revision": "0.5.0",
+  "synthetic": true,
+  "visibility": "private",
+  "classification": {
+    "primary_archetype": "ARK-04",
+    "usage_profiles": [
+      "PRF-17"
+    ],
+    "supporting_archetypes": [
+      "ARK-14",
+      "ARK-11",
+      "ARK-18"
+    ],
+    "organization": "single",
+    "assembly": "operations-protocoles",
+    "classification_authority": "descriptive_only"
+  },
+  "editorial": {
+    "world_key": "ksm-hospital-ops",
+    "order": 6,
+    "fr": {
+      "title": "HospitalOps — un hôpital qui parle ma langue",
+      "story": "Un patient innu quitte sa communauté pour plusieurs examens. Kor l’accompagne en innu-aimun, à l’écrit et à l’oral, depuis le transport et l’hébergement jusqu’à son retour. À l’hôpital il est guidé vers le laboratoire, l’imagerie, la cafétéria, l’infirmière et le médecin. Un retard entraîne une réorganisation du rendez-vous et du retour. Les consignes de sortie approuvées sont imprimées et disponibles en audio. Les ressources linguistiques et les réservations sont à qualifier."
+    },
+    "en": {
+      "title": "HospitalOps — a hospital that speaks my language",
+      "story": "An Innu patient travels from his community for several tests. Kor supports him in written and spoken Innu-aimun from transport and accommodation through the return trip. At the hospital it guides him to the laboratory, imaging, cafeteria, nurse and physician. A delay triggers rescheduling of visits and return transport. Approved discharge instructions are available in print and audio. Language resources and bookings require qualification."
+    },
+    "systems": [
+      "HospitalOps",
+      "MediKristal",
+      "Orgo",
+      "Kor",
+      "diK",
+      "SemantiK Architect"
+    ]
+  },
+  "design": {
+    "roles": [
+      "patient",
+      "agent de liaison",
+      "transporteur",
+      "hébergement",
+      "infirmière",
+      "médecin",
+      "interprète"
+    ],
+    "konnaxion": [
+      "ressources de langue gouvernées par la communauté",
+      "retours anonymisés et autorisés"
+    ],
+    "orgo_checkpoints": [
+      "T0 demande transport et coucher",
+      "T1 confirmations",
+      "T2 accueil et navigation",
+      "T3 examen retardé",
+      "T4 réorganisation",
+      "T5 sortie et retour"
+    ],
+    "acceptance": [
+      "pas de réservation fictive déclarée confirmée",
+      "repas compatible avec consignes validées",
+      "recours à interprète",
+      "audio validé par locuteurs",
+      "données minimales et accès par rôle"
+    ]
+  },
+  "actors": [
+    {
+      "key": "ksm-hospital-ops-a01",
+      "username": "demo_ksm_hospital_ops_01",
+      "display_name": "Mathieu",
+      "email": "demo_ksm_hospital_ops_01@example.test",
+      "role": "patient innu fictif",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-hospital-ops-a02",
+      "username": "demo_ksm_hospital_ops_02",
+      "display_name": "Anne",
+      "email": "demo_ksm_hospital_ops_02@example.test",
+      "role": "coordonnatrice",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-hospital-ops-a03",
+      "username": "demo_ksm_hospital_ops_03",
+      "display_name": "Marie",
+      "email": "demo_ksm_hospital_ops_03@example.test",
+      "role": "infirmière",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-hospital-ops-a04",
+      "username": "demo_ksm_hospital_ops_04",
+      "display_name": "Paul",
+      "email": "demo_ksm_hospital_ops_04@example.test",
+      "role": "agent de transport",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-hospital-ops-a05",
+      "username": "demo_ksm_hospital_ops_05",
+      "display_name": "Élise",
+      "email": "demo_ksm_hospital_ops_05@example.test",
+      "role": "réviseuse linguistique",
+      "is_ethikos_elite": false
+    }
+  ],
+  "persona_profiles": {
+    "ksm-hospital-ops-a01": {
+      "persona_type": "simulated_person",
+      "account_type": "human",
+      "is_klone": true,
+      "simulation_eligible": true,
+      "external_referents": {
+        "scenario_actor_ref": "ksm-hospital-ops-a01"
+      },
+      "knowledge_projection": {
+        "authority": "synthetic_scenario_only"
+      }
+    },
+    "ksm-hospital-ops-a02": {
+      "persona_type": "simulated_person",
+      "account_type": "human",
+      "is_klone": true,
+      "simulation_eligible": true,
+      "external_referents": {
+        "scenario_actor_ref": "ksm-hospital-ops-a02"
+      },
+      "knowledge_projection": {
+        "authority": "synthetic_scenario_only"
+      }
+    },
+    "ksm-hospital-ops-a03": {
+      "persona_type": "simulated_person",
+      "account_type": "human",
+      "is_klone": true,
+      "simulation_eligible": true,
+      "external_referents": {
+        "scenario_actor_ref": "ksm-hospital-ops-a03"
+      },
+      "knowledge_projection": {
+        "authority": "synthetic_scenario_only"
+      }
+    },
+    "ksm-hospital-ops-a04": {
+      "persona_type": "simulated_person",
+      "account_type": "human",
+      "is_klone": true,
+      "simulation_eligible": true,
+      "external_referents": {
+        "scenario_actor_ref": "ksm-hospital-ops-a04"
+      },
+      "knowledge_projection": {
+        "authority": "synthetic_scenario_only"
+      }
+    },
+    "ksm-hospital-ops-a05": {
+      "persona_type": "simulated_person",
+      "account_type": "human",
+      "is_klone": true,
+      "simulation_eligible": true,
+      "external_referents": {
+        "scenario_actor_ref": "ksm-hospital-ops-a05"
+      },
+      "knowledge_projection": {
+        "authority": "synthetic_scenario_only"
+      }
+    }
+  },
+  "categories": [
+    {
+      "key": "ksm-hospital-ops",
+      "name": "HospitalOps — un hôpital qui parle ma langue",
+      "description": "Récit synthétique à examiner; aucun fait réel."
+    }
+  ],
+  "scenes": [
+    {
+      "checkpoint": "T0",
+      "topic": {
+        "key": "ksm-hospital-ops-t0",
+        "title": "[DEMO] T0 — Avant de quitter la communauté",
+        "description": "Scène fictive : T0 demande transport et coucher. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-hospital-ops"
+      },
+      "contributions": [
+        {
+          "key": "ksm-hospital-ops-t0-a",
+          "topic": "ksm-hospital-ops-t0",
+          "actor": "ksm-hospital-ops-a01",
+          "side": "neutral",
+          "content": "Je préfère recevoir les informations écrites et parlées en innu-aimun. J’ai besoin d’un transport et d’un coucher."
+        },
+        {
+          "key": "ksm-hospital-ops-t0-b",
+          "topic": "ksm-hospital-ops-t0",
+          "actor": "ksm-hospital-ops-a02",
+          "side": "neutral",
+          "content": "Nous devons confirmer la prise en charge et les besoins, sans présumer de leur couverture."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-hospital-ops-t0-task-01",
+          "title": "Examiner les demandes de transport et de nuitée",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-hospital-ops-t0-task-02",
+          "title": "Vérifier la langue et la variété souhaitées",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    },
+    {
+      "checkpoint": "T1",
+      "topic": {
+        "key": "ksm-hospital-ops-t1",
+        "title": "[DEMO] T1 — Transport et hébergement confirmés",
+        "description": "Scène fictive : T1 confirmations. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-hospital-ops"
+      },
+      "contributions": [
+        {
+          "key": "ksm-hospital-ops-t1-a",
+          "topic": "ksm-hospital-ops-t1",
+          "actor": "ksm-hospital-ops-a04",
+          "side": "neutral",
+          "content": "Les options doivent être confirmées avant de présenter une réservation comme acquise."
+        },
+        {
+          "key": "ksm-hospital-ops-t1-b",
+          "topic": "ksm-hospital-ops-t1",
+          "actor": "ksm-hospital-ops-a05",
+          "side": "neutral",
+          "content": "Les instructions doivent être relues par des locuteurs qualifiés."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-hospital-ops-t1-task-01",
+          "title": "Vérifier les confirmations simulées",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-hospital-ops-t1-task-02",
+          "title": "Préparer les indications écrites et audio autorisées",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    },
+    {
+      "checkpoint": "T2",
+      "topic": {
+        "key": "ksm-hospital-ops-t2",
+        "title": "[DEMO] T2 — Accueil et orientation intérieure",
+        "description": "Scène fictive : T2 accueil et navigation. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-hospital-ops"
+      },
+      "contributions": [
+        {
+          "key": "ksm-hospital-ops-t2-a",
+          "topic": "ksm-hospital-ops-t2",
+          "actor": "ksm-hospital-ops-a01",
+          "side": "neutral",
+          "content": "Je veux trouver le laboratoire, l’imagerie, la cafétéria et le bureau de l’infirmière."
+        },
+        {
+          "key": "ksm-hospital-ops-t2-b",
+          "topic": "ksm-hospital-ops-t2",
+          "actor": "ksm-hospital-ops-a03",
+          "side": "neutral",
+          "content": "Les consignes de préparation et de déplacement doivent être compatibles."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-hospital-ops-t2-task-01",
+          "title": "Vérifier le plan des destinations et les accès",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-hospital-ops-t2-task-02",
+          "title": "Préparer le parcours linguistique et une aide humaine",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    },
+    {
+      "checkpoint": "T3",
+      "topic": {
+        "key": "ksm-hospital-ops-t3",
+        "title": "[DEMO] T3 — L’examen est retardé",
+        "description": "Scène fictive : T3 examen retardé. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-hospital-ops"
+      },
+      "contributions": [
+        {
+          "key": "ksm-hospital-ops-t3-a",
+          "topic": "ksm-hospital-ops-t3",
+          "actor": "ksm-hospital-ops-a03",
+          "side": "neutral",
+          "content": "Le rendez-vous change; les consignes alimentaires restent soumises à validation."
+        },
+        {
+          "key": "ksm-hospital-ops-t3-b",
+          "topic": "ksm-hospital-ops-t3",
+          "actor": "ksm-hospital-ops-a01",
+          "side": "neutral",
+          "content": "Mon transport de retour risque de partir avant la fin."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-hospital-ops-t3-task-01",
+          "title": "Réexaminer les rendez-vous et restrictions",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-hospital-ops-t3-task-02",
+          "title": "Informer la coordination du risque logistique",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    },
+    {
+      "checkpoint": "T4",
+      "topic": {
+        "key": "ksm-hospital-ops-t4",
+        "title": "[DEMO] T4 — Le parcours est réorganisé",
+        "description": "Scène fictive : T4 réorganisation. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-hospital-ops"
+      },
+      "contributions": [
+        {
+          "key": "ksm-hospital-ops-t4-a",
+          "topic": "ksm-hospital-ops-t4",
+          "actor": "ksm-hospital-ops-a02",
+          "side": "neutral",
+          "content": "Je propose une solution de retour ou une nuit supplémentaire à confirmer."
+        },
+        {
+          "key": "ksm-hospital-ops-t4-b",
+          "topic": "ksm-hospital-ops-t4",
+          "actor": "ksm-hospital-ops-a04",
+          "side": "neutral",
+          "content": "Je dois vérifier la disponibilité avant de confirmer."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-hospital-ops-t4-task-01",
+          "title": "Demander les nouvelles confirmations",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-hospital-ops-t4-task-02",
+          "title": "Préparer une notification écrite et parlée révisée",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    },
+    {
+      "checkpoint": "T5",
+      "topic": {
+        "key": "ksm-hospital-ops-t5",
+        "title": "[DEMO] T5 — Le retour dans la communauté",
+        "description": "Scène fictive : T5 sortie et retour. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-hospital-ops"
+      },
+      "contributions": [
+        {
+          "key": "ksm-hospital-ops-t5-a",
+          "topic": "ksm-hospital-ops-t5",
+          "actor": "ksm-hospital-ops-a01",
+          "side": "neutral",
+          "content": "Je souhaite pouvoir relire et réécouter les instructions chez moi."
+        },
+        {
+          "key": "ksm-hospital-ops-t5-b",
+          "topic": "ksm-hospital-ops-t5",
+          "actor": "ksm-hospital-ops-a05",
+          "side": "neutral",
+          "content": "Les versions doivent conserver le sens et être approuvées; sinon un interprète intervient."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-hospital-ops-t5-task-01",
+          "title": "Faire approuver les instructions de sortie",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-hospital-ops-t5-task-02",
+          "title": "Confirmer le transport de retour",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-hospital-ops-t5-task-03",
+          "title": "Préparer les ressources hors ligne qualifiées",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    }
+  ],
+  "knowledge_links": [
+    {
+      "slug": "hospital-ops",
+      "title": "Kristal Hospital Ops",
+      "state_ref": "urn:kristal:state:hospital-ops",
+      "state_logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:b63ef283d0df19b53478ca065d7d1f73619ce843fbcb140a57ca8bf1768ac3cc"
+      },
+      "surface_digest": "sha256:8f30b0fd314284f5f0941413683bf8f519d8bf8d7afab9774aef9e3b79c2338c",
+      "usage": "context_reference_only_not_evidence_of_scenario_or_authority"
+    }
+  ],
+  "knowledge_gaps": [
+    "Qualified Innu-aimun written/audio instructions; actual transport and lodging operations."
+  ],
+  "execution_policy": "independent review checkpoints; no automatic runtime assignment, publication or authority"
+}

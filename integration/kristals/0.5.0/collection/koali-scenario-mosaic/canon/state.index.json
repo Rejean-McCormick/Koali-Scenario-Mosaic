@@ -1,0 +1,112 @@
+{
+  "format": "kristal.authoring-state-index/2.0.0",
+  "canonical_artifacts": [
+    {
+      "artifact_id": "urn:kristal:state:koali-scenario-mosaic:collection",
+      "path": "canon/domain/collection.json",
+      "logical_contract": {
+        "id": "koali.scenario-mosaic.collection",
+        "version": "1.0-candidate"
+      },
+      "commitment": {
+        "mode": "compute-json-jcs",
+        "profile": "kristal.logical/jcs-sha256-v1"
+      }
+    }
+  ],
+  "external_references": [
+    {
+      "state_ref": "urn:kristal:state:ksm-roadworks",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:30e0a00ca0a9b132590b96f75cf38749ca6865a42805b68a872812da6fd7d114"
+      }
+    },
+    {
+      "state_ref": "urn:kristal:state:ksm-ekole",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:9a205da941edebb5854dd45d1c56b5c48f394f724076e0bd830f00ef2c2f3b2d"
+      }
+    },
+    {
+      "state_ref": "urn:kristal:state:ksm-ekole-secondary",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:f2bfa85f712a6f1c75ec8472c1e4893d20b56d6765500a122c3bfa29c21ca6b4"
+      }
+    },
+    {
+      "state_ref": "urn:kristal:state:ksm-university",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:1fdb228412b0be09f49ea68b8a9cccbea3f8ea7533f0e96e4d8257b35d7ffe88"
+      }
+    },
+    {
+      "state_ref": "urn:kristal:state:ksm-police-ops",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:1001bea23510085a3ee67d84a6bedb56b5372bf96316c4b9b027dcb2090e7b77"
+      }
+    },
+    {
+      "state_ref": "urn:kristal:state:ksm-hospital-ops",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:02d34b52e76df746bf0aa8af6c6ab1270a8b9baa68b9d99a1eed8b63ffbb86d2"
+      }
+    },
+    {
+      "state_ref": "urn:kristal:state:ksm-health-continuity",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:33d8815ffe6c200910ed985cdaec60e4990dd3db567bf0ab477162e2ba297aa8"
+      }
+    },
+    {
+      "state_ref": "urn:kristal:state:ksm-credentials",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:3223ef82d6f2b35455c0955ef8fa2b5b2ac0515a36ac6836aa1faefe69d1437d"
+      }
+    },
+    {
+      "state_ref": "urn:kristal:state:ksm-vehicle-diagnostics",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:6ced731837bba65abace5155d1863047482600b0adf66f9b9229adcda1050895"
+      }
+    },
+    {
+      "state_ref": "urn:kristal:state:ksm-recipes",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:18ba9b08459bca8326cf7d70155658b6c283888e2776b454123f40eeb1362018"
+      }
+    },
+    {
+      "state_ref": "urn:kristal:state:ksm-math-atlas",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:d70d74f44d26ab4800cf186ca2bb944ade226d64529bca2c5bc51d74d9fb38e5"
+      }
+    },
+    {
+      "state_ref": "urn:kristal:state:ksm-news-evidence",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:5bbf6baed98b7afc9447eac294eb3625a2a076f445a64127926f63f38d12cd08"
+      }
+    },
+    {
+      "state_ref": "urn:kristal:state:ksm-jeremie",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:b0074cb5710b2b7c2adebd862897bcd83e7fc1a1199f84eb3ba7db3233f24fee"
+      }
+    }
+  ],
+  "derived_artifacts": [],
+  "notes": "Register authoritative Logical Artifacts here. Physical materializations, indexes, caches and build outputs stay derived."
+}

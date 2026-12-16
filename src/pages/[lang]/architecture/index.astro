@@ -15,7 +15,7 @@ const desc = french
 <BaseLayout locale={locale} title={`${heading} | Koali`} description={desc}>
   <section class="architecture-page">
     <nav aria-label={french ? 'Fil d’Ariane' : 'Breadcrumb'} class="architecture-breadcrumb">
-      <a href={`/${locale}/uses/`}>{french ? 'Scénarios' : 'Scenarios'}</a>
+      <a href={`/${locale}/worlds/`}>{french ? 'Scénarios' : 'Scenarios'}</a>
       <span aria-hidden="true">/</span>
       <span>{heading}</span>
     </nav>
@@ -57,7 +57,7 @@ const desc = french
         ? 'Les exemples de la mosaïque illustrent des situations possibles; leur présence ne prouve pas que Koali les exécute déjà.'
         : 'Mosaic examples illustrate possible situations; their presence does not demonstrate that Koali already executes them.'}</p>
       <a href="https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem">{french ? 'Consulter la source architecturale' : 'View the architecture source'}</a>
-      <a href={`/${locale}/uses/`}>{french ? 'Retour aux scénarios' : 'Back to scenarios'}</a>
+      <a href={`/${locale}/worlds/`}>{french ? 'Retour aux scénarios' : 'Back to scenarios'}</a>
     </div>
   </section>
 </BaseLayout>

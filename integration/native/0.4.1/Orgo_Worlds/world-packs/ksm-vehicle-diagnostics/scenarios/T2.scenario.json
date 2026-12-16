@@ -1,0 +1,127 @@
+{
+  "schema_version": "orgo.scenario.v1",
+  "scenario": {
+    "id": "ksm-vehicle-diagnostics-t2-041",
+    "title": "[DEMO] T2 — Réduire les hypothèses",
+    "description": "Le graphe aide à distinguer les relations fonctionnelles des conjectures. / Je veux conserver aussi les hypothèses rejetées.",
+    "synthetic": true,
+    "epistemic_status": "synthetic_demo_fixture",
+    "correlation_id": "corr.ksm-vehicle-diagnostics-t2.041"
+  },
+  "operations": [
+    {
+      "op": "publish_workflow",
+      "ref": "workflow.main",
+      "code": "ksm_vehicle_diagnostics_t2_041",
+      "content": {
+        "rules": [
+          {
+            "id": "ksm_vehicle_diagnostics_t2_041",
+            "enabled": true,
+            "match": {
+              "source": "API",
+              "type": "ksm_vehicle_diagnostics_t2"
+            },
+            "actions": [
+              {
+                "type": "CREATE_CASE",
+                "input": {
+                  "title": "$signal.title",
+                  "description": "$signal.description",
+                  "label": "$signal.label",
+                  "severity": "$signal.severity",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-vehicle-diagnostics",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T2",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-vehicle-diagnostics-t2"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-vehicle-diagnostics/T2] Comparer les chemins fonctionnels",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-vehicle-diagnostics",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T2",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-vehicle-diagnostics-t2",
+                    "step_ref": "ksm-vehicle-diagnostics-t2-task-01"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-vehicle-diagnostics/T2] Documenter les raisons des exclusions",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-vehicle-diagnostics",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T2",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-vehicle-diagnostics-t2",
+                    "step_ref": "ksm-vehicle-diagnostics-t2-task-02"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "op": "create_signal",
+      "ref": "signal.main",
+      "workflow_ref": "workflow.main",
+      "input": {
+        "source": "api",
+        "external_reference": "ksm-vehicle-diagnostics-t2:0.4.1",
+        "type": "ksm_vehicle_diagnostics_t2",
+        "category": "request",
+        "severity": "MODERATE",
+        "label": "2.11",
+        "title": "[ksm-vehicle-diagnostics/T2] Réduire les hypothèses",
+        "description": "Le graphe aide à distinguer les relations fonctionnelles des conjectures. / Je veux conserver aussi les hypothèses rejetées.",
+        "payload": {
+          "synthetic": true,
+          "epistemic_status": "synthetic_demo_fixture",
+          "world_key": "ksm-vehicle-diagnostics",
+          "universe_key": "koali-scenario-mosaic",
+          "checkpoint": "T2",
+          "release": "0.4.1",
+          "review_only": true,
+          "scenario_topic_ref": "ksm-vehicle-diagnostics-t2"
+        }
+      }
+    },
+    {
+      "op": "wait_signal",
+      "signal_ref": "signal.main",
+      "timeout_seconds": 30
+    }
+  ]
+}

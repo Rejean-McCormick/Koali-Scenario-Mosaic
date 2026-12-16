@@ -1,0 +1,13 @@
+---
+import { renderWorldMosaic } from '../lib/world-mosaic.mjs';
+import type { Locale } from '../i18n/ui';
+import '../styles/mosaic.css';
+import '../styles/world-mosaic.css';
+const { locale='fr' as Locale }=Astro.props;
+---
+<Fragment set:html={renderWorldMosaic(locale)} />
+<script>
+  import '../scripts/mosaic.ts';
+  import '../scripts/preview-layout.ts';
+  import '../scripts/territory-repulsion.ts';
+</script>

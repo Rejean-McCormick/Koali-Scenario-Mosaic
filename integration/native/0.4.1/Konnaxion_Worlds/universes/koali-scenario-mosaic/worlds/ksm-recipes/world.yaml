@@ -1,0 +1,18 @@
+world_contract: kx-world-pack/v1
+world_key: ksm-recipes
+title: Kristal Recipes — un atlas culinaire vivant
+description: Une famille compose un repas selon ses ingrédients et ses équipements.
+  Les recettes représentent des transformations, des quantités et des variantes. Les
+  cuisiniers partagent des observations et reçoivent le crédit de leurs améliorations.
+  Une substitution candidate reste distincte d’une variante validée.
+pack_version: 0.4.1
+requires:
+  ethikos_scenario_schema: ethikos-demo-scenario/v3
+  host_contracts:
+  - kx-world-personas/v1
+scenarios:
+- scenarios/mosaic.json
+metadata:
+  language: fr
+  synthetic: true
+  release_status: candidate

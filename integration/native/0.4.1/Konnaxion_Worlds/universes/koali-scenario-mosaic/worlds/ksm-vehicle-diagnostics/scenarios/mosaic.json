@@ -1,0 +1,209 @@
+{
+  "schema_version": "ethikos-demo-scenario/v3",
+  "scenario_key": "ksm-vehicle-diagnostics",
+  "scenario_title": "VehiculeDiag — comprendre avant de remplacer",
+  "mode": "replace_scenario",
+  "metadata": {
+    "description": "Un mécanicien examine le graphe fonctionnel d’un véhicule qui ne démarre pas. Les observations synthétiques écartent certaines hypothèses, et les connaissances sur les composants permettent de justifier les prochaines vérifications. Un collègue enrichit le modèle après revue. Le modèle générique ne remplace pas les consignes du constructeur.",
+    "language": "fr",
+    "world_key": "ksm-vehicle-diagnostics",
+    "universe_key": "koali-scenario-mosaic",
+    "simulation": true,
+    "simulation_only": true,
+    "persona_contract": "kx-world-personas/v1",
+    "persona_projection": {
+      "mode": "identity_binding_only",
+      "epistemic_authority": "external"
+    },
+    "actor_profiles": {
+      "ksm-vehicle-diagnostics-a01": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-vehicle-diagnostics-a01"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-vehicle-diagnostics-a02": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-vehicle-diagnostics-a02"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-vehicle-diagnostics-a03": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-vehicle-diagnostics-a03"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      }
+    },
+    "checkpoint_policy": "Static narrative review; not runtime state or attestations."
+  },
+  "actors": [
+    {
+      "key": "ksm-vehicle-diagnostics-a01",
+      "username": "demo_ksm_vehicle_diagnostics_01",
+      "display_name": "Éric",
+      "email": "demo_ksm_vehicle_diagnostics_01@example.test",
+      "role": "mécanicien",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-vehicle-diagnostics-a02",
+      "username": "demo_ksm_vehicle_diagnostics_02",
+      "display_name": "Sonia",
+      "email": "demo_ksm_vehicle_diagnostics_02@example.test",
+      "role": "apprentie",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-vehicle-diagnostics-a03",
+      "username": "demo_ksm_vehicle_diagnostics_03",
+      "display_name": "Patrick",
+      "email": "demo_ksm_vehicle_diagnostics_03@example.test",
+      "role": "propriétaire",
+      "is_ethikos_elite": false
+    }
+  ],
+  "categories": [
+    {
+      "key": "ksm-vehicle-diagnostics",
+      "name": "VehiculeDiag — comprendre avant de remplacer",
+      "description": "Récit synthétique à examiner; aucun fait réel."
+    }
+  ],
+  "topics": [
+    {
+      "key": "ksm-vehicle-diagnostics-t0",
+      "title": "[DEMO] T0 — La voiture ne démarre pas",
+      "description": "Scène fictive : T0 symptôme. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-vehicle-diagnostics"
+    },
+    {
+      "key": "ksm-vehicle-diagnostics-t1",
+      "title": "[DEMO] T1 — Observations distinctes",
+      "description": "Scène fictive : T1 observations. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-vehicle-diagnostics"
+    },
+    {
+      "key": "ksm-vehicle-diagnostics-t2",
+      "title": "[DEMO] T2 — Réduire les hypothèses",
+      "description": "Scène fictive : T2 hypothèses. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-vehicle-diagnostics"
+    },
+    {
+      "key": "ksm-vehicle-diagnostics-t3",
+      "title": "[DEMO] T3 — Une revue technique",
+      "description": "Scène fictive : T3 revue. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-vehicle-diagnostics"
+    },
+    {
+      "key": "ksm-vehicle-diagnostics-t4",
+      "title": "[DEMO] T4 — Le prochain mécanicien bénéficie de notre expérience",
+      "description": "Scène fictive : T4 retour d’expérience. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-vehicle-diagnostics"
+    }
+  ],
+  "stances": [],
+  "arguments": [
+    {
+      "key": "ksm-vehicle-diagnostics-t0-a",
+      "topic": "ksm-vehicle-diagnostics-t0",
+      "actor": "ksm-vehicle-diagnostics-a03",
+      "side": "neutral",
+      "content": "Je veux comprendre le problème avant de payer des pièces."
+    },
+    {
+      "key": "ksm-vehicle-diagnostics-t0-b",
+      "topic": "ksm-vehicle-diagnostics-t0",
+      "actor": "ksm-vehicle-diagnostics-a01",
+      "side": "neutral",
+      "content": "Le modèle du véhicule doit être compatible avec le graphe utilisé."
+    },
+    {
+      "key": "ksm-vehicle-diagnostics-t1-a",
+      "topic": "ksm-vehicle-diagnostics-t1",
+      "actor": "ksm-vehicle-diagnostics-a02",
+      "side": "neutral",
+      "content": "Je documente les observations sans tirer de conclusion prématurée."
+    },
+    {
+      "key": "ksm-vehicle-diagnostics-t1-b",
+      "topic": "ksm-vehicle-diagnostics-t1",
+      "actor": "ksm-vehicle-diagnostics-a01",
+      "side": "neutral",
+      "content": "La procédure physique reste sous responsabilité du technicien."
+    },
+    {
+      "key": "ksm-vehicle-diagnostics-t2-a",
+      "topic": "ksm-vehicle-diagnostics-t2",
+      "actor": "ksm-vehicle-diagnostics-a01",
+      "side": "neutral",
+      "content": "Le graphe aide à distinguer les relations fonctionnelles des conjectures."
+    },
+    {
+      "key": "ksm-vehicle-diagnostics-t2-b",
+      "topic": "ksm-vehicle-diagnostics-t2",
+      "actor": "ksm-vehicle-diagnostics-a02",
+      "side": "neutral",
+      "content": "Je veux conserver aussi les hypothèses rejetées."
+    },
+    {
+      "key": "ksm-vehicle-diagnostics-t3-a",
+      "topic": "ksm-vehicle-diagnostics-t3",
+      "actor": "ksm-vehicle-diagnostics-a03",
+      "side": "neutral",
+      "content": "Je voudrais une explication compréhensible."
+    },
+    {
+      "key": "ksm-vehicle-diagnostics-t3-b",
+      "topic": "ksm-vehicle-diagnostics-t3",
+      "actor": "ksm-vehicle-diagnostics-a01",
+      "side": "neutral",
+      "content": "Un diagnostic doit être confirmé avant toute intervention."
+    },
+    {
+      "key": "ksm-vehicle-diagnostics-t4-a",
+      "topic": "ksm-vehicle-diagnostics-t4",
+      "actor": "ksm-vehicle-diagnostics-a02",
+      "side": "neutral",
+      "content": "Je propose une amélioration au modèle."
+    },
+    {
+      "key": "ksm-vehicle-diagnostics-t4-b",
+      "topic": "ksm-vehicle-diagnostics-t4",
+      "actor": "ksm-vehicle-diagnostics-a01",
+      "side": "neutral",
+      "content": "Elle doit être examinée avant admission dans le canon."
+    }
+  ],
+  "argument_sources": [],
+  "consultations": [],
+  "consultation_votes": [],
+  "impact_items": [],
+  "ekoh_profiles": [],
+  "consultation_relevance": [],
+  "topic_relevance": [],
+  "reading_exclusions": []
+}

@@ -1,3 +1,7 @@
+# Current collection — 13 Worlds
+
+See [project README](../README.md), [integration](../integration/README.md) and [archived original corpora](archive/corpora/README.md). The V2 index below is historical.
+
 # Koali Scenario Mosaic — documentation index (V2)
 
 **Current code snapshot (2026-11-23):** the public, static-first bilingual Mosaic has **36 canonical scenarios** (`SCN-001` to `SCN-036`) in both English and French. This is a deliberate V2 reduction from the earlier **120-scenario V1/v4.x editorial model**; the withdrawn scenarios are not current content.

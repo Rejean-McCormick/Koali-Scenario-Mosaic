@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ScenarioMosaic from '../../../components/ScenarioMosaic.astro';
+import { getLocalizedScenarios } from '../../../lib/scenarios';
+import { locales, type Locale } from '../../../i18n/ui';
+import '../../../styles/mosaic.css';
+
+export function getStaticPaths() {
+  return locales.map((lang) => ({ params: { lang } }));
+}
+const locale = Astro.params.lang as Locale;
+const scenarios = await getLocalizedScenarios(locale);
+---
+<BaseLayout locale={locale} title={locale === 'fr' ? 'Archives V2 — 36 scénarios | Koali' : 'V2 archive — 36 scenarios | Koali'}>
+  <div class="archive-notice"><strong>{locale === 'fr' ? 'Archives V2 · 36 scénarios historiques' : 'V2 archive · 36 historical scenarios'}</strong> · <a href={`/${locale}/worlds/`}>{locale === 'fr' ? 'Retour aux 13 Worlds actuels' : 'Back to the current 13 Worlds'}</a></div>
+  <ScenarioMosaic scenarios={scenarios} locale={locale} />
+</BaseLayout>

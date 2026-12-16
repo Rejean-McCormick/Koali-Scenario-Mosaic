@@ -1,0 +1,21 @@
+{
+  "format": "kristal.local-build-receipt/3.2.0",
+  "kit_version": "4.0.0-draft.4",
+  "workspace_format": "kristal.local-workspace/3.2.0",
+  "state_ref": "urn:kristal:state:ksm-recipes",
+  "state_logical_commitment": {
+    "profile": "kristal.state-commitment/jcs-sha256-v1",
+    "digest": "sha256:18ba9b08459bca8326cf7d70155658b6c283888e2776b454123f40eeb1362018"
+  },
+  "generated_logical_artifacts": 1,
+  "precomputed_logical_artifacts": 0,
+  "imported_materialization_manifests": 0,
+  "materialization_profiles": [
+    "kristal.materialization/inline-json/1"
+  ],
+  "materialization_features": {
+    "segmentation": false,
+    "factorization": false
+  },
+  "note": "Build receipt is operational metadata and is not part of the state logical commitment."
+}

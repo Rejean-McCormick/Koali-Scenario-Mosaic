@@ -1,0 +1,249 @@
+{
+  "schema_version": "ethikos-demo-scenario/v3",
+  "scenario_key": "ksm-university",
+  "scenario_title": "Université agile — apprendre, rechercher, contribuer",
+  "mode": "replace_scenario",
+  "metadata": {
+    "description": "Les étudiants consultent les meilleures ressources pédagogiques à leur rythme. Les professeurs exercent leurs talents de synthèse, de mentorat, de recherche, de curation et d’évaluation plutôt que de répéter des exposés disponibles. Orgo organise des mini-colloques, des équipes interdisciplinaires et des activités de certification. Les contributions individuelles et les évaluations sont conservées; les étudiants peuvent s’absenter et reprendre sans perdre le fil. Les modalités de certification sont expérimentales.",
+    "language": "fr",
+    "world_key": "ksm-university",
+    "universe_key": "koali-scenario-mosaic",
+    "simulation": true,
+    "simulation_only": true,
+    "persona_contract": "kx-world-personas/v1",
+    "persona_projection": {
+      "mode": "identity_binding_only",
+      "epistemic_authority": "external"
+    },
+    "actor_profiles": {
+      "ksm-university-a01": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-university-a01"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-university-a02": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-university-a02"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-university-a03": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-university-a03"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-university-a04": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-university-a04"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-university-a05": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-university-a05"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      }
+    },
+    "checkpoint_policy": "Static narrative review; not runtime state or attestations."
+  },
+  "actors": [
+    {
+      "key": "ksm-university-a01",
+      "username": "demo_ksm_university_01",
+      "display_name": "Lina",
+      "email": "demo_ksm_university_01@example.test",
+      "role": "étudiante",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-university-a02",
+      "username": "demo_ksm_university_02",
+      "display_name": "Olivier",
+      "email": "demo_ksm_university_02@example.test",
+      "role": "professeur synthétiseur",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-university-a03",
+      "username": "demo_ksm_university_03",
+      "display_name": "Maya",
+      "email": "demo_ksm_university_03@example.test",
+      "role": "coach",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-university-a04",
+      "username": "demo_ksm_university_04",
+      "display_name": "Fatima",
+      "email": "demo_ksm_university_04@example.test",
+      "role": "assesseure",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-university-a05",
+      "username": "demo_ksm_university_05",
+      "display_name": "Antoine",
+      "email": "demo_ksm_university_05@example.test",
+      "role": "chercheur",
+      "is_ethikos_elite": false
+    }
+  ],
+  "categories": [
+    {
+      "key": "ksm-university",
+      "name": "Université agile — apprendre, rechercher, contribuer",
+      "description": "Récit synthétique à examiner; aucun fait réel."
+    }
+  ],
+  "topics": [
+    {
+      "key": "ksm-university-t0",
+      "title": "[DEMO] T0 — Le professeur ne récite plus",
+      "description": "Scène fictive : T0 ressources et choix. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-university"
+    },
+    {
+      "key": "ksm-university-t1",
+      "title": "[DEMO] T1 — Mini-colloques",
+      "description": "Scène fictive : T1 mini-colloque. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-university"
+    },
+    {
+      "key": "ksm-university-t2",
+      "title": "[DEMO] T2 — Une équipe interdisciplinaire",
+      "description": "Scène fictive : T2 équipe interdisciplinaire. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-university"
+    },
+    {
+      "key": "ksm-university-t3",
+      "title": "[DEMO] T3 — Une interruption ou une contestation",
+      "description": "Scène fictive : T3 absence ou contestation. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-university"
+    },
+    {
+      "key": "ksm-university-t4",
+      "title": "[DEMO] T4 — Certification granulaire",
+      "description": "Scène fictive : T4 certification examinée. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-university"
+    }
+  ],
+  "stances": [],
+  "arguments": [
+    {
+      "key": "ksm-university-t0-a",
+      "topic": "ksm-university-t0",
+      "actor": "ksm-university-a02",
+      "side": "neutral",
+      "content": "Une excellente explication existe déjà et peut être mise sur pause. Je préfère éclairer les questions difficiles."
+    },
+    {
+      "key": "ksm-university-t0-b",
+      "topic": "ksm-university-t0",
+      "actor": "ksm-university-a01",
+      "side": "neutral",
+      "content": "Je veux pouvoir avancer à mon rythme et poser mes questions."
+    },
+    {
+      "key": "ksm-university-t1-a",
+      "topic": "ksm-university-t1",
+      "actor": "ksm-university-a01",
+      "side": "neutral",
+      "content": "Je présente une hypothèse et souhaite recevoir des objections."
+    },
+    {
+      "key": "ksm-university-t1-b",
+      "topic": "ksm-university-t1",
+      "actor": "ksm-university-a02",
+      "side": "neutral",
+      "content": "Je vais mettre en relation les concepts, pas relire les diapositives."
+    },
+    {
+      "key": "ksm-university-t2-a",
+      "topic": "ksm-university-t2",
+      "actor": "ksm-university-a03",
+      "side": "neutral",
+      "content": "Le projet nécessite plusieurs expertises; les rôles peuvent évoluer."
+    },
+    {
+      "key": "ksm-university-t2-b",
+      "topic": "ksm-university-t2",
+      "actor": "ksm-university-a05",
+      "side": "neutral",
+      "content": "Je peux encadrer une expérience, mais pas décider seul de sa validité."
+    },
+    {
+      "key": "ksm-university-t3-a",
+      "topic": "ksm-university-t3",
+      "actor": "ksm-university-a01",
+      "side": "neutral",
+      "content": "Je dois interrompre mon parcours; une évaluation est aussi à revoir."
+    },
+    {
+      "key": "ksm-university-t3-b",
+      "topic": "ksm-university-t3",
+      "actor": "ksm-university-a04",
+      "side": "neutral",
+      "content": "Les acquis restent distincts des tâches en cours; la contestation doit être examinée."
+    },
+    {
+      "key": "ksm-university-t4-a",
+      "topic": "ksm-university-t4",
+      "actor": "ksm-university-a04",
+      "side": "neutral",
+      "content": "L’activité terminée ne prouve pas automatiquement la maîtrise."
+    },
+    {
+      "key": "ksm-university-t4-b",
+      "topic": "ksm-university-t4",
+      "actor": "ksm-university-a05",
+      "side": "neutral",
+      "content": "L’examen des preuves doit rester indépendant du prestige de l’auteur."
+    }
+  ],
+  "argument_sources": [],
+  "consultations": [],
+  "consultation_votes": [],
+  "impact_items": [],
+  "ekoh_profiles": [],
+  "consultation_relevance": [],
+  "topic_relevance": [],
+  "reading_exclusions": []
+}

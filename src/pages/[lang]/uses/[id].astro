@@ -20,6 +20,7 @@ const {locale,scenario,total}=Astro.props as {locale:Locale;scenario:any;total:n
 const {Content}=await render(scenario.entry);
 ---
 <BaseLayout locale={locale} title={`${scenario.data.title} | ${locale==='fr'?'Mosaïque de scénarios Koali':'Koali Scenario Mosaic'}`} description={scenario.data.hook}>
+  <div class="archive-notice"><strong>{locale === 'fr' ? 'Scénario historique V2' : 'Historical V2 scenario'}</strong> · <a href={`/${locale}/archive/`}>{locale === 'fr' ? 'Archives' : 'Archive'}</a></div>
   <div class="mosaic-experience scenario-detail-experience">
     <ScenarioPreview locale={locale} scenario={scenario} total={total}/>
     <ScenarioInfoMosaic locale={locale} scenario={scenario}/>

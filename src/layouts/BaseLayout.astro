@@ -6,14 +6,14 @@ const {
   locale = 'en' as Locale,
   title = locale === 'fr' ? 'Mosaïque de scénarios Koali' : 'Koali Scenario Mosaic',
   description = locale === 'fr'
-    ? 'Explorez 36 problèmes sociotechniques canoniques et la réponse Koali'
-    : 'Explore 36 canonical sociotechnical problems and the Koali response',
+    ? 'Découvrez les 13 mondes de Koali et les archives historiques'
+    : 'Explore the 13 Koali Worlds and historical archives',
 } = Astro.props;
 const strings = getUi(locale);
 const alternate: Locale = locale === 'en' ? 'fr' : 'en';
 const pathname = Astro.url.pathname;
 let alternateHref = pathname.replace(new RegExp(`^/${locale}(?=/|$)`), `/${alternate}`);
-if (alternateHref === pathname) alternateHref = `/${alternate}/uses/`;
+if (alternateHref === pathname) alternateHref = `/${alternate}/worlds/`;
 ---
 <!doctype html>
 <html lang={locale}>
@@ -28,7 +28,7 @@ if (alternateHref === pathname) alternateHref = `/${alternate}/uses/`;
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href={`/${locale}/uses/`} aria-label={`${strings.scenarioMosaic} — Koali, the Sociotechnical Operating System`}>
+      <a class="brand" href={`/${locale}/worlds/`} aria-label={`${strings.scenarioMosaic} — Koali, the Sociotechnical Operating System`}>
         <img class="brand-mark" src="/brand/koali-mark.svg" alt="" width="42" height="19" />
         <span class="brand-copy">
           <span class="brand-product"><strong>Koali</strong><span>{strings.scenarioMosaic}</span></span>
@@ -36,6 +36,8 @@ if (alternateHref === pathname) alternateHref = `/${alternate}/uses/`;
         </span>
       </a>
       <nav class="language-switcher" aria-label={locale === 'fr' ? 'Langue' : 'Language'}>
+        <a class="architecture-nav-link" href={`/${locale}/worlds/`} aria-current={pathname.startsWith(`/${locale}/worlds/`) ? 'page' : undefined}>{locale === 'fr' ? '13 mondes' : '13 worlds'}</a>
+        <a class="architecture-nav-link" href={`/${locale}/archive/`} aria-current={pathname.startsWith(`/${locale}/archive/`) || pathname.startsWith(`/${locale}/uses/`) ? 'page' : undefined}>{locale === 'fr' ? 'Archives' : 'Archive'}</a>
         <a class="architecture-nav-link" href={`/${locale}/architecture/`} aria-current={pathname.startsWith(`/${locale}/architecture/`) ? 'page' : undefined}>{locale === 'fr' ? 'Architecture' : 'Architecture'}</a>
         <a class:list={[{active: locale === 'en'}]} href={locale === 'en' ? pathname : alternateHref} lang="en" hreflang="en">EN</a>
         <span aria-hidden="true">/</span>

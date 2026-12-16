@@ -1,0 +1,26 @@
+{
+  "description": "Editorial navigation metadata for the 13 simulated Worlds; no runtime, urgency or clinical scores. The canonical stories and systems remain in mosaic-worlds.v1.json.",
+  "territories": [
+    {"key":"public","fr":"Services publics","en":"Public services","fallback":"coordination_breakdown","tone":"a"},
+    {"key":"education","fr":"Éducation","en":"Education","fallback":"knowledge_attrition","tone":"b"},
+    {"key":"health","fr":"Santé","en":"Health","fallback":"signal_context_loss","tone":"a"},
+    {"key":"contribution","fr":"Compétences","en":"Skills","fallback":"distributed_intelligence","tone":"b"},
+    {"key":"daily","fr":"Vie quotidienne","en":"Everyday life","fallback":"action_learning_loops","tone":"a"},
+    {"key":"knowledge","fr":"Savoir et preuves","en":"Knowledge & evidence","fallback":"evidence_vs_noise","tone":"b"}
+  ],
+  "worlds": {
+    "ksm-roadworks":{"territory":"public","short":{"fr":"Chantier","en":"Roadworks"},"scale":"team","stakes":["safety","continuity","service_quality"],"focus":{"fr":"Une équipe qui se réorganise au fil de la météo, de la circulation et des capacités des travailleurs.","en":"A crew that adapts to weather, traffic and workers’ capacities."}},
+    "ksm-ekole":{"territory":"education","short":{"fr":"Primaire","en":"Primary"},"scale":"community","stakes":["access","education","equity"],"focus":{"fr":"Émile retrouve ses camarades même lorsqu’il ne peut pas se rendre à l’école.","en":"Émile joins his classmates even when he cannot travel to school."}},
+    "ksm-ekole-secondary":{"territory":"education","short":{"fr":"Secondaire","en":"Secondary"},"scale":"community","stakes":["education","continuity","privacy"],"focus":{"fr":"Des jeunes aux talents complémentaires apprennent ensemble, en classe et en stage.","en":"Students with complementary talents learn together at school and on placements."}},
+    "ksm-university":{"territory":"education","short":{"fr":"Université","en":"University"},"scale":"institution","stakes":["education","research","knowledge"],"focus":{"fr":"Les professeurs accompagnent la recherche et l’apprentissage plutôt que de répéter des cours.","en":"Professors support research and learning instead of repeating lectures."}},
+    "ksm-police-ops":{"territory":"public","short":{"fr":"Police","en":"Police"},"scale":"organization","stakes":["rights","public_safety","trust"],"focus":{"fr":"Un policier accède aux procédures pertinentes et les explique au citoyen.","en":"An officer consults the relevant procedures and explains them to a citizen."}},
+    "ksm-hospital-ops":{"territory":"health","short":{"fr":"Hôpital","en":"Hospital"},"scale":"individual","stakes":["access","dignity","health"],"focus":{"fr":"Un patient innu est accompagné dans sa langue, de son départ jusqu’à son retour.","en":"An Innu patient receives support in his language, from departure to return."}},
+    "ksm-health-continuity":{"territory":"health","short":{"fr":"Médecine","en":"Medicine"},"scale":"organization","stakes":["health","privacy","knowledge"],"focus":{"fr":"Des connaissances structurées soutiennent l’examen clinique, sans remplacer le professionnel.","en":"Structured knowledge supports clinical review without replacing the professional."}},
+    "ksm-credentials":{"territory":"contribution","short":{"fr":"EkoH","en":"EkoH"},"scale":"community","stakes":["identity","privacy","public_value"],"focus":{"fr":"Chacun peut valoriser les compétences qu’il souhaite mettre au service des autres.","en":"People can share the skills they choose to put at the service of others."}},
+    "ksm-vehicle-diagnostics":{"territory":"daily","short":{"fr":"Mécanique","en":"Mechanics"},"scale":"team","stakes":["knowledge","safety","money"],"focus":{"fr":"Un mécanicien suit le graphe fonctionnel du véhicule avant de décider quoi vérifier.","en":"A mechanic follows the vehicle’s functional graph before deciding what to check."}},
+    "ksm-recipes":{"territory":"daily","short":{"fr":"Recettes","en":"Recipes"},"scale":"individual","stakes":["knowledge","culture","innovation"],"focus":{"fr":"Une famille adapte son repas aux ingrédients et équipements disponibles.","en":"A family adapts a meal to the ingredients and equipment available."}},
+    "ksm-math-atlas":{"territory":"knowledge","short":{"fr":"Maths","en":"Maths"},"scale":"network","stakes":["research","knowledge","trust"],"focus":{"fr":"Une idée originale progresse du jeune auteur vers des validations successives, sans perdre son attribution.","en":"An original idea progresses from its young author through successive reviews without losing attribution."}},
+    "ksm-news-evidence":{"territory":"knowledge","short":{"fr":"Journalisme","en":"Journalism"},"scale":"network","stakes":["trust","knowledge","public_value"],"focus":{"fr":"Les journalistes distinguent les faits, les témoignages et les interprétations.","en":"Journalists distinguish facts, testimony and interpretation."}},
+    "ksm-jeremie":{"territory":"public","short":{"fr":"Jérémie","en":"Jérémie"},"scale":"community","stakes":["rights","culture","dignity"],"focus":{"fr":"Une intervention respectueuse ouvre un espace à la performance artistique de Jérémie.","en":"A respectful intervention makes room for Jérémie’s artistic performance."}}
+  }
+}

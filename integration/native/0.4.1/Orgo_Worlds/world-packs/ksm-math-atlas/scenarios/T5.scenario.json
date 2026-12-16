@@ -1,0 +1,150 @@
+{
+  "schema_version": "orgo.scenario.v1",
+  "scenario": {
+    "id": "ksm-math-atlas-t5-041",
+    "title": "[DEMO] T5 — Une contribution admise dans le scénario",
+    "description": "L’idée originale reste attribuée; les corrections sont reconnues séparément. / Les soutiens précoces justifiés peuvent recevoir une reconnaissance distincte après confirmation.",
+    "synthetic": true,
+    "epistemic_status": "synthetic_demo_fixture",
+    "correlation_id": "corr.ksm-math-atlas-t5.041"
+  },
+  "operations": [
+    {
+      "op": "publish_workflow",
+      "ref": "workflow.main",
+      "code": "ksm_math_atlas_t5_041",
+      "content": {
+        "rules": [
+          {
+            "id": "ksm_math_atlas_t5_041",
+            "enabled": true,
+            "match": {
+              "source": "API",
+              "type": "ksm_math_atlas_t5"
+            },
+            "actions": [
+              {
+                "type": "CREATE_CASE",
+                "input": {
+                  "title": "$signal.title",
+                  "description": "$signal.description",
+                  "label": "$signal.label",
+                  "severity": "$signal.severity",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-math-atlas",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T5",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-math-atlas-t5"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-math-atlas/T5] Examiner l’admission candidate au Kristal Math",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-math-atlas",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T5",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-math-atlas-t5",
+                    "step_ref": "ksm-math-atlas-t5-task-01"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-math-atlas/T5] Vérifier le registre d’attribution et le discernement",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-math-atlas",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T5",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-math-atlas-t5",
+                    "step_ref": "ksm-math-atlas-t5-task-02"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-math-atlas/T5] Conserver aussi les objections pertinentes",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-math-atlas",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T5",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-math-atlas-t5",
+                    "step_ref": "ksm-math-atlas-t5-task-03"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "op": "create_signal",
+      "ref": "signal.main",
+      "workflow_ref": "workflow.main",
+      "input": {
+        "source": "api",
+        "external_reference": "ksm-math-atlas-t5:0.4.1",
+        "type": "ksm_math_atlas_t5",
+        "category": "request",
+        "severity": "MODERATE",
+        "label": "2.11",
+        "title": "[ksm-math-atlas/T5] Une contribution admise dans le scénario",
+        "description": "L’idée originale reste attribuée; les corrections sont reconnues séparément. / Les soutiens précoces justifiés peuvent recevoir une reconnaissance distincte après confirmation.",
+        "payload": {
+          "synthetic": true,
+          "epistemic_status": "synthetic_demo_fixture",
+          "world_key": "ksm-math-atlas",
+          "universe_key": "koali-scenario-mosaic",
+          "checkpoint": "T5",
+          "release": "0.4.1",
+          "review_only": true,
+          "scenario_topic_ref": "ksm-math-atlas-t5"
+        }
+      }
+    },
+    {
+      "op": "wait_signal",
+      "signal_ref": "signal.main",
+      "timeout_seconds": 30
+    }
+  ]
+}

@@ -9,7 +9,8 @@ const scenarios = await getLocalizedScenarios(locale);
 ---
 <BaseLayout locale={locale} title={`${strings.allScenarios} | Koali`}>
   <section style="max-width:900px;margin:auto;padding:2rem">
-    <h1>{strings.allScenarios}</h1>
+    <h1>{locale === 'fr' ? 'Archives V2 — 36 scénarios' : 'V2 archive — 36 scenarios'}</h1>
+    <p><a href={`/${locale}/archive/`}>{locale === 'fr' ? 'Mosaïque historique' : 'Historical mosaic'}</a></p>
     {scenarios.map((scenario:any) => <p><a href={`/${locale}/uses/${scenario.data.id}/`}>{scenario.data.id} — {scenario.data.title}</a></p>)}
   </section>
 </BaseLayout>

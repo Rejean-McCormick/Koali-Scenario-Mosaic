@@ -1,0 +1,150 @@
+{
+  "schema_version": "orgo.scenario.v1",
+  "scenario": {
+    "id": "ksm-hospital-ops-t5-041",
+    "title": "[DEMO] T5 — Le retour dans la communauté",
+    "description": "Je souhaite pouvoir relire et réécouter les instructions chez moi. / Les versions doivent conserver le sens et être approuvées; sinon un interprète intervient.",
+    "synthetic": true,
+    "epistemic_status": "synthetic_demo_fixture",
+    "correlation_id": "corr.ksm-hospital-ops-t5.041"
+  },
+  "operations": [
+    {
+      "op": "publish_workflow",
+      "ref": "workflow.main",
+      "code": "ksm_hospital_ops_t5_041",
+      "content": {
+        "rules": [
+          {
+            "id": "ksm_hospital_ops_t5_041",
+            "enabled": true,
+            "match": {
+              "source": "API",
+              "type": "ksm_hospital_ops_t5"
+            },
+            "actions": [
+              {
+                "type": "CREATE_CASE",
+                "input": {
+                  "title": "$signal.title",
+                  "description": "$signal.description",
+                  "label": "$signal.label",
+                  "severity": "$signal.severity",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-hospital-ops",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T5",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-hospital-ops-t5"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-hospital-ops/T5] Faire approuver les instructions de sortie",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-hospital-ops",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T5",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-hospital-ops-t5",
+                    "step_ref": "ksm-hospital-ops-t5-task-01"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-hospital-ops/T5] Confirmer le transport de retour",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-hospital-ops",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T5",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-hospital-ops-t5",
+                    "step_ref": "ksm-hospital-ops-t5-task-02"
+                  }
+                }
+              },
+              {
+                "type": "CREATE_TASK",
+                "input": {
+                  "title": "[ksm-hospital-ops/T5] Préparer les ressources hors ligne qualifiées",
+                  "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite.",
+                  "label": "$signal.label",
+                  "type": "scenario",
+                  "category": "request",
+                  "case_id": "$case",
+                  "priority": "MEDIUM",
+                  "metadata": {
+                    "synthetic": true,
+                    "epistemic_status": "synthetic_demo_fixture",
+                    "world_key": "ksm-hospital-ops",
+                    "universe_key": "koali-scenario-mosaic",
+                    "checkpoint": "T5",
+                    "release": "0.4.1",
+                    "review_only": true,
+                    "scenario_topic_ref": "ksm-hospital-ops-t5",
+                    "step_ref": "ksm-hospital-ops-t5-task-03"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "op": "create_signal",
+      "ref": "signal.main",
+      "workflow_ref": "workflow.main",
+      "input": {
+        "source": "api",
+        "external_reference": "ksm-hospital-ops-t5:0.4.1",
+        "type": "ksm_hospital_ops_t5",
+        "category": "request",
+        "severity": "MODERATE",
+        "label": "2.11",
+        "title": "[ksm-hospital-ops/T5] Le retour dans la communauté",
+        "description": "Je souhaite pouvoir relire et réécouter les instructions chez moi. / Les versions doivent conserver le sens et être approuvées; sinon un interprète intervient.",
+        "payload": {
+          "synthetic": true,
+          "epistemic_status": "synthetic_demo_fixture",
+          "world_key": "ksm-hospital-ops",
+          "universe_key": "koali-scenario-mosaic",
+          "checkpoint": "T5",
+          "release": "0.4.1",
+          "review_only": true,
+          "scenario_topic_ref": "ksm-hospital-ops-t5"
+        }
+      }
+    },
+    {
+      "op": "wait_signal",
+      "signal_ref": "signal.main",
+      "timeout_seconds": 30
+    }
+  ]
+}

@@ -1,0 +1,354 @@
+{
+  "format": "koali.scenario-mosaic.world/1.0-candidate",
+  "world_key": "ksm-vehicle-diagnostics",
+  "universe_key": "koali-scenario-mosaic",
+  "revision": "0.5.0",
+  "synthetic": true,
+  "visibility": "private",
+  "classification": {
+    "primary_archetype": "ARK-08",
+    "usage_profiles": [
+      "PRF-15"
+    ],
+    "supporting_archetypes": [
+      "ARK-14",
+      "ARK-09",
+      "ARK-18",
+      "ARK-11"
+    ],
+    "organization": "single",
+    "assembly": "diagnostic-vehicule",
+    "classification_authority": "descriptive_only"
+  },
+  "editorial": {
+    "world_key": "ksm-vehicle-diagnostics",
+    "order": 9,
+    "fr": {
+      "title": "VehiculeDiag — comprendre avant de remplacer",
+      "story": "Un mécanicien examine le graphe fonctionnel d’un véhicule qui ne démarre pas. Les observations synthétiques écartent certaines hypothèses, et les connaissances sur les composants permettent de justifier les prochaines vérifications. Un collègue enrichit le modèle après revue. Le modèle générique ne remplace pas les consignes du constructeur."
+    },
+    "en": {
+      "title": "VehiculeDiag — understand before replacing",
+      "story": "A mechanic explores a functional graph of a vehicle that will not start. Synthetic observations eliminate some hypotheses, and component knowledge supports the next checks. A colleague enriches the model after review. The generic model does not replace manufacturer instructions."
+    },
+    "systems": [
+      "VehiculeDiag",
+      "Kristal",
+      "Kor",
+      "Konnaxion",
+      "EkoH",
+      "Orgo"
+    ]
+  },
+  "design": {
+    "roles": [
+      "mécanicien",
+      "apprenti",
+      "réviseur"
+    ],
+    "konnaxion": [
+      "hypothèses attribuées",
+      "retours des praticiens"
+    ],
+    "orgo_checkpoints": [
+      "T0 symptôme",
+      "T1 observations",
+      "T2 hypothèses",
+      "T3 revue",
+      "T4 retour d’expérience"
+    ],
+    "acceptance": [
+      "graphe natif versionné",
+      "pas de réparation dangereuse prescrite",
+      "candidat distinct du canon"
+    ]
+  },
+  "actors": [
+    {
+      "key": "ksm-vehicle-diagnostics-a01",
+      "username": "demo_ksm_vehicle_diagnostics_01",
+      "display_name": "Éric",
+      "email": "demo_ksm_vehicle_diagnostics_01@example.test",
+      "role": "mécanicien",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-vehicle-diagnostics-a02",
+      "username": "demo_ksm_vehicle_diagnostics_02",
+      "display_name": "Sonia",
+      "email": "demo_ksm_vehicle_diagnostics_02@example.test",
+      "role": "apprentie",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-vehicle-diagnostics-a03",
+      "username": "demo_ksm_vehicle_diagnostics_03",
+      "display_name": "Patrick",
+      "email": "demo_ksm_vehicle_diagnostics_03@example.test",
+      "role": "propriétaire",
+      "is_ethikos_elite": false
+    }
+  ],
+  "persona_profiles": {
+    "ksm-vehicle-diagnostics-a01": {
+      "persona_type": "simulated_person",
+      "account_type": "human",
+      "is_klone": true,
+      "simulation_eligible": true,
+      "external_referents": {
+        "scenario_actor_ref": "ksm-vehicle-diagnostics-a01"
+      },
+      "knowledge_projection": {
+        "authority": "synthetic_scenario_only"
+      }
+    },
+    "ksm-vehicle-diagnostics-a02": {
+      "persona_type": "simulated_person",
+      "account_type": "human",
+      "is_klone": true,
+      "simulation_eligible": true,
+      "external_referents": {
+        "scenario_actor_ref": "ksm-vehicle-diagnostics-a02"
+      },
+      "knowledge_projection": {
+        "authority": "synthetic_scenario_only"
+      }
+    },
+    "ksm-vehicle-diagnostics-a03": {
+      "persona_type": "simulated_person",
+      "account_type": "human",
+      "is_klone": true,
+      "simulation_eligible": true,
+      "external_referents": {
+        "scenario_actor_ref": "ksm-vehicle-diagnostics-a03"
+      },
+      "knowledge_projection": {
+        "authority": "synthetic_scenario_only"
+      }
+    }
+  },
+  "categories": [
+    {
+      "key": "ksm-vehicle-diagnostics",
+      "name": "VehiculeDiag — comprendre avant de remplacer",
+      "description": "Récit synthétique à examiner; aucun fait réel."
+    }
+  ],
+  "scenes": [
+    {
+      "checkpoint": "T0",
+      "topic": {
+        "key": "ksm-vehicle-diagnostics-t0",
+        "title": "[DEMO] T0 — La voiture ne démarre pas",
+        "description": "Scène fictive : T0 symptôme. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-vehicle-diagnostics"
+      },
+      "contributions": [
+        {
+          "key": "ksm-vehicle-diagnostics-t0-a",
+          "topic": "ksm-vehicle-diagnostics-t0",
+          "actor": "ksm-vehicle-diagnostics-a03",
+          "side": "neutral",
+          "content": "Je veux comprendre le problème avant de payer des pièces."
+        },
+        {
+          "key": "ksm-vehicle-diagnostics-t0-b",
+          "topic": "ksm-vehicle-diagnostics-t0",
+          "actor": "ksm-vehicle-diagnostics-a01",
+          "side": "neutral",
+          "content": "Le modèle du véhicule doit être compatible avec le graphe utilisé."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-vehicle-diagnostics-t0-task-01",
+          "title": "Identifier le modèle et le symptôme synthétique",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-vehicle-diagnostics-t0-task-02",
+          "title": "Sélectionner le graphe fonctionnel admissible",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    },
+    {
+      "checkpoint": "T1",
+      "topic": {
+        "key": "ksm-vehicle-diagnostics-t1",
+        "title": "[DEMO] T1 — Observations distinctes",
+        "description": "Scène fictive : T1 observations. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-vehicle-diagnostics"
+      },
+      "contributions": [
+        {
+          "key": "ksm-vehicle-diagnostics-t1-a",
+          "topic": "ksm-vehicle-diagnostics-t1",
+          "actor": "ksm-vehicle-diagnostics-a02",
+          "side": "neutral",
+          "content": "Je documente les observations sans tirer de conclusion prématurée."
+        },
+        {
+          "key": "ksm-vehicle-diagnostics-t1-b",
+          "topic": "ksm-vehicle-diagnostics-t1",
+          "actor": "ksm-vehicle-diagnostics-a01",
+          "side": "neutral",
+          "content": "La procédure physique reste sous responsabilité du technicien."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-vehicle-diagnostics-t1-task-01",
+          "title": "Examiner les observations de simulation",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-vehicle-diagnostics-t1-task-02",
+          "title": "Identifier les hypothèses compatibles",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    },
+    {
+      "checkpoint": "T2",
+      "topic": {
+        "key": "ksm-vehicle-diagnostics-t2",
+        "title": "[DEMO] T2 — Réduire les hypothèses",
+        "description": "Scène fictive : T2 hypothèses. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-vehicle-diagnostics"
+      },
+      "contributions": [
+        {
+          "key": "ksm-vehicle-diagnostics-t2-a",
+          "topic": "ksm-vehicle-diagnostics-t2",
+          "actor": "ksm-vehicle-diagnostics-a01",
+          "side": "neutral",
+          "content": "Le graphe aide à distinguer les relations fonctionnelles des conjectures."
+        },
+        {
+          "key": "ksm-vehicle-diagnostics-t2-b",
+          "topic": "ksm-vehicle-diagnostics-t2",
+          "actor": "ksm-vehicle-diagnostics-a02",
+          "side": "neutral",
+          "content": "Je veux conserver aussi les hypothèses rejetées."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-vehicle-diagnostics-t2-task-01",
+          "title": "Comparer les chemins fonctionnels",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-vehicle-diagnostics-t2-task-02",
+          "title": "Documenter les raisons des exclusions",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    },
+    {
+      "checkpoint": "T3",
+      "topic": {
+        "key": "ksm-vehicle-diagnostics-t3",
+        "title": "[DEMO] T3 — Une revue technique",
+        "description": "Scène fictive : T3 revue. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-vehicle-diagnostics"
+      },
+      "contributions": [
+        {
+          "key": "ksm-vehicle-diagnostics-t3-a",
+          "topic": "ksm-vehicle-diagnostics-t3",
+          "actor": "ksm-vehicle-diagnostics-a03",
+          "side": "neutral",
+          "content": "Je voudrais une explication compréhensible."
+        },
+        {
+          "key": "ksm-vehicle-diagnostics-t3-b",
+          "topic": "ksm-vehicle-diagnostics-t3",
+          "actor": "ksm-vehicle-diagnostics-a01",
+          "side": "neutral",
+          "content": "Un diagnostic doit être confirmé avant toute intervention."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-vehicle-diagnostics-t3-task-01",
+          "title": "Faire examiner les conclusions candidates",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-vehicle-diagnostics-t3-task-02",
+          "title": "Préparer une explication avec limites",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    },
+    {
+      "checkpoint": "T4",
+      "topic": {
+        "key": "ksm-vehicle-diagnostics-t4",
+        "title": "[DEMO] T4 — Le prochain mécanicien bénéficie de notre expérience",
+        "description": "Scène fictive : T4 retour d’expérience. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-vehicle-diagnostics"
+      },
+      "contributions": [
+        {
+          "key": "ksm-vehicle-diagnostics-t4-a",
+          "topic": "ksm-vehicle-diagnostics-t4",
+          "actor": "ksm-vehicle-diagnostics-a02",
+          "side": "neutral",
+          "content": "Je propose une amélioration au modèle."
+        },
+        {
+          "key": "ksm-vehicle-diagnostics-t4-b",
+          "topic": "ksm-vehicle-diagnostics-t4",
+          "actor": "ksm-vehicle-diagnostics-a01",
+          "side": "neutral",
+          "content": "Elle doit être examinée avant admission dans le canon."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-vehicle-diagnostics-t4-task-01",
+          "title": "Documenter le retour d’expérience",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-vehicle-diagnostics-t4-task-02",
+          "title": "Soumettre la modification à revue",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    }
+  ],
+  "knowledge_links": [
+    {
+      "slug": "vehiclediag",
+      "title": "VehiculeDiag",
+      "state_ref": "urn:vehiclediag:state:reference",
+      "state_logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:1d35e4a939ea4ab9eb6d28cdef1cff1cf1a8a22cd9299a9417524ee28160190b"
+      },
+      "surface_digest": "sha256:5bbddb863f9f813e080221a408783f4cbd9482a09d425c6773da145bfbbea220",
+      "usage": "context_reference_only_not_evidence_of_scenario_or_authority"
+    }
+  ],
+  "knowledge_gaps": [],
+  "execution_policy": "independent review checkpoints; no automatic runtime assignment, publication or authority"
+}

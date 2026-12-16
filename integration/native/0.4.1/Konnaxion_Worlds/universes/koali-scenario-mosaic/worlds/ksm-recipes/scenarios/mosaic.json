@@ -1,0 +1,209 @@
+{
+  "schema_version": "ethikos-demo-scenario/v3",
+  "scenario_key": "ksm-recipes",
+  "scenario_title": "Kristal Recipes — un atlas culinaire vivant",
+  "mode": "replace_scenario",
+  "metadata": {
+    "description": "Une famille compose un repas selon ses ingrédients et ses équipements. Les recettes représentent des transformations, des quantités et des variantes. Les cuisiniers partagent des observations et reçoivent le crédit de leurs améliorations. Une substitution candidate reste distincte d’une variante validée.",
+    "language": "fr",
+    "world_key": "ksm-recipes",
+    "universe_key": "koali-scenario-mosaic",
+    "simulation": true,
+    "simulation_only": true,
+    "persona_contract": "kx-world-personas/v1",
+    "persona_projection": {
+      "mode": "identity_binding_only",
+      "epistemic_authority": "external"
+    },
+    "actor_profiles": {
+      "ksm-recipes-a01": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-recipes-a01"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-recipes-a02": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-recipes-a02"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-recipes-a03": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-recipes-a03"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      }
+    },
+    "checkpoint_policy": "Static narrative review; not runtime state or attestations."
+  },
+  "actors": [
+    {
+      "key": "ksm-recipes-a01",
+      "username": "demo_ksm_recipes_01",
+      "display_name": "Louise",
+      "email": "demo_ksm_recipes_01@example.test",
+      "role": "cuisinière",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-recipes-a02",
+      "username": "demo_ksm_recipes_02",
+      "display_name": "Marc",
+      "email": "demo_ksm_recipes_02@example.test",
+      "role": "parent",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-recipes-a03",
+      "username": "demo_ksm_recipes_03",
+      "display_name": "Ana",
+      "email": "demo_ksm_recipes_03@example.test",
+      "role": "réviseuse",
+      "is_ethikos_elite": false
+    }
+  ],
+  "categories": [
+    {
+      "key": "ksm-recipes",
+      "name": "Kristal Recipes — un atlas culinaire vivant",
+      "description": "Récit synthétique à examiner; aucun fait réel."
+    }
+  ],
+  "topics": [
+    {
+      "key": "ksm-recipes-t0",
+      "title": "[DEMO] T0 — Que cuisiner avec ce que nous avons?",
+      "description": "Scène fictive : T0 choix ingrédients. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-recipes"
+    },
+    {
+      "key": "ksm-recipes-t1",
+      "title": "[DEMO] T1 — Projeter les quantités",
+      "description": "Scène fictive : T1 projection quantités. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-recipes"
+    },
+    {
+      "key": "ksm-recipes-t2",
+      "title": "[DEMO] T2 — Une substitution",
+      "description": "Scène fictive : T2 variante. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-recipes"
+    },
+    {
+      "key": "ksm-recipes-t3",
+      "title": "[DEMO] T3 — Observer le résultat",
+      "description": "Scène fictive : T3 observation. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-recipes"
+    },
+    {
+      "key": "ksm-recipes-t4",
+      "title": "[DEMO] T4 — Enrichir l’atlas",
+      "description": "Scène fictive : T4 revue. Dialogue scénarisé, non preuve ni résultat runtime.",
+      "status": "open",
+      "category": "ksm-recipes"
+    }
+  ],
+  "stances": [],
+  "arguments": [
+    {
+      "key": "ksm-recipes-t0-a",
+      "topic": "ksm-recipes-t0",
+      "actor": "ksm-recipes-a02",
+      "side": "neutral",
+      "content": "Nous sommes trois et avons des ingrédients disponibles."
+    },
+    {
+      "key": "ksm-recipes-t0-b",
+      "topic": "ksm-recipes-t0",
+      "actor": "ksm-recipes-a01",
+      "side": "neutral",
+      "content": "Le Kristal représente les transformations et les variantes."
+    },
+    {
+      "key": "ksm-recipes-t1-a",
+      "topic": "ksm-recipes-t1",
+      "actor": "ksm-recipes-a01",
+      "side": "neutral",
+      "content": "Une projection de six à trois portions doit être explicite."
+    },
+    {
+      "key": "ksm-recipes-t1-b",
+      "topic": "ksm-recipes-t1",
+      "actor": "ksm-recipes-a03",
+      "side": "neutral",
+      "content": "Les transformations ne sont pas toutes proportionnelles."
+    },
+    {
+      "key": "ksm-recipes-t2-a",
+      "topic": "ksm-recipes-t2",
+      "actor": "ksm-recipes-a02",
+      "side": "neutral",
+      "content": "Il manque un ingrédient; puis-je proposer une variante?"
+    },
+    {
+      "key": "ksm-recipes-t2-b",
+      "topic": "ksm-recipes-t2",
+      "actor": "ksm-recipes-a03",
+      "side": "neutral",
+      "content": "Une substitution candidate ne constitue pas une garantie d’allergènes."
+    },
+    {
+      "key": "ksm-recipes-t3-a",
+      "topic": "ksm-recipes-t3",
+      "actor": "ksm-recipes-a01",
+      "side": "neutral",
+      "content": "Je note ce qui a changé dans la texture et le goût."
+    },
+    {
+      "key": "ksm-recipes-t3-b",
+      "topic": "ksm-recipes-t3",
+      "actor": "ksm-recipes-a02",
+      "side": "neutral",
+      "content": "La prochaine fois nous pourrons comparer."
+    },
+    {
+      "key": "ksm-recipes-t4-a",
+      "topic": "ksm-recipes-t4",
+      "actor": "ksm-recipes-a03",
+      "side": "neutral",
+      "content": "La recette d’origine reste distincte de la variante."
+    },
+    {
+      "key": "ksm-recipes-t4-b",
+      "topic": "ksm-recipes-t4",
+      "actor": "ksm-recipes-a01",
+      "side": "neutral",
+      "content": "Je veux que le crédit des contributeurs soit conservé."
+    }
+  ],
+  "argument_sources": [],
+  "consultations": [],
+  "consultation_votes": [],
+  "impact_items": [],
+  "ekoh_profiles": [],
+  "consultation_relevance": [],
+  "topic_relevance": [],
+  "reading_exclusions": []
+}
