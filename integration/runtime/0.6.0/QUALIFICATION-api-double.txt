@@ -1,0 +1,4 @@
+PASS ksm-roadworks/T0 | 3 persisted review tasks
+PASS ksm-roadworks/T1 | 3 persisted review tasks
+PASS ksm-roadworks/T2 | 3 persisted review tasks
+PASS 13 mock tenant readbacks / 70 Cases / 153 Tasks; second run same IDs (native injector against HTTP double)

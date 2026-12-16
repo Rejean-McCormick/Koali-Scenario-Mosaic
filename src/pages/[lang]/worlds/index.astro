@@ -7,4 +7,12 @@ const locale = Astro.params.lang as Locale;
 ---
 <BaseLayout locale={locale}>
   <WorldMosaic locale={locale}/>
+  <!-- KSM_RUNTIME_LOCAL: development-only link; not part of the production mosaic. -->
+  {import.meta.env.DEV && (
+    <p style="margin: 1rem auto; max-width: 72rem; padding: 0 1rem;">
+      <a href="http://127.0.0.1:4323/" target="_blank" rel="noopener noreferrer">
+        {locale === 'fr' ? 'Ouvrir la console locale des 13 Worlds actifs' : 'Open local console for the 13 active Worlds'}
+      </a>
+    </p>
+  )}
 </BaseLayout>

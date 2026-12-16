@@ -1,0 +1,27 @@
+PASS Konnaxion ethiKos v3: ksm-roadworks
+PASS Konnaxion ethiKos v3: ksm-ekole
+PASS Konnaxion ethiKos v3: ksm-ekole-secondary
+PASS Konnaxion ethiKos v3: ksm-university
+PASS Konnaxion ethiKos v3: ksm-police-ops
+PASS Konnaxion ethiKos v3: ksm-hospital-ops
+PASS Konnaxion ethiKos v3: ksm-health-continuity
+PASS Konnaxion ethiKos v3: ksm-credentials
+PASS Konnaxion ethiKos v3: ksm-vehicle-diagnostics
+PASS Konnaxion ethiKos v3: ksm-recipes
+PASS Konnaxion ethiKos v3: ksm-math-atlas
+PASS Konnaxion ethiKos v3: ksm-news-evidence
+PASS Konnaxion ethiKos v3: ksm-jeremie
+PASS Orgo validate + plan: ksm-roadworks, 6 checkpoints
+PASS Orgo validate + plan: ksm-ekole, 5 checkpoints
+PASS Orgo validate + plan: ksm-ekole-secondary, 6 checkpoints
+PASS Orgo validate + plan: ksm-university, 5 checkpoints
+PASS Orgo validate + plan: ksm-police-ops, 5 checkpoints
+PASS Orgo validate + plan: ksm-hospital-ops, 6 checkpoints
+PASS Orgo validate + plan: ksm-health-continuity, 5 checkpoints
+PASS Orgo validate + plan: ksm-credentials, 5 checkpoints
+PASS Orgo validate + plan: ksm-vehicle-diagnostics, 5 checkpoints
+PASS Orgo validate + plan: ksm-recipes, 5 checkpoints
+PASS Orgo validate + plan: ksm-math-atlas, 6 checkpoints
+PASS Orgo validate + plan: ksm-news-evidence, 5 checkpoints
+PASS Orgo validate + plan: ksm-jeremie, 6 checkpoints
+PASS exact projected 13 Worlds / 70 Cases / 153 review Tasks and source tamper refusal
