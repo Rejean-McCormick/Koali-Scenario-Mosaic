@@ -1,0 +1,65 @@
+[
+  {
+    "repo": "konnaxion",
+    "path": "backend/konnaxion/ethikos/ik_bridge_views.py",
+    "patch": "patches/konnaxion/ik_bridge_views.py",
+    "before": "cffcab5e64e2ba2cbd32fa4ee254b89d882e67ec9da2c4ed67be308d0e706af8",
+    "after": "5e6b4fbcf5d9aea639ab65d6360538a2e1f9bac782eed4c3f051ccc9fb367fd1"
+  },
+  {
+    "repo": "konnaxion",
+    "path": "backend/konnaxion/ethikos/ksm_impact.py",
+    "patch": "patches/konnaxion/ksm_impact.py",
+    "before": null,
+    "after": "2da3b5e369beecbb6dc5d6fdd345ffc1a249f86e3707936617c26cc4a460562a"
+  },
+  {
+    "repo": "konnaxion",
+    "path": "backend/konnaxion/ethikos/api_views.py",
+    "patch": "patches/konnaxion/api_views.py",
+    "before": "7c580f17359149cbd941ccb1860e9d01383c11403b9e78d54cee2f763786902a",
+    "after": "1c6d711a00542934f73f0c9e2e68423a89ce2801947c51b66fae897714420d68"
+  },
+  {
+    "repo": "orgo",
+    "path": "apps/api/src/orgo/integrations/konnaxion/ksm-routes.ts",
+    "patch": "patches/orgo/ksm-routes.ts",
+    "before": null,
+    "after": "6e15518d9b6326e1f5f0e86700dac6ee65bb7b13988589b392d27334033bf975"
+  },
+  {
+    "repo": "orgo",
+    "path": "apps/api/src/orgo/modules/integrations/ksm-impact.service.ts",
+    "patch": "patches/orgo/ksm-impact.service.ts",
+    "before": null,
+    "after": "e8ee1062ea4b59b6979f2f1d29034821174d3f0123d14c61543dde373df5b519"
+  },
+  {
+    "repo": "orgo",
+    "path": "apps/api/src/orgo/integrations/interaction-kernel/http-bridge.ts",
+    "patch": "patches/orgo/http-bridge.ts",
+    "before": "0fad11f9d31a8401883b7dce4722d6bc695ed8e7128c426624a1eb9a8862e030",
+    "after": "f203161d087b4f5935fde23662216cdcdb998d1c8b88debf0af265866fc9be1e"
+  },
+  {
+    "repo": "orgo",
+    "path": "apps/api/src/orgo/integrations/konnaxion/konnaxion.adapter.ts",
+    "patch": "patches/orgo/konnaxion.adapter.ts",
+    "before": "f34634d376cf61640eda10c7d7a234ee9571ecb5b41cfb9ae02472ba4ef17792",
+    "after": "62901bdb3770ca49bbe5e5b1dd66d519f7c1fe5aab500de814cbe8f840efb5da"
+  },
+  {
+    "repo": "orgo",
+    "path": "apps/api/src/worker.ts",
+    "patch": "patches/orgo/worker.ts",
+    "before": "a253258407a7ea182ea3c386569f6b11abde06c5fd2e762a1789825b2cfe926c",
+    "after": "2a1bbde68370359331bf14053ec464b76d89170c126c29923f3d8daf0c66a095"
+  },
+  {
+    "repo": "konnaxion",
+    "path": "backend/konnaxion/ethikos/ik_bridge_urls.py",
+    "patch": "patches/konnaxion/ik_bridge_urls.py",
+    "before": "fc07c0a32fa119a71f91e84f954cd8cb6597f4fd51701f4db2628f94a7d33f3d",
+    "after": "3c1d8034ba33c38e6566a4f234401586e04007a0421f646341001ddc6160d3eb"
+  }
+]

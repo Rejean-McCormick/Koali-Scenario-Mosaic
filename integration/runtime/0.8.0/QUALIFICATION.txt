@@ -1,0 +1,11 @@
+PASS 13 stable independent routes, 70 cases, 153 original source steps; no token in Konnaxion map
+PASS 153 IK envelope/profile validations, native Konnaxion mapper and 765 negative route tests
+PASS mismatched original receipt rejected
+PASS owner source preflight; 0 files to patch; no writes
+Architecture checks passed.
+PASS TypeScript syntax transformation http-bridge.ts
+PASS TypeScript syntax transformation konnaxion.adapter.ts
+PASS TypeScript syntax transformation ksm-impact.service.ts
+PASS TypeScript syntax transformation ksm-routes.ts
+PASS TypeScript syntax transformation worker.ts
+LIMIT: no installed Django/Prisma/Orgo dependencies, live database, Docker, or PS7 runtime in this scratch environment. Native tsc build, auth, worker replacement, live delivery and cross-tenant regression require local qualification.
