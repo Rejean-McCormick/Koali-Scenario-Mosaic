@@ -1,0 +1,1238 @@
+{
+  "classification": "synthetic_demo_fixture",
+  "universe": "koali-scenario-mosaic",
+  "worlds": [
+    {
+      "world": "ksm-roadworks",
+      "checkpoints": [
+        {
+          "checkpoint": "T0",
+          "tasks": [
+            {
+              "step": "ksm-roadworks-t0-task-01",
+              "title": "[ksm-roadworks/T0] Confirmer les stocks et les équipements",
+              "complete": "Les équipes fictives disposent du stock prévu et des équipements réservés."
+            },
+            {
+              "step": "ksm-roadworks-t0-task-02",
+              "title": "[ksm-roadworks/T0] Examiner les qualifications et plages volontaires",
+              "complete": "Les plages de présence choisies et les qualifications sont comparées sans contraindre les travailleurs."
+            },
+            {
+              "step": "ksm-roadworks-t0-task-03",
+              "title": "[ksm-roadworks/T0] Faire approuver le plan de circulation",
+              "complete": "Le responsable fictif approuve le plan du scénario avant toute fermeture."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T1",
+          "tasks": [
+            {
+              "step": "ksm-roadworks-t1-task-01",
+              "title": "[ksm-roadworks/T1] Vérifier le plan autorisé",
+              "complete": "L'équipe confirme que la version fictive du plan autorisé correspond au secteur A."
+            },
+            {
+              "step": "ksm-roadworks-t1-task-02",
+              "title": "[ksm-roadworks/T1] Présenter les offres compatibles",
+              "complete": "Les offres ne sont présentées qu'aux travailleurs disponibles et compétents dans le scénario."
+            },
+            {
+              "step": "ksm-roadworks-t1-task-03",
+              "title": "[ksm-roadworks/T1] Confirmer la fermeture uniquement après feu vert",
+              "complete": "Le feu vert du responsable fictif déclenche la fermeture du seul secteur nécessaire."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T2",
+          "tasks": [
+            {
+              "step": "ksm-roadworks-t2-task-01",
+              "title": "[ksm-roadworks/T2] Consigner le signalement sans diagnostic personnel",
+              "complete": "La conduite imprévue et le refus sans pénalité sont consignés sans information médicale."
+            },
+            {
+              "step": "ksm-roadworks-t2-task-02",
+              "title": "[ksm-roadworks/T2] Suspendre les tâches dépendantes",
+              "complete": "Les activités dépendantes sont suspendues, tandis que les travaux indépendants restent possibles.",
+              "detour": {
+                "hold": "Conduite imprévue : les tâches dépendantes sont mises en pause, le refus n’est pas sanctionné.",
+                "resume": "La revue technique fictive permet de reprendre la coordination sans réassignation forcée."
+              }
+            },
+            {
+              "step": "ksm-roadworks-t2-task-03",
+              "title": "[ksm-roadworks/T2] Solliciter une expertise et une relève",
+              "complete": "L'expert et une relève fictive confirment une nouvelle séquence de travail."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T3",
+          "tasks": [
+            {
+              "step": "ksm-roadworks-t3-task-01",
+              "title": "[ksm-roadworks/T3] Évaluer les conditions et limites de sécurité",
+              "complete": "Le responsable fictif considère que la chaleur impose une adaptation, avec pauses protégées."
+            },
+            {
+              "step": "ksm-roadworks-t3-task-02",
+              "title": "[ksm-roadworks/T3] Réorganiser les offres et la relève",
+              "complete": "Les travaux extérieurs sont réorganisés vers les créneaux et postes compatibles."
+            },
+            {
+              "step": "ksm-roadworks-t3-task-03",
+              "title": "[ksm-roadworks/T3] Transmettre l’état du chantier à la prochaine équipe",
+              "complete": "La relève reçoit les dépendances et les éléments à reprendre dans le scénario."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T4",
+          "tasks": [
+            {
+              "step": "ksm-roadworks-t4-task-01",
+              "title": "[ksm-roadworks/T4] Examiner les preuves de réalisation",
+              "complete": "Les traces de réalisation sont examinées sans assimiler une déclaration de fin à une inspection."
+            },
+            {
+              "step": "ksm-roadworks-t4-task-02",
+              "title": "[ksm-roadworks/T4] Vérifier la conformité de la section",
+              "complete": "L'inspecteur fictif termine sa revue de la section après résolution des anomalies."
+            },
+            {
+              "step": "ksm-roadworks-t4-task-03",
+              "title": "[ksm-roadworks/T4] Demander une décision de réouverture",
+              "complete": "La demande de réouverture est soumise au responsable fictif et sa réponse simulée est enregistrée."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T5",
+          "tasks": [
+            {
+              "step": "ksm-roadworks-t5-task-01",
+              "title": "[ksm-roadworks/T5] Publier le statut après autorisation",
+              "complete": "Le statut de réouverture est communiqué dans le scénario après la décision fictive."
+            },
+            {
+              "step": "ksm-roadworks-t5-task-02",
+              "title": "[ksm-roadworks/T5] Calculer les heures de fermeture",
+              "complete": "Les durées de fermeture simulées sont comparées aux fenêtres de travail, sans mesure de chantier réel."
+            },
+            {
+              "step": "ksm-roadworks-t5-task-03",
+              "title": "[ksm-roadworks/T5] Examiner les écarts et conserver les leçons",
+              "complete": "Les écarts et leçons sont conservés comme données de simulation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "ksm-ekole",
+      "checkpoints": [
+        {
+          "checkpoint": "T0",
+          "tasks": [
+            {
+              "step": "ksm-ekole-t0-task-01",
+              "title": "[ksm-ekole/T0] Préparer les ressources Ékole et leurs alternatives accessibles",
+              "complete": "Les ressources de la mission comprennent une alternative accessible et une possibilité de pause/reprise."
+            },
+            {
+              "step": "ksm-ekole-t0-task-02",
+              "title": "[ksm-ekole/T0] Examiner le dispositif de modération avec les adultes",
+              "complete": "Les adultes fictifs examinent la supervision et la modération avant la mission."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T1",
+          "tasks": [
+            {
+              "step": "ksm-ekole-t1-task-01",
+              "title": "[ksm-ekole/T1] Préparer une mission de classe supervisée",
+              "complete": "Une activité collective fictive est préparée dans Roblox, avec une alternative hors plateforme."
+            },
+            {
+              "step": "ksm-ekole-t1-task-02",
+              "title": "[ksm-ekole/T1] Proposer des rôles complémentaires à la revue enseignante",
+              "complete": "Les enfants peuvent choisir des rôles complémentaires, soumis à la revue de l'enseignante fictive."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T2",
+          "tasks": [
+            {
+              "step": "ksm-ekole-t2-task-01",
+              "title": "[ksm-ekole/T2] Suspendre les sollicitations non nécessaires",
+              "complete": "Les sollicitations non essentielles sont suspendues pendant l'absence d'Émile, sans divulgation médicale."
+            },
+            {
+              "step": "ksm-ekole-t2-task-02",
+              "title": "[ksm-ekole/T2] Réorganiser les petites missions sans pénalité",
+              "complete": "L'équipe redistribue temporairement les petites missions sans retirer les acquis ni pénaliser Émile.",
+              "detour": {
+                "hold": "Absence d’Émile : cette redistribution attend une alternative accessible.",
+                "resume": "L’enseignante fictive prépare une reprise sans pénalité."
+              }
+            }
+          ]
+        },
+        {
+          "checkpoint": "T3",
+          "tasks": [
+            {
+              "step": "ksm-ekole-t3-task-01",
+              "title": "[ksm-ekole/T3] Préparer un résumé des réalisations",
+              "complete": "Le résumé des activités et les possibilités de reprise sont prêts dans le scénario."
+            },
+            {
+              "step": "ksm-ekole-t3-task-02",
+              "title": "[ksm-ekole/T3] Reprendre les activités choisies avec l’enseignante",
+              "complete": "Émile choisit les activités de reprise avec l'enseignante fictive."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T4",
+          "tasks": [
+            {
+              "step": "ksm-ekole-t4-task-01",
+              "title": "[ksm-ekole/T4] Examiner les productions individuelles et collectives",
+              "complete": "Les productions fictives sont examinées individuellement et collectivement."
+            },
+            {
+              "step": "ksm-ekole-t4-task-02",
+              "title": "[ksm-ekole/T4] Consigner la réussite après validation humaine",
+              "complete": "L'enseignante du scénario consigne une réussite pédagogique attribuée, sans score social réel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "ksm-ekole-secondary",
+      "checkpoints": [
+        {
+          "checkpoint": "T0",
+          "tasks": [
+            {
+              "step": "ksm-ekole-secondary-t0-task-01",
+              "title": "[ksm-ekole-secondary/T0] Proposer des rôles interchangeables",
+              "complete": "Les rôles sont interchangeables et permettent d'essayer plus d'un domaine."
+            },
+            {
+              "step": "ksm-ekole-secondary-t0-task-02",
+              "title": "[ksm-ekole-secondary/T0] Préparer les ressources et les dépendances",
+              "complete": "Les ressources et dépendances du projet de serre sont préparées dans le scénario."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T1",
+          "tasks": [
+            {
+              "step": "ksm-ekole-secondary-t1-task-01",
+              "title": "[ksm-ekole-secondary/T1] Examiner les autorisations de stage",
+              "complete": "L'accord, la sécurité et les objectifs sont examinés par les personnes fictives autorisées."
+            },
+            {
+              "step": "ksm-ekole-secondary-t1-task-02",
+              "title": "[ksm-ekole-secondary/T1] Planifier une immersion en atelier et une en laboratoire",
+              "complete": "Deux immersions encadrées fictives sont prévues, en atelier et en laboratoire."
+            },
+            {
+              "step": "ksm-ekole-secondary-t1-task-03",
+              "title": "[ksm-ekole-secondary/T1] Préparer le retour d’expérience",
+              "complete": "Les élèves disposent d'un cadre de retour d'expérience."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T2",
+          "tasks": [
+            {
+              "step": "ksm-ekole-secondary-t2-task-01",
+              "title": "[ksm-ekole-secondary/T2] Suspendre les sollicitations",
+              "complete": "Les sollicitations inutiles cessent pendant l'absence pour deuil.",
+              "detour": {
+                "hold": "L’absence pour deuil exige la suspension des sollicitations.",
+                "resume": "La coordination fictive maintient les acquis et les tâches indispensables sont redistribuées."
+              }
+            },
+            {
+              "step": "ksm-ekole-secondary-t2-task-02",
+              "title": "[ksm-ekole-secondary/T2] Protéger la confidentialité de l’absence",
+              "complete": "L'équipe ne conserve que l'information d'absence nécessaire; aucun détail privé n'est exigé."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T3",
+          "tasks": [
+            {
+              "step": "ksm-ekole-secondary-t3-task-01",
+              "title": "[ksm-ekole-secondary/T3] Identifier les tâches indépendantes",
+              "complete": "Le groupe identifie les activités qui ne dépendent pas de la contribution absente."
+            },
+            {
+              "step": "ksm-ekole-secondary-t3-task-02",
+              "title": "[ksm-ekole-secondary/T3] Proposer une redistribution volontaire",
+              "complete": "Une redistribution volontaire permet d'avancer sans retirer sa place à Laurence."
+            },
+            {
+              "step": "ksm-ekole-secondary-t3-task-03",
+              "title": "[ksm-ekole-secondary/T3] Conserver les décisions de l’équipe",
+              "complete": "Les décisions et contributions temporaires restent distinctes des acquis de Laurence."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T4",
+          "tasks": [
+            {
+              "step": "ksm-ekole-secondary-t4-task-01",
+              "title": "[ksm-ekole-secondary/T4] Préparer le résumé de reprise",
+              "complete": "Un résumé des travaux réalisés durant l'absence est préparé."
+            },
+            {
+              "step": "ksm-ekole-secondary-t4-task-02",
+              "title": "[ksm-ekole-secondary/T4] Adapter le parcours et les échéances",
+              "complete": "Les échéances et activités de reprise sont adaptées avec l'élève fictive."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T5",
+          "tasks": [
+            {
+              "step": "ksm-ekole-secondary-t5-task-01",
+              "title": "[ksm-ekole-secondary/T5] Recueillir les observations autorisées",
+              "complete": "Le stagiaire présente une observation consentie, attribuée et distincte du canon."
+            },
+            {
+              "step": "ksm-ekole-secondary-t5-task-02",
+              "title": "[ksm-ekole-secondary/T5] Organiser une revue des contributions",
+              "complete": "L'équipe organise une revue pédagogique de la contribution avant toute admission."
+            },
+            {
+              "step": "ksm-ekole-secondary-t5-task-03",
+              "title": "[ksm-ekole-secondary/T5] Conserver les réussites validées",
+              "complete": "Les réussites du scénario restent attribuées à leurs auteurs et examinateurs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "ksm-university",
+      "checkpoints": [
+        {
+          "checkpoint": "T0",
+          "tasks": [
+            {
+              "step": "ksm-university-t0-task-01",
+              "title": "[ksm-university/T0] Sélectionner les ressources attribuées",
+              "complete": "Les ressources déjà produites sont sélectionnées et leurs auteurs restent crédités."
+            },
+            {
+              "step": "ksm-university-t0-task-02",
+              "title": "[ksm-university/T0] Proposer des créneaux de mentorat",
+              "complete": "Le professeur fictif propose des créneaux réservés au mentorat et aux questions difficiles."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T1",
+          "tasks": [
+            {
+              "step": "ksm-university-t1-task-01",
+              "title": "[ksm-university/T1] Organiser les présentations et les retours",
+              "complete": "Le mini-colloque fictif donne du temps aux présentations et aux objections."
+            },
+            {
+              "step": "ksm-university-t1-task-02",
+              "title": "[ksm-university/T1] Conserver les objections argumentées",
+              "complete": "Les objections sont conservées avec leur attribution et leur contexte."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T2",
+          "tasks": [
+            {
+              "step": "ksm-university-t2-task-01",
+              "title": "[ksm-university/T2] Identifier les besoins et les contributions volontaires",
+              "complete": "Les expertises nécessaires et les disponibilités volontaires sont identifiées."
+            },
+            {
+              "step": "ksm-university-t2-task-02",
+              "title": "[ksm-university/T2] Distribuer les activités de projet",
+              "complete": "Le projet fictif répartit les activités selon les compétences et dépendances."
+            },
+            {
+              "step": "ksm-university-t2-task-03",
+              "title": "[ksm-university/T2] Préparer les critères de preuve",
+              "complete": "Les critères de preuve sont définis séparément des tâches de réalisation."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T3",
+          "tasks": [
+            {
+              "step": "ksm-university-t3-task-01",
+              "title": "[ksm-university/T3] Préparer la reprise sans perte des acquis",
+              "complete": "Une reprise progressive est préparée sans effacer les acquis antérieurs."
+            },
+            {
+              "step": "ksm-university-t3-task-02",
+              "title": "[ksm-university/T3] Confier la contestation à une assesseure autorisée",
+              "complete": "Une assesseure fictive indépendante examine la contestation; aucune note réelle n'est modifiée.",
+              "detour": {
+                "hold": "La contestation nécessite un regard indépendant, la revue est mise en attente.",
+                "resume": "Une assesseure fictive accepte le mandat de revue."
+              }
+            }
+          ]
+        },
+        {
+          "checkpoint": "T4",
+          "tasks": [
+            {
+              "step": "ksm-university-t4-task-01",
+              "title": "[ksm-university/T4] Examiner les preuves individuelles et collectives",
+              "complete": "Les preuves individuelles et collectives du scénario sont distinguées."
+            },
+            {
+              "step": "ksm-university-t4-task-02",
+              "title": "[ksm-university/T4] Préparer une décision humaine de certification",
+              "complete": "La décision de certification est préparée pour une revue humaine fictive, sans diplôme réel."
+            },
+            {
+              "step": "ksm-university-t4-task-03",
+              "title": "[ksm-university/T4] Conserver l’attribution des contributions",
+              "complete": "Le registre fictif conserve l'origine de chaque contribution."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "ksm-police-ops",
+      "checkpoints": [
+        {
+          "checkpoint": "T0",
+          "tasks": [
+            {
+              "step": "ksm-police-ops-t0-task-01",
+              "title": "[ksm-police-ops/T0] Identifier les besoins de communication",
+              "complete": "Le scénario relève une préférence linguistique et le besoin d'une explication compréhensible."
+            },
+            {
+              "step": "ksm-police-ops-t0-task-02",
+              "title": "[ksm-police-ops/T0] Consulter le corpus local sans inférence obligatoire",
+              "complete": "Le corpus local fictif est consulté sans substituer une inférence à la décision humaine."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T1",
+          "tasks": [
+            {
+              "step": "ksm-police-ops-t1-task-01",
+              "title": "[ksm-police-ops/T1] Identifier la règle et les exceptions candidates",
+              "complete": "La tâche identifie des règles candidates et les exceptions à examiner, sans établir de conclusion juridique réelle."
+            },
+            {
+              "step": "ksm-police-ops-t1-task-02",
+              "title": "[ksm-police-ops/T1] Vérifier la provenance et la version",
+              "complete": "Le scénario prévoit un contrôle de version et de provenance des références candidates."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T2",
+          "tasks": [
+            {
+              "step": "ksm-police-ops-t2-task-01",
+              "title": "[ksm-police-ops/T2] Examiner le champ de compétence",
+              "complete": "L'autorité fictive examine la compétence et la portée avant toute utilisation des références."
+            },
+            {
+              "step": "ksm-police-ops-t2-task-02",
+              "title": "[ksm-police-ops/T2] Vérifier la traduction ou demander un interprète",
+              "complete": "La traduction candidate passe en revue humaine; l'interprète fictif lève le blocage du scénario.",
+              "detour": {
+                "hold": "La traduction candidate n’est pas qualifiée; pause avant remise de document.",
+                "resume": "Un interprète fictif est disponible pour l’examen linguistique."
+              }
+            }
+          ]
+        },
+        {
+          "checkpoint": "T3",
+          "tasks": [
+            {
+              "step": "ksm-police-ops-t3-task-01",
+              "title": "[ksm-police-ops/T3] Composer un document à partir des extraits vérifiés",
+              "complete": "Une maquette de document informatif est assemblée à partir de références candidates contrôlées dans le scénario."
+            },
+            {
+              "step": "ksm-police-ops-t3-task-02",
+              "title": "[ksm-police-ops/T3] Soumettre la version au contrôle humain",
+              "complete": "Le policier fictif examine la maquette; elle n'est ni un constat ni un avis juridique réel."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T4",
+          "tasks": [
+            {
+              "step": "ksm-police-ops-t4-task-01",
+              "title": "[ksm-police-ops/T4] Préparer le rapport et les références",
+              "complete": "Le rapport fictif sépare observations, qualifications et références candidates."
+            },
+            {
+              "step": "ksm-police-ops-t4-task-02",
+              "title": "[ksm-police-ops/T4] Examiner les voies de recours applicables",
+              "complete": "Les voies de demande de rectification sont prévues dans le scénario, sans conclusion juridique réelle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "ksm-hospital-ops",
+      "checkpoints": [
+        {
+          "checkpoint": "T0",
+          "tasks": [
+            {
+              "step": "ksm-hospital-ops-t0-task-01",
+              "title": "[ksm-hospital-ops/T0] Examiner les demandes de transport et de nuitée",
+              "complete": "La coordination fictive examine les besoins de transport et de nuitée; aucune réservation réelle."
+            },
+            {
+              "step": "ksm-hospital-ops-t0-task-02",
+              "title": "[ksm-hospital-ops/T0] Vérifier la langue et la variété souhaitées",
+              "complete": "La préférence déclarée pour l'innu-aimun et la variété souhaitée sont consignées dans le scénario."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T1",
+          "tasks": [
+            {
+              "step": "ksm-hospital-ops-t1-task-01",
+              "title": "[ksm-hospital-ops/T1] Vérifier les confirmations simulées",
+              "complete": "Les confirmations de transport et d'hébergement fictifs sont distinguées des demandes."
+            },
+            {
+              "step": "ksm-hospital-ops-t1-task-02",
+              "title": "[ksm-hospital-ops/T1] Préparer les indications écrites et audio autorisées",
+              "complete": "Les supports écrits et audio sont préparés pour une revue de locuteurs qualifiés fictifs; aucune traduction clinique n'est fournie."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T2",
+          "tasks": [
+            {
+              "step": "ksm-hospital-ops-t2-task-01",
+              "title": "[ksm-hospital-ops/T2] Vérifier le plan des destinations et les accès",
+              "complete": "Les destinations fictives du laboratoire, de l'imagerie, de la cafétéria et du bureau clinique sont reliées."
+            },
+            {
+              "step": "ksm-hospital-ops-t2-task-02",
+              "title": "[ksm-hospital-ops/T2] Préparer le parcours linguistique et une aide humaine",
+              "complete": "Un parcours linguistique fictif prévoit aussi un accompagnement humain et des alternatives."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T3",
+          "tasks": [
+            {
+              "step": "ksm-hospital-ops-t3-task-01",
+              "title": "[ksm-hospital-ops/T3] Réexaminer les rendez-vous et restrictions",
+              "complete": "Le rendez-vous retardé est réexaminé; les consignes cliniques restent réservées au personnel fictif autorisé."
+            },
+            {
+              "step": "ksm-hospital-ops-t3-task-02",
+              "title": "[ksm-hospital-ops/T3] Informer la coordination du risque logistique",
+              "complete": "La coordination fictive traite le risque de manquer le transport de retour avant de confirmer une solution.",
+              "detour": {
+                "hold": "Le retard fictif risque de faire manquer le transport de retour; coordination mise en attente.",
+                "resume": "Une option logistique fictive est confirmée pour examen par la coordination."
+              }
+            }
+          ]
+        },
+        {
+          "checkpoint": "T4",
+          "tasks": [
+            {
+              "step": "ksm-hospital-ops-t4-task-01",
+              "title": "[ksm-hospital-ops/T4] Demander les nouvelles confirmations",
+              "complete": "Une possibilité simulée de nouvelle heure de retour ou nuit supplémentaire est confirmée dans le scénario."
+            },
+            {
+              "step": "ksm-hospital-ops-t4-task-02",
+              "title": "[ksm-hospital-ops/T4] Préparer une notification écrite et parlée révisée",
+              "complete": "La notification révisée prévoit écrit et audio, sous revue linguistique fictive."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T5",
+          "tasks": [
+            {
+              "step": "ksm-hospital-ops-t5-task-01",
+              "title": "[ksm-hospital-ops/T5] Faire approuver les instructions de sortie",
+              "complete": "Le personnel fictif examine la version des instructions de sortie; ni consigne clinique réelle ni traduction inventée."
+            },
+            {
+              "step": "ksm-hospital-ops-t5-task-02",
+              "title": "[ksm-hospital-ops/T5] Confirmer le transport de retour",
+              "complete": "Le retour fictif est confirmé par la coordination du scénario."
+            },
+            {
+              "step": "ksm-hospital-ops-t5-task-03",
+              "title": "[ksm-hospital-ops/T5] Préparer les ressources hors ligne qualifiées",
+              "complete": "Les versions consultables hors ligne prévoient une provenance et un recours à l'interprète."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "ksm-health-continuity",
+      "checkpoints": [
+        {
+          "checkpoint": "T0",
+          "tasks": [
+            {
+              "step": "ksm-health-continuity-t0-task-01",
+              "title": "[ksm-health-continuity/T0] Définir le périmètre d’accès",
+              "complete": "L'épisode fictif utilise un identifiant synthétique et des rôles; pas d'identité civile."
+            },
+            {
+              "step": "ksm-health-continuity-t0-task-02",
+              "title": "[ksm-health-continuity/T0] Référencer les connaissances cliniques candidates",
+              "complete": "Les sources cliniques candidates sont référencées pour examen, sans diagnostic ni traitement réel."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T1",
+          "tasks": [
+            {
+              "step": "ksm-health-continuity-t1-task-01",
+              "title": "[ksm-health-continuity/T1] Consigner des observations synthétiques",
+              "complete": "Les observations fictives restent distinctes des hypothèses et des incertitudes."
+            },
+            {
+              "step": "ksm-health-continuity-t1-task-02",
+              "title": "[ksm-health-continuity/T1] Examiner les sources reconnues",
+              "complete": "La revue de provenance des sources est consignée sans recommandation médicale réelle."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T2",
+          "tasks": [
+            {
+              "step": "ksm-health-continuity-t2-task-01",
+              "title": "[ksm-health-continuity/T2] Documenter la contradiction",
+              "complete": "Les observations divergentes restent présentes et identifiées dans le dossier fictif."
+            },
+            {
+              "step": "ksm-health-continuity-t2-task-02",
+              "title": "[ksm-health-continuity/T2] Solliciter une revue clinique autorisée",
+              "complete": "Un clinicien fictif examine la contradiction; aucun diagnostic réel n'est automatisé.",
+              "detour": {
+                "hold": "Une contradiction clinique fictive interdit une conclusion automatisée.",
+                "resume": "Une revue par le clinicien fictif est disponible; aucune conclusion médicale réelle."
+              }
+            }
+          ]
+        },
+        {
+          "checkpoint": "T3",
+          "tasks": [
+            {
+              "step": "ksm-health-continuity-t3-task-01",
+              "title": "[ksm-health-continuity/T3] Vérifier les limites du modèle",
+              "complete": "Le scénario conserve les limites du modèle et interdit de franchir les étapes non qualifiées."
+            },
+            {
+              "step": "ksm-health-continuity-t3-task-02",
+              "title": "[ksm-health-continuity/T3] Soumettre les conclusions au clinicien",
+              "complete": "Une conclusion candidate est remise au professionnel fictif pour revue; pas d'acte clinique."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T4",
+          "tasks": [
+            {
+              "step": "ksm-health-continuity-t4-task-01",
+              "title": "[ksm-health-continuity/T4] Examiner le cache autorisé",
+              "complete": "Le scénario distingue les fonctions locales admissibles du contenu indisponible hors ligne."
+            },
+            {
+              "step": "ksm-health-continuity-t4-task-02",
+              "title": "[ksm-health-continuity/T4] Vérifier les conditions de réconciliation",
+              "complete": "Le plan de réconciliation fictif respecte la révocation et les autorisations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "ksm-credentials",
+      "checkpoints": [
+        {
+          "checkpoint": "T0",
+          "tasks": [
+            {
+              "step": "ksm-credentials-t0-task-01",
+              "title": "[ksm-credentials/T0] Préparer des preuves de compétences contextualisées",
+              "complete": "Les compétences déclarées sont accompagnées d'éléments de preuve contextualisés dans le scénario."
+            },
+            {
+              "step": "ksm-credentials-t0-task-02",
+              "title": "[ksm-credentials/T0] Vérifier le consentement de divulgation",
+              "complete": "La personne fictive choisit quelles preuves et quels usages elle autorise."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T1",
+          "tasks": [
+            {
+              "step": "ksm-credentials-t1-task-01",
+              "title": "[ksm-credentials/T1] Vérifier l’émetteur et la portée",
+              "complete": "L'émetteur et le champ de l'attestation candidate sont examinés."
+            },
+            {
+              "step": "ksm-credentials-t1-task-02",
+              "title": "[ksm-credentials/T1] Préparer l’attestation candidate sans score global",
+              "complete": "Une attestation de simulation est préparée sans note globale ni crédit social réel."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T2",
+          "tasks": [
+            {
+              "step": "ksm-credentials-t2-task-01",
+              "title": "[ksm-credentials/T2] Décrire le besoin et les qualifications",
+              "complete": "Le besoin communautaire fictif est décrit en fonction des compétences nécessaires."
+            },
+            {
+              "step": "ksm-credentials-t2-task-02",
+              "title": "[ksm-credentials/T2] Identifier des contributions volontaires",
+              "complete": "Seules les contributions volontaires compatibles sont proposées dans le scénario."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T3",
+          "tasks": [
+            {
+              "step": "ksm-credentials-t3-task-01",
+              "title": "[ksm-credentials/T3] Présenter des offres compatibles",
+              "complete": "Les offres sont présentées comme facultatives, sans affectation automatique."
+            },
+            {
+              "step": "ksm-credentials-t3-task-02",
+              "title": "[ksm-credentials/T3] Confirmer les mandats et disponibilités",
+              "complete": "Les mandats fictifs ne deviennent actifs qu'après confirmation des disponibilités."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T4",
+          "tasks": [
+            {
+              "step": "ksm-credentials-t4-task-01",
+              "title": "[ksm-credentials/T4] Réviser la disponibilité",
+              "complete": "Le retrait volontaire est pris en compte sans effacer les acquis personnels.",
+              "detour": {
+                "hold": "La personne fictive retire sa disponibilité. La révision du mandat est mise en pause.",
+                "resume": "Le retrait est pris en compte sans retirer les compétences acquises."
+              }
+            },
+            {
+              "step": "ksm-credentials-t4-task-02",
+              "title": "[ksm-credentials/T4] Examiner les contributions réalisées",
+              "complete": "Les contributions réellement prévues dans le récit sont distinguées des tâches retirées et examinées sur preuve fictive."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "ksm-vehicle-diagnostics",
+      "checkpoints": [
+        {
+          "checkpoint": "T0",
+          "tasks": [
+            {
+              "step": "ksm-vehicle-diagnostics-t0-task-01",
+              "title": "[ksm-vehicle-diagnostics/T0] Identifier le modèle et le symptôme synthétique",
+              "complete": "Le modèle et le symptôme du véhicule sont définis comme données synthétiques."
+            },
+            {
+              "step": "ksm-vehicle-diagnostics-t0-task-02",
+              "title": "[ksm-vehicle-diagnostics/T0] Sélectionner le graphe fonctionnel admissible",
+              "complete": "Le graphe fonctionnel choisi correspond au modèle fictif examiné."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T1",
+          "tasks": [
+            {
+              "step": "ksm-vehicle-diagnostics-t1-task-01",
+              "title": "[ksm-vehicle-diagnostics/T1] Examiner les observations de simulation",
+              "complete": "Les observations sont conservées séparément des conclusions et des tests physiques."
+            },
+            {
+              "step": "ksm-vehicle-diagnostics-t1-task-02",
+              "title": "[ksm-vehicle-diagnostics/T1] Identifier les hypothèses compatibles",
+              "complete": "Les hypothèses candidates sont limitées aux observations du scénario."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T2",
+          "tasks": [
+            {
+              "step": "ksm-vehicle-diagnostics-t2-task-01",
+              "title": "[ksm-vehicle-diagnostics/T2] Comparer les chemins fonctionnels",
+              "complete": "Les chemins fonctionnels fictifs sont comparés sans prescrire une réparation réelle."
+            },
+            {
+              "step": "ksm-vehicle-diagnostics-t2-task-02",
+              "title": "[ksm-vehicle-diagnostics/T2] Documenter les raisons des exclusions",
+              "complete": "Les exclusions non justifiées sont mises en attente, puis documentées après revue technique fictive.",
+              "detour": {
+                "hold": "Les données fictives ne suffisent pas pour écarter une hypothèse.",
+                "resume": "Une revue technique fictive documente les raisons de l’exclusion."
+              }
+            }
+          ]
+        },
+        {
+          "checkpoint": "T3",
+          "tasks": [
+            {
+              "step": "ksm-vehicle-diagnostics-t3-task-01",
+              "title": "[ksm-vehicle-diagnostics/T3] Faire examiner les conclusions candidates",
+              "complete": "Le technicien fictif examine les conclusions candidates avant intervention."
+            },
+            {
+              "step": "ksm-vehicle-diagnostics-t3-task-02",
+              "title": "[ksm-vehicle-diagnostics/T3] Préparer une explication avec limites",
+              "complete": "La conclusion de simulation comporte une explication des limites, pas un ordre de réparation."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T4",
+          "tasks": [
+            {
+              "step": "ksm-vehicle-diagnostics-t4-task-01",
+              "title": "[ksm-vehicle-diagnostics/T4] Documenter le retour d’expérience",
+              "complete": "L'observation d'atelier fictive est attribuée et documentée."
+            },
+            {
+              "step": "ksm-vehicle-diagnostics-t4-task-02",
+              "title": "[ksm-vehicle-diagnostics/T4] Soumettre la modification à revue",
+              "complete": "La modification candidate est soumise à revue avant admission au modèle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "ksm-recipes",
+      "checkpoints": [
+        {
+          "checkpoint": "T0",
+          "tasks": [
+            {
+              "step": "ksm-recipes-t0-task-01",
+              "title": "[ksm-recipes/T0] Sélectionner une recette candidate",
+              "complete": "Une recette candidate compatible avec les ingrédients du récit est sélectionnée."
+            },
+            {
+              "step": "ksm-recipes-t0-task-02",
+              "title": "[ksm-recipes/T0] Vérifier les unités et contraintes alimentaires",
+              "complete": "Les unités et contraintes déclarées sont distinguées des garanties de sécurité alimentaire."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T1",
+          "tasks": [
+            {
+              "step": "ksm-recipes-t1-task-01",
+              "title": "[ksm-recipes/T1] Calculer les quantités de référence",
+              "complete": "Le facteur de projection fictif de six à trois portions est 0,5 pour les quantités proportionnelles."
+            },
+            {
+              "step": "ksm-recipes-t1-task-02",
+              "title": "[ksm-recipes/T1] Examiner les étapes non proportionnelles",
+              "complete": "Les étapes non proportionnelles restent des règles distinctes à examiner."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T2",
+          "tasks": [
+            {
+              "step": "ksm-recipes-t2-task-01",
+              "title": "[ksm-recipes/T2] Documenter la variante",
+              "complete": "Une variante candidate est documentée sans modifier la recette canonique."
+            },
+            {
+              "step": "ksm-recipes-t2-task-02",
+              "title": "[ksm-recipes/T2] Examiner les contraintes de sécurité alimentaire",
+              "complete": "La substitution reste en attente de vérification des contraintes du scénario; aucune garantie d'allergènes réelle.",
+              "detour": {
+                "hold": "La substitution n’est pas encore examinée pour les contraintes déclarées.",
+                "resume": "Le scénario reprend la revue de la variante, sans garantie réelle d’allergènes."
+              }
+            }
+          ]
+        },
+        {
+          "checkpoint": "T3",
+          "tasks": [
+            {
+              "step": "ksm-recipes-t3-task-01",
+              "title": "[ksm-recipes/T3] Consigner les observations",
+              "complete": "Les observations fictives de texture et de goût sont conservées pour comparaison."
+            },
+            {
+              "step": "ksm-recipes-t3-task-02",
+              "title": "[ksm-recipes/T3] Préparer un retour d’expérience attribué",
+              "complete": "Le retour d'expérience est préparé avec attribution et statut synthétique."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T4",
+          "tasks": [
+            {
+              "step": "ksm-recipes-t4-task-01",
+              "title": "[ksm-recipes/T4] Examiner la proposition de variante",
+              "complete": "La variante candidate reçoit une revue fictive distincte de la recette originale."
+            },
+            {
+              "step": "ksm-recipes-t4-task-02",
+              "title": "[ksm-recipes/T4] Préserver l’attribution et les sources",
+              "complete": "L'atlas conserve les sources, l'auteur initial et les contributeurs de la variante."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "ksm-math-atlas",
+      "checkpoints": [
+        {
+          "checkpoint": "T0",
+          "tasks": [
+            {
+              "step": "ksm-math-atlas-t0-task-01",
+              "title": "[ksm-math-atlas/T0] Conserver la version originale et son auteur",
+              "complete": "L'idée du jeune auteur reste datée, versionnée et attribuée même avant toute validation."
+            },
+            {
+              "step": "ksm-math-atlas-t0-task-02",
+              "title": "[ksm-math-atlas/T0] Préparer la liste des hypothèses et dépendances",
+              "complete": "La conjecture est distinguée d'une preuve; hypothèses et dépendances sont cartographiées."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T1",
+          "tasks": [
+            {
+              "step": "ksm-math-atlas-t1-task-01",
+              "title": "[ksm-math-atlas/T1] Conserver les soutiens et objections datés",
+              "complete": "Les premiers soutiens et objections argumentés sont conservés dans le scénario."
+            },
+            {
+              "step": "ksm-math-atlas-t1-task-02",
+              "title": "[ksm-math-atlas/T1] Distinguer discernement, preuve et popularité",
+              "complete": "Le discernement, la popularité et la validité d'un raisonnement restent distincts."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T2",
+          "tasks": [
+            {
+              "step": "ksm-math-atlas-t2-task-01",
+              "title": "[ksm-math-atlas/T2] Examiner le lemme et les objections",
+              "complete": "Une objection fictive retarde la revue du lemme; le dossier est corrigé puis revu dans le scénario.",
+              "detour": {
+                "hold": "Une objection au lemme nécessite une correction; la revue est suspendue.",
+                "resume": "La correction fictive est soumise de nouveau à l’examen, avec crédit conservé."
+              }
+            },
+            {
+              "step": "ksm-math-atlas-t2-task-02",
+              "title": "[ksm-math-atlas/T2] Attribuer les corrections et la revue",
+              "complete": "L'auteur conserve son attribution, et les corrections et contributions à la revue sont créditées séparément."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T3",
+          "tasks": [
+            {
+              "step": "ksm-math-atlas-t3-task-01",
+              "title": "[ksm-math-atlas/T3] Organiser une revue contradictoire",
+              "complete": "Le département fictif organise une vérification indépendante des étapes restantes."
+            },
+            {
+              "step": "ksm-math-atlas-t3-task-02",
+              "title": "[ksm-math-atlas/T3] Documenter les contributions et limites",
+              "complete": "Les contributions, objections et limites restent datées et attribuées."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T4",
+          "tasks": [
+            {
+              "step": "ksm-math-atlas-t4-task-01",
+              "title": "[ksm-math-atlas/T4] Préparer un dossier de preuve reproductible",
+              "complete": "Un dossier reproductible est préparé pour la revue scientifique fictive représentant l'Université Laval."
+            },
+            {
+              "step": "ksm-math-atlas-t4-task-02",
+              "title": "[ksm-math-atlas/T4] Examiner la reconnaissance scientifique simulée",
+              "complete": "La reconnaissance est explicitement simulée; aucune validation ou affiliation réelle de l'Université Laval."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T5",
+          "tasks": [
+            {
+              "step": "ksm-math-atlas-t5-task-01",
+              "title": "[ksm-math-atlas/T5] Examiner l’admission candidate au Kristal Math",
+              "complete": "L'admission candidate à l'atlas est examinée dans le scénario, sans preuve mathématique nouvelle revendiquée."
+            },
+            {
+              "step": "ksm-math-atlas-t5-task-02",
+              "title": "[ksm-math-atlas/T5] Vérifier le registre d’attribution et le discernement",
+              "complete": "Le registre fictif distingue crédit initial, correction et soutien argumenté précoce."
+            },
+            {
+              "step": "ksm-math-atlas-t5-task-03",
+              "title": "[ksm-math-atlas/T5] Conserver aussi les objections pertinentes",
+              "complete": "Les objections utiles restent accessibles même après l'admission simulée."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "ksm-news-evidence",
+      "checkpoints": [
+        {
+          "checkpoint": "T0",
+          "tasks": [
+            {
+              "step": "ksm-news-evidence-t0-task-01",
+              "title": "[ksm-news-evidence/T0] Identifier la provenance et la portée",
+              "complete": "La source institutionnelle fictive est identifiée avec sa portée déclarée."
+            },
+            {
+              "step": "ksm-news-evidence-t0-task-02",
+              "title": "[ksm-news-evidence/T0] Conserver la version de référence",
+              "complete": "La version de référence reste conservée et adressable."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T1",
+          "tasks": [
+            {
+              "step": "ksm-news-evidence-t1-task-01",
+              "title": "[ksm-news-evidence/T1] Préparer une publication sourcée",
+              "complete": "La publication fictive sépare faits rapportés, témoignages et interprétations."
+            },
+            {
+              "step": "ksm-news-evidence-t1-task-02",
+              "title": "[ksm-news-evidence/T1] Relier les références à leurs versions",
+              "complete": "Les citations sont reliées à leurs versions de source."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T2",
+          "tasks": [
+            {
+              "step": "ksm-news-evidence-t2-task-01",
+              "title": "[ksm-news-evidence/T2] Identifier les références impactées",
+              "complete": "Les dépendances touchées par la correction fictive sont identifiées sans effacer l'historique."
+            },
+            {
+              "step": "ksm-news-evidence-t2-task-02",
+              "title": "[ksm-news-evidence/T2] Préparer les notifications aux responsables",
+              "complete": "Les notifications de revue sont préparées et ne déclarent pas automatiquement les articles faux.",
+              "detour": {
+                "hold": "La correction de source oblige à vérifier les dépendances avant notification.",
+                "resume": "La liste fictive des responsables concernés est revue."
+              }
+            }
+          ]
+        },
+        {
+          "checkpoint": "T3",
+          "tasks": [
+            {
+              "step": "ksm-news-evidence-t3-task-01",
+              "title": "[ksm-news-evidence/T3] Évaluer les affirmations affectées",
+              "complete": "Les affirmations affectées sont examinées individuellement dans le scénario."
+            },
+            {
+              "step": "ksm-news-evidence-t3-task-02",
+              "title": "[ksm-news-evidence/T3] Consigner les décisions de revue",
+              "complete": "Les décisions de rectification ou de maintien sont conservées avec leur justification fictive."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T4",
+          "tasks": [
+            {
+              "step": "ksm-news-evidence-t4-task-01",
+              "title": "[ksm-news-evidence/T4] Préparer la rectification attribuée",
+              "complete": "La rectification fictive indique ce qui a changé, pourquoi et par qui."
+            },
+            {
+              "step": "ksm-news-evidence-t4-task-02",
+              "title": "[ksm-news-evidence/T4] Conserver les versions et le lien public autorisé",
+              "complete": "Les anciennes et nouvelles versions restent liées; aucun article réel n'est publié."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "ksm-jeremie",
+      "checkpoints": [
+        {
+          "checkpoint": "T0",
+          "tasks": [
+            {
+              "step": "ksm-jeremie-t0-task-01",
+              "title": "[ksm-jeremie/T0] Consigner le contexte fictif et les observations",
+              "complete": "Le récit fictif distingue la performance dansante, la manifestation et l'accès aux lieux."
+            },
+            {
+              "step": "ksm-jeremie-t0-task-02",
+              "title": "[ksm-jeremie/T0] Distinguer signalements et faits confirmés",
+              "complete": "Les signalements du scénario restent distincts des faits observés."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T1",
+          "tasks": [
+            {
+              "step": "ksm-jeremie-t1-task-01",
+              "title": "[ksm-jeremie/T1] Examiner Charte canadienne art. 2 b) et c), Charte québécoise art. 3",
+              "complete": "Les références aux droits mentionnés dans le récit sont candidates à revue; aucune conclusion juridique réelle."
+            },
+            {
+              "step": "ksm-jeremie-t1-task-02",
+              "title": "[ksm-jeremie/T1] Vérifier R.V.Q. 2432 art. 1, 2, 3, 4, 7, 12 et sa portée territoriale",
+              "complete": "Le règlement nommé dans le storyboard est examiné pour sa portée fictive; aucune permission réelle n'en est déduite."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T2",
+          "tasks": [
+            {
+              "step": "ksm-jeremie-t2-task-01",
+              "title": "[ksm-jeremie/T2] Vérifier les textes officiels et versions",
+              "complete": "Le scénario prévoit le contrôle des textes officiels et des versions, sans attester une vérification juridique réelle."
+            },
+            {
+              "step": "ksm-jeremie-t2-task-02",
+              "title": "[ksm-jeremie/T2] Préparer la projection imprimable à remettre au citoyen",
+              "complete": "La maquette imprimable fictive est remise à Jérémie dans le récit, sans constat ni permis réel."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T3",
+          "tasks": [
+            {
+              "step": "ksm-jeremie-t3-task-01",
+              "title": "[ksm-jeremie/T3] Confirmer l’autorisation simulée et les accès",
+              "complete": "L'entente attend l'autorisation fictive des lieux et l'accès sécuritaire; elle est ensuite approuvée dans le seul scénario.",
+              "detour": {
+                "hold": "L’autorisation des lieux reste en attente dans le scénario; pas de prestation avant feu vert.",
+                "resume": "Le responsable fictif confirme les conditions de l’entente de dix minutes."
+              }
+            },
+            {
+              "step": "ksm-jeremie-t3-task-02",
+              "title": "[ksm-jeremie/T3] Consigner l’entente volontaire et sa durée",
+              "complete": "Jérémie et le policier fictifs conviennent volontairement des dix minutes, sans exception légale générale."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T4",
+          "tasks": [
+            {
+              "step": "ksm-jeremie-t4-task-01",
+              "title": "[ksm-jeremie/T4] Préparer une annonce neutre",
+              "complete": "L'annonce neutre et la présence du policier sont représentées dans le récit fictif."
+            },
+            {
+              "step": "ksm-jeremie-t4-task-02",
+              "title": "[ksm-jeremie/T4] Consigner la réalisation et la fin convenue",
+              "complete": "La performance et sa fin convenue sont consignées comme événements de simulation."
+            }
+          ]
+        },
+        {
+          "checkpoint": "T5",
+          "tasks": [
+            {
+              "step": "ksm-jeremie-t5-task-01",
+              "title": "[ksm-jeremie/T5] Préparer les publications fictives et les références publiques",
+              "complete": "Les publications fictionnelles conservent l'attribution artistique de Jérémie."
+            },
+            {
+              "step": "ksm-jeremie-t5-task-02",
+              "title": "[ksm-jeremie/T5] Distinguer les réactions synthétiques des statistiques réelles",
+              "complete": "L'enthousiasme et la viralité du récit restent des réactions synthétiques, sans statistiques ni diffusion réelles."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

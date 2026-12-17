@@ -2,17 +2,29 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { locales, type Locale } from '../../../i18n/ui';
 import worlds from '../../../data/mosaic-worlds.v1.json';
-export function getStaticPaths(){ return locales.flatMap(lang => worlds.map(world => ({params:{lang,world:world.world_key},props:{world}}))); }
+import details from '../../../data/ksm-world-detail.v1.json';
+import focus from '../../../data/ksm-audit-focus.v1.json';
+import alignment from '../../../data/ksm-scenario-alignment.v1.json';
+import { validateAlignment } from '../../../lib/ksm-scenario-alignment.mjs';
+import { validateEditorial, resolveWorldImage, readLocalEvidence, renderWorldDetail } from '../../../lib/ksm-world-detail.mjs';
+import '../../../styles/ksm-world-detail.css';
+
+export function getStaticPaths() {
+  return locales.flatMap(lang => worlds.map(world => ({ params: {lang, world:world.world_key}, props: {world} })));
+}
 const locale = Astro.params.lang as Locale;
-const {world} = Astro.props;
-const fr = locale === 'fr';
+const { world } = Astro.props;
+validateEditorial(worlds, details, focus);
+validateAlignment(alignment, worlds, details, focus);
+const detail = details.worlds.find(d => d.world_key === world.world_key);
+if (!detail) throw new Error('World detail missing: ' + world.world_key);
+const image = resolveWorldImage(process.cwd(), world);
+const evidence = readLocalEvidence(process.cwd(), details, world.world_key, import.meta.env.DEV, Astro.url.hostname);
+const html = renderWorldDetail({world,worlds,detail,focus,image,evidence,locale,alignment});
 ---
 <BaseLayout locale={locale} title={`${world[locale].title} | Koali`} description={world[locale].story}>
-  <article class="world-detail">
-    <a href={`/${locale}/worlds/#${world.world_key}`}>← {fr ? 'Retour aux 13 Worlds' : 'Back to the 13 Worlds'}</a>
-    <p class="world-key">{String(world.order).padStart(2,'0')} · {world.world_key}</p>
-    <h1>{world[locale].title}</h1><p>{world[locale].story}</p>
-    <h2>{fr ? 'Systèmes mobilisés' : 'Systems involved'}</h2><p>{world.systems.join(' · ')}</p>
-    <p class="archive-notice">{fr ? 'Scénario de simulation. Le pack candidat natif existe ; aucun accès à un World actif, partenariat ou résultat réel n’est attesté ici.' : 'Simulation scenario. A native candidate pack exists; no live World access, partnership or real outcome is asserted here.'}</p>
-  </article>
+  <Fragment set:html={html} />
 </BaseLayout>
+<script>
+  import '../../../scripts/ksm-world-detail.client.mjs';
+</script>

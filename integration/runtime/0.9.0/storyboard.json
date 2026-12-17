@@ -1,0 +1,1395 @@
+[
+  {
+    "world_key": "ksm-roadworks",
+    "order": 1,
+    "fr": {
+      "title": "Le chantier routier adaptatif",
+      "story": "Rue des Érables : les équipes se relaient. Dans Kor, les travailleurs voient les tâches compatibles avec leurs compétences, leur disponibilité et leurs contraintes fonctionnelles. Ils acceptent, refusent ou signalent une anomalie. Orgo réorganise les tâches selon la météo, le trafic, les équipements et les dépendances. Les rues ne sont fermées que lorsque les travaux et les autorisations le nécessitent. Les contrôles de qualité conditionnent la réouverture."
+    },
+    "en": {
+      "title": "The adaptive roadworks site",
+      "story": "On fictional Maple Street, crews rotate. Workers see offers in Kor matched to skills, availability and functional constraints; they accept, decline or report problems. Orgo adapts to weather, traffic, equipment and dependencies. Roads are closed only when work and authorization require it; quality checks gate reopening."
+    },
+    "systems": [
+      "Orgo",
+      "Kor",
+      "EkoH",
+      "Kristal",
+      "Konnaxion"
+    ],
+    "checkpoints": [
+      {
+        "key": "T0",
+        "title": "T0 — Préparer la rue des Érables",
+        "description": "Les équipes se relaient; préparons les matériaux avant de fermer la rue. / Je dois pouvoir accéder à mon commerce. Annoncez les plages de fermeture.",
+        "tasks": [
+          {
+            "step": "ksm-roadworks-t0-task-01",
+            "title": "[ksm-roadworks/T0] Confirmer les stocks et les équipements"
+          },
+          {
+            "step": "ksm-roadworks-t0-task-02",
+            "title": "[ksm-roadworks/T0] Examiner les qualifications et plages volontaires"
+          },
+          {
+            "step": "ksm-roadworks-t0-task-03",
+            "title": "[ksm-roadworks/T0] Faire approuver le plan de circulation"
+          }
+        ]
+      },
+      {
+        "key": "T1",
+        "title": "T1 — Fermeture conditionnelle",
+        "description": "La fermeture du secteur A est soumise à la disponibilité des ressources et à l’autorisation. / Je choisis une tâche compatible avec mes qualifications et ma période de présence.",
+        "tasks": [
+          {
+            "step": "ksm-roadworks-t1-task-01",
+            "title": "[ksm-roadworks/T1] Vérifier le plan autorisé"
+          },
+          {
+            "step": "ksm-roadworks-t1-task-02",
+            "title": "[ksm-roadworks/T1] Présenter les offres compatibles"
+          },
+          {
+            "step": "ksm-roadworks-t1-task-03",
+            "title": "[ksm-roadworks/T1] Confirmer la fermeture uniquement après feu vert"
+          }
+        ]
+      },
+      {
+        "key": "T2",
+        "title": "T2 — Une anomalie et un refus",
+        "description": "Une conduite imprévue bloque mon activité. Je signale le problème et refuse cette tâche sans pénalité. / Les travaux indépendants peuvent continuer. La tâche bloquée doit être revue.",
+        "tasks": [
+          {
+            "step": "ksm-roadworks-t2-task-01",
+            "title": "[ksm-roadworks/T2] Consigner le signalement sans diagnostic personnel"
+          },
+          {
+            "step": "ksm-roadworks-t2-task-02",
+            "title": "[ksm-roadworks/T2] Suspendre les tâches dépendantes"
+          },
+          {
+            "step": "ksm-roadworks-t2-task-03",
+            "title": "[ksm-roadworks/T2] Solliciter une expertise et une relève"
+          }
+        ]
+      },
+      {
+        "key": "T3",
+        "title": "T3 — Chaleur et changement d’équipe",
+        "description": "Une chaleur excessive impose de revoir le programme; les pauses restent protégées. / Je suis disponible en atelier plutôt que dehors cet après-midi.",
+        "tasks": [
+          {
+            "step": "ksm-roadworks-t3-task-01",
+            "title": "[ksm-roadworks/T3] Évaluer les conditions et limites de sécurité"
+          },
+          {
+            "step": "ksm-roadworks-t3-task-02",
+            "title": "[ksm-roadworks/T3] Réorganiser les offres et la relève"
+          },
+          {
+            "step": "ksm-roadworks-t3-task-03",
+            "title": "[ksm-roadworks/T3] Transmettre l’état du chantier à la prochaine équipe"
+          }
+        ]
+      },
+      {
+        "key": "T4",
+        "title": "T4 — Inspection avant ouverture",
+        "description": "La fin déclarée d’une tâche ne remplace pas une inspection. / La prochaine fenêtre de circulation est à confirmer.",
+        "tasks": [
+          {
+            "step": "ksm-roadworks-t4-task-01",
+            "title": "[ksm-roadworks/T4] Examiner les preuves de réalisation"
+          },
+          {
+            "step": "ksm-roadworks-t4-task-02",
+            "title": "[ksm-roadworks/T4] Vérifier la conformité de la section"
+          },
+          {
+            "step": "ksm-roadworks-t4-task-03",
+            "title": "[ksm-roadworks/T4] Demander une décision de réouverture"
+          }
+        ]
+      },
+      {
+        "key": "T5",
+        "title": "T5 — La rue rendue aux citoyens",
+        "description": "Je veux savoir quand l’accès est rétabli, pas seulement quand le projet sera terminé. / Les écarts de durée serviront au prochain chantier après revue.",
+        "tasks": [
+          {
+            "step": "ksm-roadworks-t5-task-01",
+            "title": "[ksm-roadworks/T5] Publier le statut après autorisation"
+          },
+          {
+            "step": "ksm-roadworks-t5-task-02",
+            "title": "[ksm-roadworks/T5] Calculer les heures de fermeture"
+          },
+          {
+            "step": "ksm-roadworks-t5-task-03",
+            "title": "[ksm-roadworks/T5] Examiner les écarts et conserver les leçons"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "world_key": "ksm-ekole",
+    "order": 2,
+    "fr": {
+      "title": "École primaire — une enfance sans exclusion",
+      "story": "Émile, à mobilité réduite, retrouve sa classe dans un espace Roblox supervisé. Les activités issues des Kristals du programme primaire se réalisent en classe ou à distance. Les élèves collaborent selon leurs intérêts et leurs aptitudes, sans être enfermés dans un profil. Ils peuvent revoir une explication et la mettre sur pause. Les enseignants accompagnent les enfants et valident leurs acquis; Orgo distribue les missions et enregistre les réussites."
+    },
+    "en": {
+      "title": "Primary school — everyone can participate",
+      "story": "Émile, a child with limited mobility, joins classmates in a supervised Roblox environment. Activities drawn from primary curriculum Kristals can be completed in class or remotely. Children collaborate around interests and abilities without being locked into profiles. Explanations can be paused and replayed. Teachers mentor and assess learning; Orgo distributes missions and records accomplishments."
+    },
+    "systems": [
+      "Ékole",
+      "Ékole Québec",
+      "Akor",
+      "Kristal",
+      "Orgo",
+      "Kor",
+      "Roblox"
+    ],
+    "checkpoints": [
+      {
+        "key": "T0",
+        "title": "T0 — Une activité pour tous",
+        "description": "Le cours peut être mis sur pause et repris; je suis disponible pour aider les enfants. / Émile doit pouvoir participer sans avoir à expliquer sa situation médicale.",
+        "tasks": [
+          {
+            "step": "ksm-ekole-t0-task-01",
+            "title": "[ksm-ekole/T0] Préparer les ressources Ékole et leurs alternatives accessibles"
+          },
+          {
+            "step": "ksm-ekole-t0-task-02",
+            "title": "[ksm-ekole/T0] Examiner le dispositif de modération avec les adultes"
+          }
+        ]
+      },
+      {
+        "key": "T1",
+        "title": "T1 — Une ville virtuelle",
+        "description": "Je peux rejoindre mes camarades dans Roblox et concevoir des passages accessibles. / Je veux dessiner les bâtiments et expliquer mes choix.",
+        "tasks": [
+          {
+            "step": "ksm-ekole-t1-task-01",
+            "title": "[ksm-ekole/T1] Préparer une mission de classe supervisée"
+          },
+          {
+            "step": "ksm-ekole-t1-task-02",
+            "title": "[ksm-ekole/T1] Proposer des rôles complémentaires à la revue enseignante"
+          }
+        ]
+      },
+      {
+        "key": "T2",
+        "title": "T2 — Une journée manquée",
+        "description": "Émile ne pourra pas être présent aujourd’hui. / Gardons ses acquis et rendons le projet accessible à son retour.",
+        "tasks": [
+          {
+            "step": "ksm-ekole-t2-task-01",
+            "title": "[ksm-ekole/T2] Suspendre les sollicitations non nécessaires"
+          },
+          {
+            "step": "ksm-ekole-t2-task-02",
+            "title": "[ksm-ekole/T2] Réorganiser les petites missions sans pénalité"
+          }
+        ]
+      },
+      {
+        "key": "T3",
+        "title": "T3 — Reprendre sans perdre le fil",
+        "description": "Je voudrais voir ce que les autres ont fait et reprendre mon travail. / Un résumé et une alternative hors plateforme doivent être disponibles.",
+        "tasks": [
+          {
+            "step": "ksm-ekole-t3-task-01",
+            "title": "[ksm-ekole/T3] Préparer un résumé des réalisations"
+          },
+          {
+            "step": "ksm-ekole-t3-task-02",
+            "title": "[ksm-ekole/T3] Reprendre les activités choisies avec l’enseignante"
+          }
+        ]
+      },
+      {
+        "key": "T4",
+        "title": "T4 — Une réussite reconnue",
+        "description": "Le plan d’accessibilité mérite un retour pédagogique, pas un score social. / Notre projet est meilleur grâce aux idées de chacun.",
+        "tasks": [
+          {
+            "step": "ksm-ekole-t4-task-01",
+            "title": "[ksm-ekole/T4] Examiner les productions individuelles et collectives"
+          },
+          {
+            "step": "ksm-ekole-t4-task-02",
+            "title": "[ksm-ekole/T4] Consigner la réussite après validation humaine"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "world_key": "ksm-ekole-secondary",
+    "order": 3,
+    "fr": {
+      "title": "École secondaire — des talents complémentaires",
+      "story": "Une équipe conçoit une serre automatisée en réunissant des élèves intéressés par les arts, les sciences, les métiers et l’organisation. Les jeunes multiplient les stages supervisés dans des centres de formation professionnelle et des milieux de travail. Laurence s’absente pour un décès familial : Orgo redistribue les tâches urgentes, conserve son contexte et prépare une reprise progressive sans divulguer sa vie privée. Les compétences et les connaissances circulent entre école et métiers."
+    },
+    "en": {
+      "title": "Secondary school — complementary talents",
+      "story": "A team builds an automated greenhouse by bringing together students interested in arts, science, trades and coordination. Students take supervised placements in vocational schools and workplaces. Laurence takes bereavement leave: Orgo redistributes urgent tasks, preserves context and prepares a gradual return without disclosing her private life. Skills and knowledge flow between school and trades."
+    },
+    "systems": [
+      "Ékole",
+      "Akor",
+      "Orgo",
+      "EkoH",
+      "Konnaxion",
+      "Kor",
+      "Kristal"
+    ],
+    "checkpoints": [
+      {
+        "key": "T0",
+        "title": "T0 — Une serre, plusieurs talents",
+        "description": "Je veux programmer les capteurs; Rosalie peut travailler le design. / Je veux aussi découvrir l’électronique, pas rester enfermée dans mon profil.",
+        "tasks": [
+          {
+            "step": "ksm-ekole-secondary-t0-task-01",
+            "title": "[ksm-ekole-secondary/T0] Proposer des rôles interchangeables"
+          },
+          {
+            "step": "ksm-ekole-secondary-t0-task-02",
+            "title": "[ksm-ekole-secondary/T0] Préparer les ressources et les dépendances"
+          }
+        ]
+      },
+      {
+        "key": "T1",
+        "title": "T1 — Des stages pour découvrir les métiers",
+        "description": "Notre atelier accueille un petit groupe pour une immersion encadrée. / La sécurité, l’accord et les objectifs pédagogiques doivent être vérifiés.",
+        "tasks": [
+          {
+            "step": "ksm-ekole-secondary-t1-task-01",
+            "title": "[ksm-ekole-secondary/T1] Examiner les autorisations de stage"
+          },
+          {
+            "step": "ksm-ekole-secondary-t1-task-02",
+            "title": "[ksm-ekole-secondary/T1] Planifier une immersion en atelier et une en laboratoire"
+          },
+          {
+            "step": "ksm-ekole-secondary-t1-task-03",
+            "title": "[ksm-ekole-secondary/T1] Préparer le retour d’expérience"
+          }
+        ]
+      },
+      {
+        "key": "T2",
+        "title": "T2 — Une absence pour deuil",
+        "description": "Je dois m’absenter quelques jours. Je ne souhaite pas partager les détails. / Ses acquis restent valides et elle ne doit pas perdre sa place.",
+        "tasks": [
+          {
+            "step": "ksm-ekole-secondary-t2-task-01",
+            "title": "[ksm-ekole-secondary/T2] Suspendre les sollicitations"
+          },
+          {
+            "step": "ksm-ekole-secondary-t2-task-02",
+            "title": "[ksm-ekole-secondary/T2] Protéger la confidentialité de l’absence"
+          }
+        ]
+      },
+      {
+        "key": "T3",
+        "title": "T3 — L’équipe continue",
+        "description": "Nous pouvons avancer sur les capteurs sans terminer sa documentation. / Je peux prendre une tâche urgente, avec mon accord.",
+        "tasks": [
+          {
+            "step": "ksm-ekole-secondary-t3-task-01",
+            "title": "[ksm-ekole-secondary/T3] Identifier les tâches indépendantes"
+          },
+          {
+            "step": "ksm-ekole-secondary-t3-task-02",
+            "title": "[ksm-ekole-secondary/T3] Proposer une redistribution volontaire"
+          },
+          {
+            "step": "ksm-ekole-secondary-t3-task-03",
+            "title": "[ksm-ekole-secondary/T3] Conserver les décisions de l’équipe"
+          }
+        ]
+      },
+      {
+        "key": "T4",
+        "title": "T4 — Laurence retrouve son projet",
+        "description": "Je veux reprendre progressivement et savoir ce qui a changé. / Nous allons choisir les activités qui lui permettront de retrouver le fil.",
+        "tasks": [
+          {
+            "step": "ksm-ekole-secondary-t4-task-01",
+            "title": "[ksm-ekole-secondary/T4] Préparer le résumé de reprise"
+          },
+          {
+            "step": "ksm-ekole-secondary-t4-task-02",
+            "title": "[ksm-ekole-secondary/T4] Adapter le parcours et les échéances"
+          }
+        ]
+      },
+      {
+        "key": "T5",
+        "title": "T5 — Le savoir circule",
+        "description": "Le stagiaire a remarqué une amélioration possible de notre méthode. / Examinons cette observation avant de l’intégrer aux ressources de cours.",
+        "tasks": [
+          {
+            "step": "ksm-ekole-secondary-t5-task-01",
+            "title": "[ksm-ekole-secondary/T5] Recueillir les observations autorisées"
+          },
+          {
+            "step": "ksm-ekole-secondary-t5-task-02",
+            "title": "[ksm-ekole-secondary/T5] Organiser une revue des contributions"
+          },
+          {
+            "step": "ksm-ekole-secondary-t5-task-03",
+            "title": "[ksm-ekole-secondary/T5] Conserver les réussites validées"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "world_key": "ksm-university",
+    "order": 4,
+    "fr": {
+      "title": "Université agile — apprendre, rechercher, contribuer",
+      "story": "Les étudiants consultent les meilleures ressources pédagogiques à leur rythme. Les professeurs exercent leurs talents de synthèse, de mentorat, de recherche, de curation et d’évaluation plutôt que de répéter des exposés disponibles. Orgo organise des mini-colloques, des équipes interdisciplinaires et des activités de certification. Les contributions individuelles et les évaluations sont conservées; les étudiants peuvent s’absenter et reprendre sans perdre le fil. Les modalités de certification sont expérimentales."
+    },
+    "en": {
+      "title": "Agile university — learn, research, contribute",
+      "story": "Students use high-quality learning resources at their own pace. Professors exercise synthesis, mentoring, research, curation and assessment skills rather than repeat available lectures. Orgo coordinates mini-colloquia, interdisciplinary teams and certification activities. Individual contributions and assessments are preserved; students can take leave and resume. Certification arrangements are experimental."
+    },
+    "systems": [
+      "Ékole",
+      "Akor",
+      "Orgo",
+      "EkoH",
+      "SmartVote",
+      "Konnaxion",
+      "Katalyse",
+      "Kristal"
+    ],
+    "checkpoints": [
+      {
+        "key": "T0",
+        "title": "T0 — Le professeur ne récite plus",
+        "description": "Une excellente explication existe déjà et peut être mise sur pause. Je préfère éclairer les questions difficiles. / Je veux pouvoir avancer à mon rythme et poser mes questions.",
+        "tasks": [
+          {
+            "step": "ksm-university-t0-task-01",
+            "title": "[ksm-university/T0] Sélectionner les ressources attribuées"
+          },
+          {
+            "step": "ksm-university-t0-task-02",
+            "title": "[ksm-university/T0] Proposer des créneaux de mentorat"
+          }
+        ]
+      },
+      {
+        "key": "T1",
+        "title": "T1 — Mini-colloques",
+        "description": "Je présente une hypothèse et souhaite recevoir des objections. / Je vais mettre en relation les concepts, pas relire les diapositives.",
+        "tasks": [
+          {
+            "step": "ksm-university-t1-task-01",
+            "title": "[ksm-university/T1] Organiser les présentations et les retours"
+          },
+          {
+            "step": "ksm-university-t1-task-02",
+            "title": "[ksm-university/T1] Conserver les objections argumentées"
+          }
+        ]
+      },
+      {
+        "key": "T2",
+        "title": "T2 — Une équipe interdisciplinaire",
+        "description": "Le projet nécessite plusieurs expertises; les rôles peuvent évoluer. / Je peux encadrer une expérience, mais pas décider seul de sa validité.",
+        "tasks": [
+          {
+            "step": "ksm-university-t2-task-01",
+            "title": "[ksm-university/T2] Identifier les besoins et les contributions volontaires"
+          },
+          {
+            "step": "ksm-university-t2-task-02",
+            "title": "[ksm-university/T2] Distribuer les activités de projet"
+          },
+          {
+            "step": "ksm-university-t2-task-03",
+            "title": "[ksm-university/T2] Préparer les critères de preuve"
+          }
+        ]
+      },
+      {
+        "key": "T3",
+        "title": "T3 — Une interruption ou une contestation",
+        "description": "Je dois interrompre mon parcours; une évaluation est aussi à revoir. / Les acquis restent distincts des tâches en cours; la contestation doit être examinée.",
+        "tasks": [
+          {
+            "step": "ksm-university-t3-task-01",
+            "title": "[ksm-university/T3] Préparer la reprise sans perte des acquis"
+          },
+          {
+            "step": "ksm-university-t3-task-02",
+            "title": "[ksm-university/T3] Confier la contestation à une assesseure autorisée"
+          }
+        ]
+      },
+      {
+        "key": "T4",
+        "title": "T4 — Certification granulaire",
+        "description": "L’activité terminée ne prouve pas automatiquement la maîtrise. / L’examen des preuves doit rester indépendant du prestige de l’auteur.",
+        "tasks": [
+          {
+            "step": "ksm-university-t4-task-01",
+            "title": "[ksm-university/T4] Examiner les preuves individuelles et collectives"
+          },
+          {
+            "step": "ksm-university-t4-task-02",
+            "title": "[ksm-university/T4] Préparer une décision humaine de certification"
+          },
+          {
+            "step": "ksm-university-t4-task-03",
+            "title": "[ksm-university/T4] Conserver l’attribution des contributions"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "world_key": "ksm-police-ops",
+    "order": 5,
+    "fr": {
+      "title": "PoliceOps — un policier mieux informé",
+      "story": "Lors d’un contrôle routier simulé, un policier consulte les dispositions et procédures applicables, leurs exceptions et leurs versions. Il explique les droits du citoyen dans une langue qualifiée, imprime les textes pertinents et prépare un rapport à réviser. Une recherche locale reste disponible sans IA générative."
+    },
+    "en": {
+      "title": "PoliceOps — an informed officer",
+      "story": "During a simulated traffic stop, an officer consults applicable rules and procedures, exceptions and versions. The officer explains rights in a qualified language, prints relevant texts and prepares a report for review. Local search remains available without generative AI."
+    },
+    "systems": [
+      "PoliceOps",
+      "Kristal-Law",
+      "Kor",
+      "diK",
+      "SemantiK Architect",
+      "Orgo"
+    ],
+    "checkpoints": [
+      {
+        "key": "T0",
+        "title": "T0 — Un contrôle routier ordinaire",
+        "description": "Je veux expliquer le motif de l’intervention clairement. / Je comprends mal le français; j’aimerais une explication dans ma langue.",
+        "tasks": [
+          {
+            "step": "ksm-police-ops-t0-task-01",
+            "title": "[ksm-police-ops/T0] Identifier les besoins de communication"
+          },
+          {
+            "step": "ksm-police-ops-t0-task-02",
+            "title": "[ksm-police-ops/T0] Consulter le corpus local sans inférence obligatoire"
+          }
+        ]
+      },
+      {
+        "key": "T1",
+        "title": "T1 — Recherche sourcée",
+        "description": "Une réponse doit citer le texte, sa version et ses conditions. / Je veux distinguer ce que j’observe de ce qui reste à vérifier.",
+        "tasks": [
+          {
+            "step": "ksm-police-ops-t1-task-01",
+            "title": "[ksm-police-ops/T1] Identifier la règle et les exceptions candidates"
+          },
+          {
+            "step": "ksm-police-ops-t1-task-02",
+            "title": "[ksm-police-ops/T1] Vérifier la provenance et la version"
+          }
+        ]
+      },
+      {
+        "key": "T2",
+        "title": "T2 — Vérification de portée",
+        "description": "La règle doit être applicable au lieu et aux circonstances. / Si une référence n’est pas qualifiée, ne pas l’imprimer comme certitude.",
+        "tasks": [
+          {
+            "step": "ksm-police-ops-t2-task-01",
+            "title": "[ksm-police-ops/T2] Examiner le champ de compétence"
+          },
+          {
+            "step": "ksm-police-ops-t2-task-02",
+            "title": "[ksm-police-ops/T2] Vérifier la traduction ou demander un interprète"
+          }
+        ]
+      },
+      {
+        "key": "T3",
+        "title": "T3 — Un document citoyen",
+        "description": "Je souhaite conserver une copie que je peux relire. / Je prépare un document informatif, distinct d’un constat.",
+        "tasks": [
+          {
+            "step": "ksm-police-ops-t3-task-01",
+            "title": "[ksm-police-ops/T3] Composer un document à partir des extraits vérifiés"
+          },
+          {
+            "step": "ksm-police-ops-t3-task-02",
+            "title": "[ksm-police-ops/T3] Soumettre la version au contrôle humain"
+          }
+        ]
+      },
+      {
+        "key": "T4",
+        "title": "T4 — Rapport révisé",
+        "description": "Le rapport doit séparer les faits et les qualifications. / Je veux savoir comment demander une rectification.",
+        "tasks": [
+          {
+            "step": "ksm-police-ops-t4-task-01",
+            "title": "[ksm-police-ops/T4] Préparer le rapport et les références"
+          },
+          {
+            "step": "ksm-police-ops-t4-task-02",
+            "title": "[ksm-police-ops/T4] Examiner les voies de recours applicables"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "world_key": "ksm-hospital-ops",
+    "order": 6,
+    "fr": {
+      "title": "HospitalOps — un hôpital qui parle ma langue",
+      "story": "Un patient innu quitte sa communauté pour plusieurs examens. Kor l’accompagne en innu-aimun, à l’écrit et à l’oral, depuis le transport et l’hébergement jusqu’à son retour. À l’hôpital il est guidé vers le laboratoire, l’imagerie, la cafétéria, l’infirmière et le médecin. Un retard entraîne une réorganisation du rendez-vous et du retour. Les consignes de sortie approuvées sont imprimées et disponibles en audio. Les ressources linguistiques et les réservations sont à qualifier."
+    },
+    "en": {
+      "title": "HospitalOps — a hospital that speaks my language",
+      "story": "An Innu patient travels from his community for several tests. Kor supports him in written and spoken Innu-aimun from transport and accommodation through the return trip. At the hospital it guides him to the laboratory, imaging, cafeteria, nurse and physician. A delay triggers rescheduling of visits and return transport. Approved discharge instructions are available in print and audio. Language resources and bookings require qualification."
+    },
+    "systems": [
+      "HospitalOps",
+      "MediKristal",
+      "Orgo",
+      "Kor",
+      "diK",
+      "SemantiK Architect"
+    ],
+    "checkpoints": [
+      {
+        "key": "T0",
+        "title": "T0 — Avant de quitter la communauté",
+        "description": "Je préfère recevoir les informations écrites et parlées en innu-aimun. J’ai besoin d’un transport et d’un coucher. / Nous devons confirmer la prise en charge et les besoins, sans présumer de leur couverture.",
+        "tasks": [
+          {
+            "step": "ksm-hospital-ops-t0-task-01",
+            "title": "[ksm-hospital-ops/T0] Examiner les demandes de transport et de nuitée"
+          },
+          {
+            "step": "ksm-hospital-ops-t0-task-02",
+            "title": "[ksm-hospital-ops/T0] Vérifier la langue et la variété souhaitées"
+          }
+        ]
+      },
+      {
+        "key": "T1",
+        "title": "T1 — Transport et hébergement confirmés",
+        "description": "Les options doivent être confirmées avant de présenter une réservation comme acquise. / Les instructions doivent être relues par des locuteurs qualifiés.",
+        "tasks": [
+          {
+            "step": "ksm-hospital-ops-t1-task-01",
+            "title": "[ksm-hospital-ops/T1] Vérifier les confirmations simulées"
+          },
+          {
+            "step": "ksm-hospital-ops-t1-task-02",
+            "title": "[ksm-hospital-ops/T1] Préparer les indications écrites et audio autorisées"
+          }
+        ]
+      },
+      {
+        "key": "T2",
+        "title": "T2 — Accueil et orientation intérieure",
+        "description": "Je veux trouver le laboratoire, l’imagerie, la cafétéria et le bureau de l’infirmière. / Les consignes de préparation et de déplacement doivent être compatibles.",
+        "tasks": [
+          {
+            "step": "ksm-hospital-ops-t2-task-01",
+            "title": "[ksm-hospital-ops/T2] Vérifier le plan des destinations et les accès"
+          },
+          {
+            "step": "ksm-hospital-ops-t2-task-02",
+            "title": "[ksm-hospital-ops/T2] Préparer le parcours linguistique et une aide humaine"
+          }
+        ]
+      },
+      {
+        "key": "T3",
+        "title": "T3 — L’examen est retardé",
+        "description": "Le rendez-vous change; les consignes alimentaires restent soumises à validation. / Mon transport de retour risque de partir avant la fin.",
+        "tasks": [
+          {
+            "step": "ksm-hospital-ops-t3-task-01",
+            "title": "[ksm-hospital-ops/T3] Réexaminer les rendez-vous et restrictions"
+          },
+          {
+            "step": "ksm-hospital-ops-t3-task-02",
+            "title": "[ksm-hospital-ops/T3] Informer la coordination du risque logistique"
+          }
+        ]
+      },
+      {
+        "key": "T4",
+        "title": "T4 — Le parcours est réorganisé",
+        "description": "Je propose une solution de retour ou une nuit supplémentaire à confirmer. / Je dois vérifier la disponibilité avant de confirmer.",
+        "tasks": [
+          {
+            "step": "ksm-hospital-ops-t4-task-01",
+            "title": "[ksm-hospital-ops/T4] Demander les nouvelles confirmations"
+          },
+          {
+            "step": "ksm-hospital-ops-t4-task-02",
+            "title": "[ksm-hospital-ops/T4] Préparer une notification écrite et parlée révisée"
+          }
+        ]
+      },
+      {
+        "key": "T5",
+        "title": "T5 — Le retour dans la communauté",
+        "description": "Je souhaite pouvoir relire et réécouter les instructions chez moi. / Les versions doivent conserver le sens et être approuvées; sinon un interprète intervient.",
+        "tasks": [
+          {
+            "step": "ksm-hospital-ops-t5-task-01",
+            "title": "[ksm-hospital-ops/T5] Faire approuver les instructions de sortie"
+          },
+          {
+            "step": "ksm-hospital-ops-t5-task-02",
+            "title": "[ksm-hospital-ops/T5] Confirmer le transport de retour"
+          },
+          {
+            "step": "ksm-hospital-ops-t5-task-03",
+            "title": "[ksm-hospital-ops/T5] Préparer les ressources hors ligne qualifiées"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "world_key": "ksm-health-continuity",
+    "order": 7,
+    "fr": {
+      "title": "MediKristal — une médecine augmentée par la connaissance",
+      "story": "Les professionnels examinent des observations, hypothèses, examens et contre-indications dans un modèle structuré issu de références reconnues. Ils peuvent consulter les connaissances ou utiliser des processus qualifiés orchestrés par Orgo. Les échanges minimisent les identités civiles et distinguent les observations des conclusions; les professionnels gardent l’autorité clinique."
+    },
+    "en": {
+      "title": "MediKristal — knowledge-supported medicine",
+      "story": "Professionals examine observations, hypotheses, tests and contraindications in a structured model grounded in recognized references. They may consult knowledge or use qualified processes coordinated by Orgo. Exchanges minimize civil identity data and distinguish observations from conclusions; clinical authority remains human."
+    },
+    "systems": [
+      "MediKristal",
+      "HospitalOps",
+      "Kristal",
+      "Orgo",
+      "Interaction Kernel"
+    ],
+    "checkpoints": [
+      {
+        "key": "T0",
+        "title": "T0 — Un épisode synthétique",
+        "description": "Nous pouvons travailler avec un identifiant d’épisode et des rôles, sans identité civile. / L’information pertinente doit rester sous autorisation.",
+        "tasks": [
+          {
+            "step": "ksm-health-continuity-t0-task-01",
+            "title": "[ksm-health-continuity/T0] Définir le périmètre d’accès"
+          },
+          {
+            "step": "ksm-health-continuity-t0-task-02",
+            "title": "[ksm-health-continuity/T0] Référencer les connaissances cliniques candidates"
+          }
+        ]
+      },
+      {
+        "key": "T1",
+        "title": "T1 — Observations structurées",
+        "description": "Je distingue l’observation de l’hypothèse. / Le système doit conserver la provenance et l’incertitude.",
+        "tasks": [
+          {
+            "step": "ksm-health-continuity-t1-task-01",
+            "title": "[ksm-health-continuity/T1] Consigner des observations synthétiques"
+          },
+          {
+            "step": "ksm-health-continuity-t1-task-02",
+            "title": "[ksm-health-continuity/T1] Examiner les sources reconnues"
+          }
+        ]
+      },
+      {
+        "key": "T2",
+        "title": "T2 — Deux observations divergent",
+        "description": "La divergence ne doit pas être effacée automatiquement. / Le dossier doit rester en revue tant qu’elle n’est pas expliquée.",
+        "tasks": [
+          {
+            "step": "ksm-health-continuity-t2-task-01",
+            "title": "[ksm-health-continuity/T2] Documenter la contradiction"
+          },
+          {
+            "step": "ksm-health-continuity-t2-task-02",
+            "title": "[ksm-health-continuity/T2] Solliciter une revue clinique autorisée"
+          }
+        ]
+      },
+      {
+        "key": "T3",
+        "title": "T3 — Revue par le professionnel",
+        "description": "L’automatisation ne peut franchir une étape non qualifiée. / Une aide consultative reste utile lorsque le workflow n’est pas admis.",
+        "tasks": [
+          {
+            "step": "ksm-health-continuity-t3-task-01",
+            "title": "[ksm-health-continuity/T3] Vérifier les limites du modèle"
+          },
+          {
+            "step": "ksm-health-continuity-t3-task-02",
+            "title": "[ksm-health-continuity/T3] Soumettre les conclusions au clinicien"
+          }
+        ]
+      },
+      {
+        "key": "T4",
+        "title": "T4 — Continuité et déconnexion",
+        "description": "Les fonctions locales déclarées restent possibles, le reste attend. / Une révocation doit être respectée lors de la reprise.",
+        "tasks": [
+          {
+            "step": "ksm-health-continuity-t4-task-01",
+            "title": "[ksm-health-continuity/T4] Examiner le cache autorisé"
+          },
+          {
+            "step": "ksm-health-continuity-t4-task-02",
+            "title": "[ksm-health-continuity/T4] Vérifier les conditions de réconciliation"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "world_key": "ksm-credentials",
+    "order": 8,
+    "fr": {
+      "title": "EkoH — mes compétences deviennent utiles",
+      "story": "Une personne présente les compétences qu’elle souhaite partager : métier, premiers secours, musique ou expérience communautaire. Des attestations contextualisées permettent de découvrir des contributions pertinentes. Elle choisit ses disponibilités et peut refuser une sollicitation. Le portefeuille est contrôlé par son titulaire; aucun score social global n’est créé."
+    },
+    "en": {
+      "title": "EkoH — put my skills to use",
+      "story": "A person shares selected skills such as a trade, first aid, music or community experience. Contextual attestations help discover relevant contributions. The person chooses availability and can decline requests. The portfolio remains under the holder’s control; there is no global social score."
+    },
+    "systems": [
+      "EkoH",
+      "Konnaxion",
+      "Keen Konnect",
+      "SmartVote",
+      "Kor",
+      "Orgo"
+    ],
+    "checkpoints": [
+      {
+        "key": "T0",
+        "title": "T0 — Ce que je sais faire",
+        "description": "Je sais réparer, cuisiner et organiser des activités. Je choisis ce que je partage. / Une déclaration et une attestation ne sont pas équivalentes.",
+        "tasks": [
+          {
+            "step": "ksm-credentials-t0-task-01",
+            "title": "[ksm-credentials/T0] Préparer des preuves de compétences contextualisées"
+          },
+          {
+            "step": "ksm-credentials-t0-task-02",
+            "title": "[ksm-credentials/T0] Vérifier le consentement de divulgation"
+          }
+        ]
+      },
+      {
+        "key": "T1",
+        "title": "T1 — Une attestation examinée",
+        "description": "Je confirme seulement la compétence que j’ai pu examiner. / Je conserve le contrôle sur les usages de cette preuve.",
+        "tasks": [
+          {
+            "step": "ksm-credentials-t1-task-01",
+            "title": "[ksm-credentials/T1] Vérifier l’émetteur et la portée"
+          },
+          {
+            "step": "ksm-credentials-t1-task-02",
+            "title": "[ksm-credentials/T1] Préparer l’attestation candidate sans score global"
+          }
+        ]
+      },
+      {
+        "key": "T2",
+        "title": "T2 — Un besoin collectif",
+        "description": "Nous cherchons des personnes pour une activité communautaire. / Je peux contribuer si les conditions sont compatibles.",
+        "tasks": [
+          {
+            "step": "ksm-credentials-t2-task-01",
+            "title": "[ksm-credentials/T2] Décrire le besoin et les qualifications"
+          },
+          {
+            "step": "ksm-credentials-t2-task-02",
+            "title": "[ksm-credentials/T2] Identifier des contributions volontaires"
+          }
+        ]
+      },
+      {
+        "key": "T3",
+        "title": "T3 — Une offre, pas une obligation",
+        "description": "Je choisis de recevoir certaines sollicitations. / Une acceptation ne devient une affectation qu’après confirmation.",
+        "tasks": [
+          {
+            "step": "ksm-credentials-t3-task-01",
+            "title": "[ksm-credentials/T3] Présenter des offres compatibles"
+          },
+          {
+            "step": "ksm-credentials-t3-task-02",
+            "title": "[ksm-credentials/T3] Confirmer les mandats et disponibilités"
+          }
+        ]
+      },
+      {
+        "key": "T4",
+        "title": "T4 — Retrait ou réalisation",
+        "description": "Je dois me retirer; mon retrait ne doit pas effacer mes acquis. / Une contribution réussie sera reconnue sur preuve.",
+        "tasks": [
+          {
+            "step": "ksm-credentials-t4-task-01",
+            "title": "[ksm-credentials/T4] Réviser la disponibilité"
+          },
+          {
+            "step": "ksm-credentials-t4-task-02",
+            "title": "[ksm-credentials/T4] Examiner les contributions réalisées"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "world_key": "ksm-vehicle-diagnostics",
+    "order": 9,
+    "fr": {
+      "title": "VehiculeDiag — comprendre avant de remplacer",
+      "story": "Un mécanicien examine le graphe fonctionnel d’un véhicule qui ne démarre pas. Les observations synthétiques écartent certaines hypothèses, et les connaissances sur les composants permettent de justifier les prochaines vérifications. Un collègue enrichit le modèle après revue. Le modèle générique ne remplace pas les consignes du constructeur."
+    },
+    "en": {
+      "title": "VehiculeDiag — understand before replacing",
+      "story": "A mechanic explores a functional graph of a vehicle that will not start. Synthetic observations eliminate some hypotheses, and component knowledge supports the next checks. A colleague enriches the model after review. The generic model does not replace manufacturer instructions."
+    },
+    "systems": [
+      "VehiculeDiag",
+      "Kristal",
+      "Kor",
+      "Konnaxion",
+      "EkoH",
+      "Orgo"
+    ],
+    "checkpoints": [
+      {
+        "key": "T0",
+        "title": "T0 — La voiture ne démarre pas",
+        "description": "Je veux comprendre le problème avant de payer des pièces. / Le modèle du véhicule doit être compatible avec le graphe utilisé.",
+        "tasks": [
+          {
+            "step": "ksm-vehicle-diagnostics-t0-task-01",
+            "title": "[ksm-vehicle-diagnostics/T0] Identifier le modèle et le symptôme synthétique"
+          },
+          {
+            "step": "ksm-vehicle-diagnostics-t0-task-02",
+            "title": "[ksm-vehicle-diagnostics/T0] Sélectionner le graphe fonctionnel admissible"
+          }
+        ]
+      },
+      {
+        "key": "T1",
+        "title": "T1 — Observations distinctes",
+        "description": "Je documente les observations sans tirer de conclusion prématurée. / La procédure physique reste sous responsabilité du technicien.",
+        "tasks": [
+          {
+            "step": "ksm-vehicle-diagnostics-t1-task-01",
+            "title": "[ksm-vehicle-diagnostics/T1] Examiner les observations de simulation"
+          },
+          {
+            "step": "ksm-vehicle-diagnostics-t1-task-02",
+            "title": "[ksm-vehicle-diagnostics/T1] Identifier les hypothèses compatibles"
+          }
+        ]
+      },
+      {
+        "key": "T2",
+        "title": "T2 — Réduire les hypothèses",
+        "description": "Le graphe aide à distinguer les relations fonctionnelles des conjectures. / Je veux conserver aussi les hypothèses rejetées.",
+        "tasks": [
+          {
+            "step": "ksm-vehicle-diagnostics-t2-task-01",
+            "title": "[ksm-vehicle-diagnostics/T2] Comparer les chemins fonctionnels"
+          },
+          {
+            "step": "ksm-vehicle-diagnostics-t2-task-02",
+            "title": "[ksm-vehicle-diagnostics/T2] Documenter les raisons des exclusions"
+          }
+        ]
+      },
+      {
+        "key": "T3",
+        "title": "T3 — Une revue technique",
+        "description": "Je voudrais une explication compréhensible. / Un diagnostic doit être confirmé avant toute intervention.",
+        "tasks": [
+          {
+            "step": "ksm-vehicle-diagnostics-t3-task-01",
+            "title": "[ksm-vehicle-diagnostics/T3] Faire examiner les conclusions candidates"
+          },
+          {
+            "step": "ksm-vehicle-diagnostics-t3-task-02",
+            "title": "[ksm-vehicle-diagnostics/T3] Préparer une explication avec limites"
+          }
+        ]
+      },
+      {
+        "key": "T4",
+        "title": "T4 — Le prochain mécanicien bénéficie de notre expérience",
+        "description": "Je propose une amélioration au modèle. / Elle doit être examinée avant admission dans le canon.",
+        "tasks": [
+          {
+            "step": "ksm-vehicle-diagnostics-t4-task-01",
+            "title": "[ksm-vehicle-diagnostics/T4] Documenter le retour d’expérience"
+          },
+          {
+            "step": "ksm-vehicle-diagnostics-t4-task-02",
+            "title": "[ksm-vehicle-diagnostics/T4] Soumettre la modification à revue"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "world_key": "ksm-recipes",
+    "order": 10,
+    "fr": {
+      "title": "Kristal Recipes — un atlas culinaire vivant",
+      "story": "Une famille compose un repas selon ses ingrédients et ses équipements. Les recettes représentent des transformations, des quantités et des variantes. Les cuisiniers partagent des observations et reçoivent le crédit de leurs améliorations. Une substitution candidate reste distincte d’une variante validée."
+    },
+    "en": {
+      "title": "Kristal Recipes — a living culinary atlas",
+      "story": "A family plans a meal around available ingredients and equipment. Recipes represent transformations, quantities and variants. Cooks share observations and retain credit for improvements. Candidate substitutions remain distinct from reviewed variants."
+    },
+    "systems": [
+      "Kristal Recipes",
+      "Kristal",
+      "Konnaxion",
+      "SemantiK Architect",
+      "EkoH",
+      "Orgo"
+    ],
+    "checkpoints": [
+      {
+        "key": "T0",
+        "title": "T0 — Que cuisiner avec ce que nous avons?",
+        "description": "Nous sommes trois et avons des ingrédients disponibles. / Le Kristal représente les transformations et les variantes.",
+        "tasks": [
+          {
+            "step": "ksm-recipes-t0-task-01",
+            "title": "[ksm-recipes/T0] Sélectionner une recette candidate"
+          },
+          {
+            "step": "ksm-recipes-t0-task-02",
+            "title": "[ksm-recipes/T0] Vérifier les unités et contraintes alimentaires"
+          }
+        ]
+      },
+      {
+        "key": "T1",
+        "title": "T1 — Projeter les quantités",
+        "description": "Une projection de six à trois portions doit être explicite. / Les transformations ne sont pas toutes proportionnelles.",
+        "tasks": [
+          {
+            "step": "ksm-recipes-t1-task-01",
+            "title": "[ksm-recipes/T1] Calculer les quantités de référence"
+          },
+          {
+            "step": "ksm-recipes-t1-task-02",
+            "title": "[ksm-recipes/T1] Examiner les étapes non proportionnelles"
+          }
+        ]
+      },
+      {
+        "key": "T2",
+        "title": "T2 — Une substitution",
+        "description": "Il manque un ingrédient; puis-je proposer une variante? / Une substitution candidate ne constitue pas une garantie d’allergènes.",
+        "tasks": [
+          {
+            "step": "ksm-recipes-t2-task-01",
+            "title": "[ksm-recipes/T2] Documenter la variante"
+          },
+          {
+            "step": "ksm-recipes-t2-task-02",
+            "title": "[ksm-recipes/T2] Examiner les contraintes de sécurité alimentaire"
+          }
+        ]
+      },
+      {
+        "key": "T3",
+        "title": "T3 — Observer le résultat",
+        "description": "Je note ce qui a changé dans la texture et le goût. / La prochaine fois nous pourrons comparer.",
+        "tasks": [
+          {
+            "step": "ksm-recipes-t3-task-01",
+            "title": "[ksm-recipes/T3] Consigner les observations"
+          },
+          {
+            "step": "ksm-recipes-t3-task-02",
+            "title": "[ksm-recipes/T3] Préparer un retour d’expérience attribué"
+          }
+        ]
+      },
+      {
+        "key": "T4",
+        "title": "T4 — Enrichir l’atlas",
+        "description": "La recette d’origine reste distincte de la variante. / Je veux que le crédit des contributeurs soit conservé.",
+        "tasks": [
+          {
+            "step": "ksm-recipes-t4-task-01",
+            "title": "[ksm-recipes/T4] Examiner la proposition de variante"
+          },
+          {
+            "step": "ksm-recipes-t4-task-02",
+            "title": "[ksm-recipes/T4] Préserver l’attribution et les sources"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "world_key": "ksm-math-atlas",
+    "order": 11,
+    "fr": {
+      "title": "Kristal Math — du jeune autodidacte à l’Université Laval",
+      "story": "Un jeune travaille seul sur une idée mathématique originale, publie un raisonnement versionné et enrichit ses échanges avec l’IA à partir de Kristals. Des personnes discernent sa valeur tôt. Son professeur de mathématiques examine la démonstration, puis le département et des spécialistes poursuivent la revue. Dans ce scénario fictif, des chercheurs de l’Université Laval reconnaissent une contribution dans un périmètre explicite. L’attribution initiale, les objections, les améliorations et le crédit des soutiens précoces corroborés demeurent visibles."
+    },
+    "en": {
+      "title": "Kristal Math — from a young independent thinker to Université Laval",
+      "story": "A young independent thinker publishes a versioned original mathematical argument and uses Kristals to enrich AI conversations. Some readers see its value early. A mathematics teacher reviews it, then the department and specialists examine it further. In this fictional scenario, researchers at Université Laval recognize a contribution within explicit scope. Original attribution, objections, improvements and credit for corroborated early discernment remain visible."
+    },
+    "systems": [
+      "Kristal Math",
+      "Katalyse",
+      "Konnaxion",
+      "EkoH",
+      "SmartVote",
+      "Kompiler",
+      "Orgo"
+    ],
+    "checkpoints": [
+      {
+        "key": "T0",
+        "title": "T0 — Une idée publiée par un jeune seul",
+        "description": "Je propose une relation entre des raisonnements déjà cartographiés; mon texte est une conjecture à examiner. / Un calcul fini ne suffit pas comme preuve générale.",
+        "tasks": [
+          {
+            "step": "ksm-math-atlas-t0-task-01",
+            "title": "[ksm-math-atlas/T0] Conserver la version originale et son auteur"
+          },
+          {
+            "step": "ksm-math-atlas-t0-task-02",
+            "title": "[ksm-math-atlas/T0] Préparer la liste des hypothèses et dépendances"
+          }
+        ]
+      },
+      {
+        "key": "T1",
+        "title": "T1 — Les premiers soutiens",
+        "description": "Je pense que son approche est féconde; je motive mon jugement avant toute reconnaissance officielle. / Je demande un contre-exemple ou une démonstration.",
+        "tasks": [
+          {
+            "step": "ksm-math-atlas-t1-task-01",
+            "title": "[ksm-math-atlas/T1] Conserver les soutiens et objections datés"
+          },
+          {
+            "step": "ksm-math-atlas-t1-task-02",
+            "title": "[ksm-math-atlas/T1] Distinguer discernement, preuve et popularité"
+          }
+        ]
+      },
+      {
+        "key": "T2",
+        "title": "T2 — Le professeur examine",
+        "description": "Je peux vérifier un lemme dans le périmètre de mon expertise. / Je conserve mon crédit et je corrige le point soulevé.",
+        "tasks": [
+          {
+            "step": "ksm-math-atlas-t2-task-01",
+            "title": "[ksm-math-atlas/T2] Examiner le lemme et les objections"
+          },
+          {
+            "step": "ksm-math-atlas-t2-task-02",
+            "title": "[ksm-math-atlas/T2] Attribuer les corrections et la revue"
+          }
+        ]
+      },
+      {
+        "key": "T3",
+        "title": "T3 — Le département approfondit",
+        "description": "Nous demandons une vérification indépendante des étapes restantes. / Mon soutien initial reste consultable même si le résultat évolue.",
+        "tasks": [
+          {
+            "step": "ksm-math-atlas-t3-task-01",
+            "title": "[ksm-math-atlas/T3] Organiser une revue contradictoire"
+          },
+          {
+            "step": "ksm-math-atlas-t3-task-02",
+            "title": "[ksm-math-atlas/T3] Documenter les contributions et limites"
+          }
+        ]
+      },
+      {
+        "key": "T4",
+        "title": "T4 — Université Laval — revue fictive",
+        "description": "Dans cette simulation, je représente une revue scientifique, pas une approbation réelle de l’Université Laval. / Le prestige ne remplace pas la vérification.",
+        "tasks": [
+          {
+            "step": "ksm-math-atlas-t4-task-01",
+            "title": "[ksm-math-atlas/T4] Préparer un dossier de preuve reproductible"
+          },
+          {
+            "step": "ksm-math-atlas-t4-task-02",
+            "title": "[ksm-math-atlas/T4] Examiner la reconnaissance scientifique simulée"
+          }
+        ]
+      },
+      {
+        "key": "T5",
+        "title": "T5 — Une contribution admise dans le scénario",
+        "description": "L’idée originale reste attribuée; les corrections sont reconnues séparément. / Les soutiens précoces justifiés peuvent recevoir une reconnaissance distincte après confirmation.",
+        "tasks": [
+          {
+            "step": "ksm-math-atlas-t5-task-01",
+            "title": "[ksm-math-atlas/T5] Examiner l’admission candidate au Kristal Math"
+          },
+          {
+            "step": "ksm-math-atlas-t5-task-02",
+            "title": "[ksm-math-atlas/T5] Vérifier le registre d’attribution et le discernement"
+          },
+          {
+            "step": "ksm-math-atlas-t5-task-03",
+            "title": "[ksm-math-atlas/T5] Conserver aussi les objections pertinentes"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "world_key": "ksm-news-evidence",
+    "order": 12,
+    "fr": {
+      "title": "Journalisme — une information qui conserve ses racines",
+      "story": "Des journalistes comparent des sources institutionnelles, des témoignages et des vidéos. Ils distinguent les faits établis, les affirmations et les interprétations. Une source corrigée déclenche des demandes de révision des publications dépendantes. Le reportage sur la performance de Jérémie peut servir d’exemple, sans partage automatique de données entre Worlds."
+    },
+    "en": {
+      "title": "Journalism — information with traceable roots",
+      "story": "Journalists compare institutional sources, testimony and video. They distinguish established facts, claims and interpretation. A corrected source triggers review requests for dependent publications. Reporting on Jérémie’s performance may serve as an example, without automatic cross-World data sharing."
+    },
+    "systems": [
+      "Kristal",
+      "Médiathèque",
+      "Konnaxion",
+      "Konstellation",
+      "ethiKos",
+      "Orgo"
+    ],
+    "checkpoints": [
+      {
+        "key": "T0",
+        "title": "T0 — Une information institutionnelle",
+        "description": "Notre organisme publie une version identifiée de ses informations. / La reconnaissance d’une source ne vaut pas vérité universelle.",
+        "tasks": [
+          {
+            "step": "ksm-news-evidence-t0-task-01",
+            "title": "[ksm-news-evidence/T0] Identifier la provenance et la portée"
+          },
+          {
+            "step": "ksm-news-evidence-t0-task-02",
+            "title": "[ksm-news-evidence/T0] Conserver la version de référence"
+          }
+        ]
+      },
+      {
+        "key": "T1",
+        "title": "T1 — La publication",
+        "description": "Je sépare faits, témoignages et interprétations. / Je souhaite retrouver les sources citées.",
+        "tasks": [
+          {
+            "step": "ksm-news-evidence-t1-task-01",
+            "title": "[ksm-news-evidence/T1] Préparer une publication sourcée"
+          },
+          {
+            "step": "ksm-news-evidence-t1-task-02",
+            "title": "[ksm-news-evidence/T1] Relier les références à leurs versions"
+          }
+        ]
+      },
+      {
+        "key": "T2",
+        "title": "T2 — La source est corrigée",
+        "description": "Une correction est publiée sans effacer l’historique. / Identifions les publications qui en dépendent.",
+        "tasks": [
+          {
+            "step": "ksm-news-evidence-t2-task-01",
+            "title": "[ksm-news-evidence/T2] Identifier les références impactées"
+          },
+          {
+            "step": "ksm-news-evidence-t2-task-02",
+            "title": "[ksm-news-evidence/T2] Préparer les notifications aux responsables"
+          }
+        ]
+      },
+      {
+        "key": "T3",
+        "title": "T3 — Demande de revue",
+        "description": "Je veux examiner les conséquences avant de corriger mon article. / Une dépendance ne veut pas dire que toutes les affirmations deviennent fausses.",
+        "tasks": [
+          {
+            "step": "ksm-news-evidence-t3-task-01",
+            "title": "[ksm-news-evidence/T3] Évaluer les affirmations affectées"
+          },
+          {
+            "step": "ksm-news-evidence-t3-task-02",
+            "title": "[ksm-news-evidence/T3] Consigner les décisions de revue"
+          }
+        ]
+      },
+      {
+        "key": "T4",
+        "title": "T4 — Une rectification visible",
+        "description": "Je veux voir ce qui a changé et pourquoi. / Je publie une rectification avec sa provenance.",
+        "tasks": [
+          {
+            "step": "ksm-news-evidence-t4-task-01",
+            "title": "[ksm-news-evidence/T4] Préparer la rectification attribuée"
+          },
+          {
+            "step": "ksm-news-evidence-t4-task-02",
+            "title": "[ksm-news-evidence/T4] Conserver les versions et le lien public autorisé"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "world_key": "ksm-jeremie",
+    "order": 13,
+    "fr": {
+      "title": "Jérémie — dix minutes de liberté",
+      "story": "Lors d’une manifestation mouvementée devant le Parlement de Québec, Jérémie danse furieusement sur les marches. Un policier consulte et imprime les références juridiques pertinentes, puis les lui remet. Après vérification de l’autorité et des conditions d’occupation, il propose une pelouse autorisée. Jérémie lui demande d’annoncer le spectacle. Ils s’entendent sur dix minutes; le policier annonce la prestation et y assiste. Le public applaudit et les vidéos deviennent virales dans la simulation. L’entente ne constitue pas une exception légale ni un permis."
+    },
+    "en": {
+      "title": "Jérémie — ten minutes of freedom",
+      "story": "During a lively demonstration at Québec’s Parliament, Jérémie dances fiercely on the steps. An officer consults and prints relevant legal references and gives them to him. After checking the competent authority and occupancy conditions, the officer suggests an authorized lawn. Jérémie asks the officer to announce the show. They agree on ten minutes; the officer announces and attends. The audience applauds and videos go viral in the simulation. The agreement is not a statutory exception or permit."
+    },
+    "systems": [
+      "PoliceOps",
+      "Kristal-Law",
+      "Kor",
+      "Orgo",
+      "Konnaxion",
+      "Kreative",
+      "Médiathèque",
+      "ethiKos"
+    ],
+    "checkpoints": [
+      {
+        "key": "T0",
+        "title": "T0 — La manifestation au Parlement",
+        "description": "Ma danse exprime une colère, pas une agression. / La liberté d’expression et l’accès des autres doivent être respectés.",
+        "tasks": [
+          {
+            "step": "ksm-jeremie-t0-task-01",
+            "title": "[ksm-jeremie/T0] Consigner le contexte fictif et les observations"
+          },
+          {
+            "step": "ksm-jeremie-t0-task-02",
+            "title": "[ksm-jeremie/T0] Distinguer signalements et faits confirmés"
+          }
+        ]
+      },
+      {
+        "key": "T1",
+        "title": "T1 — Le policier recherche les textes",
+        "description": "Je veux vérifier le champ des règles et les droits avant de demander un déplacement. / Il faut vérifier l’autorité compétente pour les lieux.",
+        "tasks": [
+          {
+            "step": "ksm-jeremie-t1-task-01",
+            "title": "[ksm-jeremie/T1] Examiner Charte canadienne art. 2 b) et c), Charte québécoise art. 3"
+          },
+          {
+            "step": "ksm-jeremie-t1-task-02",
+            "title": "[ksm-jeremie/T1] Vérifier R.V.Q. 2432 art. 1, 2, 3, 4, 7, 12 et sa portée territoriale"
+          }
+        ]
+      },
+      {
+        "key": "T2",
+        "title": "T2 — Le document remis à Jérémie",
+        "description": "Je veux pouvoir lire les textes sur lesquels vous vous appuyez. / Je prépare les extraits vérifiés, pas un permis ni un constat.",
+        "tasks": [
+          {
+            "step": "ksm-jeremie-t2-task-01",
+            "title": "[ksm-jeremie/T2] Vérifier les textes officiels et versions"
+          },
+          {
+            "step": "ksm-jeremie-t2-task-02",
+            "title": "[ksm-jeremie/T2] Préparer la projection imprimable à remettre au citoyen"
+          }
+        ]
+      },
+      {
+        "key": "T3",
+        "title": "T3 — Une entente de dix minutes",
+        "description": "Dans la simulation seulement, la pelouse est autorisée dans le cadre de l’événement. / J’accepte dix minutes; ce n’est pas une exception légale générale.",
+        "tasks": [
+          {
+            "step": "ksm-jeremie-t3-task-01",
+            "title": "[ksm-jeremie/T3] Confirmer l’autorisation simulée et les accès"
+          },
+          {
+            "step": "ksm-jeremie-t3-task-02",
+            "title": "[ksm-jeremie/T3] Consigner l’entente volontaire et sa durée"
+          }
+        ]
+      },
+      {
+        "key": "T4",
+        "title": "T4 — Le policier annonce et assiste",
+        "description": "Un artiste propose une prestation de dix minutes sur la pelouse; veuillez garder les accès libres. / Le public applaudit la performance; la contestation reste libre.",
+        "tasks": [
+          {
+            "step": "ksm-jeremie-t4-task-01",
+            "title": "[ksm-jeremie/T4] Préparer une annonce neutre"
+          },
+          {
+            "step": "ksm-jeremie-t4-task-02",
+            "title": "[ksm-jeremie/T4] Consigner la réalisation et la fin convenue"
+          }
+        ]
+      },
+      {
+        "key": "T5",
+        "title": "T5 — Une vidéo devient virale",
+        "description": "La séquence complète raconte une coopération inattendue. / Mon œuvre et son attribution doivent rester identifiables.",
+        "tasks": [
+          {
+            "step": "ksm-jeremie-t5-task-01",
+            "title": "[ksm-jeremie/T5] Préparer les publications fictives et les références publiques"
+          },
+          {
+            "step": "ksm-jeremie-t5-task-02",
+            "title": "[ksm-jeremie/T5] Distinguer les réactions synthétiques des statistiques réelles"
+          }
+        ]
+      }
+    ]
+  }
+]

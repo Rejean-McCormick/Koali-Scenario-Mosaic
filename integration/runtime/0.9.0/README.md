@@ -1,0 +1,32 @@
+# KSM 0.9.0 — Worlds en activité (candidat local)
+
+## Objectif
+La qualification fournie par l’utilisateur pour 0.8.0 est positive à T0 : 13 Worlds, 27 démarrages et 27 escalades corroborés par 54 reçus natifs. Elle n'est pas la fin des scénarios. Cette version ajoute une console privée, en lecture réelle, et une revue opérateur des tâches synthétiques existantes. Les 70 dossiers et 153 tâches restent dans leurs systèmes propriétaires. Aucun nouveau World, tenant, compte, rôle, tâche, signal, vote ou nouvelle release n'est créé par l'installation.
+
+## Lancement
+Lancer `Start-Live.ps1` dans une console PS7. Le navigateur s'ouvre sur http://127.0.0.1:4329/ et la console doit rester ouverte. Le premier relevé peut prendre plusieurs minutes (13 sessions Orgo espacées pour respecter le rate limit + lecture native Konnaxion). Ensuite, nouvelle lecture 3 minutes après la fin de chaque relevé. Entre les relevés les dates sont explicites. L'échec d'une lecture conserve le dernier relevé en état périmé, sans substituer de valeurs fictives. Si le port est utilisé, le programme s'arrête; il ne tue aucun autre processus.
+
+L'installateur ajoute seulement un lien DEV à la page Mosaic des Worlds si sa structure correspond. Aucun remplacement de dashboard, aucune modification publique. Si la page a changé, le lien est omis, mais la console locale fonctionne indépendamment. Une sauvegarde exacte de la page est créée au même emplacement avec l'extension `.ksm090.bak`. Le lien n'est pas rendu en production. Le serveur local ne publie pas les données sur le site statique. Il n'y a aucun endpoint navigateur d'écriture. Le navigateur n'obtient jamais les mots de passe ou les bearer tokens. La DPAPI existante est relue par PowerShell et transmise de manière temporaire au processus Python, qui la retire de l'environnement avant les sous-processus.
+
+## 13 Worlds / 70 étapes
+Les descriptions sont le storyboard éditorial bilingue et les descriptions d'étape du candidat natif 0.4.1 dans le snapshot Mosaic. Les IDs et références des 153 tâches sont vérifiés au lancement contre les bindings effectifs 0.7 et registre 0.8. Les titres des tâches et les statuts sont lus dans Orgo. Les descriptions sont orientatives, pas des instructions médicales, légales ou des résultats réels. Les descriptions d'étape source sont françaises; navigation et résumé des Worlds bilingues.
+
+Chaque carte montre la progression des tâches et leurs retours corroborés, distincts de l'état du dossier Orgo. Les preuves natives sont lues en transaction read-only par la méthode 0.8 qualifiée; les releases doivent rester privées et CURRENT, leurs checksums exacts. Les liens Mosaic/Konnaxion/Orgo sont ceux des ports habituels; Konnaxion et Orgo conservent leurs propres sessions. Pour ouvrir un dossier Orgo choisir explicitement l'organisation indiquée `ksm-…-050` si la session web est sur un autre tenant. Aucune auto-élévation de la session web, aucun token injecté dans une URL. L'accès Orgo en console utilise la credential synthétique DPAPI déjà créée.
+
+## Parcours opérateur
+1. Choisir un World et son checkpoint actif. Pour tous les Worlds à T0 escaladés, examiner les tâches et le contexte, puis lancer par exemple :
+   `& .\Review-Checkpoint.ps1 -World ksm-roadworks -Checkpoint T0`
+2. Le script propose les transitions natives autorisées par l'état courant, avec décision et justification explicites pour chaque tâche. `0` ne touche rien. L'opérateur confirme par `SIMULATION`. En cas de refus/imprévu, `ON_HOLD` est une pause synthétique, pas une preuve de refus réel; une tâche escaladée doit être reprise avant une pause. Une réussite de simulation est `COMPLETED`, pas une attestation réelle. Un échec/annulation terminal est bloquant; aucun reset automatique.
+3. Attendre les reçus de retour puis :
+   `& .\Resolve-Checkpoint.ps1 -World ksm-roadworks -Checkpoint T0`
+   La résolution du dossier synthétique demande une confirmation distincte. Elle n'est possible qu'une fois toutes les tâches terminées et leurs publications corroborées.
+4. `& .\Advance-World.ps1 -World ksm-roadworks` choisit le premier checkpoint encore en attente seulement si les précédents sont vérifiés et résolus. Il délègue au script natif 0.7 Start-Checkpoint (DecisionRecord → IK → Orgo). Aucun contournement de ses contrôles. Retour de tâche ensuite vérifié par 0.8.
+5. Répéter pour chacun des 13 Worlds. Les commandes proposées dans le tableau de bord sont copiables. `Check-Live.ps1` lit les 13 Worlds sans modifier leurs tâches. L'état `verified` signifie que toutes les tâches prévues sont COMPLETED, leurs publications observées et leurs derniers statuts corroborés; le dossier résolu est un contrôle distinct. Le rapport est un relevé asynchrone, pas une transaction atomique entre deux applications.
+
+Les deux opérations d'écriture utilisent les API propriétaires Orgo, les organisations et IDs exacts, le rôle existant, des révisions optimistes, des clés idempotentes, et vérifient le périmètre avant tout changement. Le verrou local 0.9 sérialise les relevés et les commandes 0.9; le script 0.7 conserve son propre verrou. En cas de conflit, d'échec partiel ou de retour non terminal, inspecter; ne pas relancer automatiquement. Ne pas exécuter en parallèle les anciennes activations ou scripts 0.7/0.8 de modification. Le rate limit de session est inchangé.
+
+## Rejeu
+Le bouton Rejouer parcourt la chronologie de chaque étape à partir des événements persistés. Ceci est un rejeu de lecture, pas une seconde exécution des tâches. Il n'efface ni historique ni preuves. Les tâches terminales restent terminales; un véritable nouveau run isolé nécessite une stratégie d'instance/run distincte du propriétaire (pas de reset des releases existantes).
+
+## Limites
+Pas de moteur autonome simulant une décision humaine, validation de loi, procédure médicale, certificat, preuve scientifique ou partenaire. Pas d'automatisation des 153 approbations. Les 70 étapes sont accessibles et pilotables, mais pas toutes exécutées / qualifiées. Les transitions de revue sont candidates et doivent être essayées sur le runtime Windows réel. L'interface privée de suivi est nouvelle, mais la grande Mosaic existante n'est pas redessinée. Aucun service Konnaxion/Orgo/IK à redémarrer; aucun schéma, astreinte, paramètres de sécurité, worker ou autre univers modifié. Pour vérifier cette version sur le poste Windows : lancer Start-Live, attendre le relevé et vérifier 13/70/153, puis essayer une transition de revue synthétique.

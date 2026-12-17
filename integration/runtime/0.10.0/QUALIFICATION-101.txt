@@ -1,0 +1,5 @@
+PASS offline campaign pressure=False: 13 Worlds, 70 resolved stages, 153 terminal tasks, 13 detours, 359 corroborated fixture events, 20 rounds
+PASS 459 event-history rejections + pending/failed/sequence/pause/plan guards; finished rerun is read-only
+PASS offline campaign pressure=True: 13 Worlds, 70 resolved stages, 153 terminal tasks, 0 detours, 1692 corroborated fixture events, 18 rounds
+PASS 459 event-history rejections + pending/failed/sequence/pause/plan guards; finished rerun is read-only
+PASS pagination rejects duplicates, truncation, and foreign scope

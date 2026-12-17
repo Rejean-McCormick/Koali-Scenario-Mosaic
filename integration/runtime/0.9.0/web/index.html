@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Koali — Worlds en activité</title><link rel="stylesheet" href="/style.css"></head>
+<body><header class="header"><div><a class="brand" href="http://localhost:4321/fr/worlds/">Koali <span>Scenario Mosaic</span></a><span class="tag">LOCAL · SIMULATION</span></div><nav><a id="mosaic" href="http://localhost:4321/fr/worlds/">Mosaïque</a><button id="language" type="button">EN</button></nav></header>
+<main><section class="hero"><div><h1 id="heading">13 Worlds en activité</h1><p id="intro">Suivi des tâches Orgo et des preuves Konnaxion. Aucune donnée institutionnelle réelle.</p></div><div class="health" role="status"><span id="indicator" class="dot"></span><div><strong id="phase">Connexion aux systèmes</strong><small id="captured">Première lecture en cours…</small></div></div></section>
+<section id="totals" class="stats" aria-label="Totaux"></section>
+<section class="filters"><label><span id="findlabel">Trouver un World</span><input id="search" type="search" placeholder="Chantier, hôpital, école…"></label><label><span id="filterlabel">États</span><select id="filter"><option value="all">Tous les Worlds</option><option value="attention">À examiner</option><option value="active">En cours</option><option value="verified">Toutes étapes vérifiées</option></select></label></section>
+<div class="layout"><section id="worlds" class="worlds" aria-label="13 Worlds"></section><section id="detail" class="detail" aria-live="polite"></section></div>
+</main><footer id="footer">Lecture automatique toutes les 3 minutes après chaque relevé. Les commandes de revue sont explicites et s’exécutent uniquement dans PowerShell.</footer>
+<script src="/app.js" defer></script></body></html>

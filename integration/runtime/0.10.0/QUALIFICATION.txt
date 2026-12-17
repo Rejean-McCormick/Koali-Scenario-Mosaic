@@ -1,0 +1,6 @@
+KSM 0.10.0 candidate, offline only.
+Observed user logs: 0.9 readback 13/70/153, 54/54 returns, 27 escalated tasks; native roadworks T0 three ESCALATED -> COMPLETED, case resolved, native T1 start accepted. Those are live prior observations, not a claim about 0.10 execution.
+Static plan: 13 exact worlds, 70 exact checkpoints, 153 exact task refs/titles from 0.9 storyboard, 13 planned hold/resume detours, 153 scenario-specific review reasons.
+Test-Campaign.py: actual pure state machine in a deterministic offline fixture beginning with the observed roadworks T0->T1 state. 13 Worlds, 70 resolved, 153 complete, 13 detours, 359 corroborated fixture events, 20 rounds. 459 deliberately malformed event-history rejection cases, plus pending/failed/mixed order/unplanned pause/plan checks. Finished rerun plans no mutations. These are simulated test results only.
+Python compile passes. Dependency SHA256 pinned to delivered 0.9 code/storyboard. No owner repo changes, no database writes, no secrets packed.
+NOT LIVE QUALIFIED: Windows PS7 installation, multi-World 0.10 campaign, actual owner APIs/receipt audit, elapsed run time. Actual 0.10 results must be observed and audited on the running Windows ecosystem. The plan does not execute physical/medical/legal/academic activity or prove real-world outcomes.

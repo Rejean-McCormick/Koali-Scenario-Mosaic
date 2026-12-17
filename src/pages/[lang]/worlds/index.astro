@@ -6,6 +6,7 @@ export function getStaticPaths(){ return locales.map((lang) => ({params:{lang}})
 const locale = Astro.params.lang as Locale;
 ---
 <BaseLayout locale={locale}>
+  {import.meta.env.DEV && <div data-ksm-link="KSM-LIVE-090" style="max-width:1100px;margin:0 auto;padding:0.75rem 1rem;"><a href="http://127.0.0.1:4329/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;font-weight:600;">{locale === "fr" ? "Worlds en activité — console locale" : "Live Worlds — local console"}</a></div>}
   <WorldMosaic locale={locale}/>
   <!-- KSM_RUNTIME_LOCAL: development-only link; not part of the production mosaic. -->
   {import.meta.env.DEV && (

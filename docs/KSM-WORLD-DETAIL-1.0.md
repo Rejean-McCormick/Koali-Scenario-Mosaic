@@ -1,0 +1,16 @@
+# World detail — presentation 1.0.0
+
+The FR/EN detail route /[lang]/worlds/[world]/ uses the existing World catalogue and a single shared renderer. The Mosaic index, archives, global layout, image pipeline, application owner code and database are not changed.
+
+## Content and provenance
+* src/data/ksm-world-detail.v1.json projects the 13/70/153 checkpoint/task identities from the existing 0.9.0 storyboard. French task titles and descriptions are preserved (display prefixes removed); English labels and short stage summaries are editorial translations, not native labels. The catalogue is still the authority for story and World title.
+* src/data/ksm-audit-focus.v1.json reuses the decision, knowledge and publication paths from the supplied GitHub Audit public frozen metadata, retaining its owner commit, edge statuses, contracts and evidence paths. This is the architecture reference, not a claim that each branch ran in KSM. The link opens the original cartography. No token, remote import, repo push or automatic publication.
+* The image resolver reuses existing files under public. It prioritizes explicit catalogue paths, then exact World keys (or exact slugs without ksm-), including order prefixes and known responsive widths. It refuses ambiguous ties and never matches archived SCN-* numbering. If a World is missing/ambiguous, the test lists it; optionally create src/data/ksm-world-images.v1.json with a map of World key to existing public URL, e.g. {"ksm-roadworks":"/worlds/images/chosen-file.png"}. No image is created, copied, resized or overwritten by this pack.
+
+## Local vs public
+Only a loopback Astro DEV request reads integration/runtime/0.10.0/data/campaign-report.json and, when valid, integration/runtime/0.7.0/data/bindings.json. These are not copied to public assets. The strict read-only report projection checks all 13 identities, 70 stages, 153 distinct tasks, publication totals and transition chains before showing local final audit states. The dated report is a snapshot, not live polling. Native links are displayed only if the existing exact bindings validate. The original 0.9 console remains the live readback. No credentials are loaded and no writes or cross-origin calls are made. Public production renders planned editorial steps only, even when a local report exists. The default local Astro server should remain loopback-only.
+
+## Use
+Visit the original World detail URL. Select a stage and a graph node; select another architecture path to explore contextual branches. The task history panel preserves every transition from the final report, including earlier escalation loops, and explicitly reports a missed detour. Click the native application links to open the owner surfaces; their own authentication still applies.
+
+Validation: node scripts/test-ksm-world-detail.mjs reports the 26 routes, all 13 image discoveries and local report validation, if available. Run the existing npm run build for production Astro validation (no deployment). The install script refuses unexpected changes to the detail page or conflicting added files. It keeps the prior source as an exact backup in integration/presentation/1.0.0/backup. To roll back, restore the backed-up detail route; additive files remain unused.
