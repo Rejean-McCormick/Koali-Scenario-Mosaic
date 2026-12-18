@@ -1,0 +1,36 @@
+{
+  "format": "kristal.discovery/1.0",
+  "state_ref": "urn:kristal:state:ksm-vehicle-diagnostics",
+  "classification": {
+    "arketype_version": "1.6.0",
+    "primary_archetype": "ARK-08",
+    "supporting_archetypes": [
+      "ARK-09",
+      "ARK-18",
+      "ARK-11"
+    ],
+    "primary_usage": "PRF-15",
+    "usage_slug": "diagnostic-vehicule",
+    "usage_family": "diagnosis",
+    "domain": "automotive",
+    "organization": "single"
+  },
+  "data_layout": {
+    "state_architecture": "kristal.state/9.0",
+    "native_kind": "ksm_scenario_blueprint",
+    "organization": "single",
+    "materialization_profiles": [],
+    "inventory_ref": "derived/reader-inventory.json"
+  },
+  "reader": {
+    "profile": "kristal.reader/causal-graph-v1",
+    "hints_ref": "derived/reader-profile.json"
+  },
+  "size": {
+    "class": "tiny",
+    "tracked_local_bytes": 28177,
+    "completeness": "measured_referenced_local_files"
+  },
+  "source_fingerprint": "sha256:fcdac78debb3da6fbe0dced129ee08b8af520dc82828dbfaa449914b0c2e5fa3",
+  "authority": "noncanonical_derived_metadata_not_access_or_publication_authority"
+}

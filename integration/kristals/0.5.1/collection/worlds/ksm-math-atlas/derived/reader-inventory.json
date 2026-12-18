@@ -1,0 +1,57 @@
+{
+  "format": "kristal.reader-inventory/1.0",
+  "state_ref": "urn:kristal:state:ksm-math-atlas",
+  "source_fingerprint": "sha256:bc1032f303b0af0e72724e657c9c268da2e71a2efbf68efc524c8d021c2bfa2a",
+  "size_class": "tiny",
+  "measurement": {
+    "status": "measured_referenced_local_files",
+    "scope": "registered canonical sources, materialization descriptors/blobs, and built v9 payloads",
+    "external_or_unlocated_blob_count": 0,
+    "missing_local_blob_count": 0,
+    "not_measured": [
+      "unregistered workspace files",
+      "external payloads",
+      "JSON nesting depth",
+      "largest JSONL record"
+    ]
+  },
+  "storage": {
+    "tracked_local_bytes": 37963,
+    "tracked_file_count": 3,
+    "max_tracked_file_bytes": 18966,
+    "materialization_segment_count": 0,
+    "max_json_depth": null,
+    "max_record_bytes": null
+  },
+  "cardinality": {
+    "canonical_artifacts": 1,
+    "external_references": 2,
+    "entities": null,
+    "relations": null,
+    "sub_kristals": null
+  },
+  "files": [
+    {
+      "path": "build/v9/artifacts/urn-kristal-state-ksm-math-atlas-scenario-a68ec35196.logical-artifact.json",
+      "role": "generated_logical_artifact",
+      "media_type": "application/json",
+      "size_bytes": 18966,
+      "sha256": "sha256:7063e6c6e66a91cb5ed7c1fefce1e17e8a7f2accf28de9e279d6d553b9526e80"
+    },
+    {
+      "path": "build/v9/state-snapshot.json",
+      "role": "state_candidate",
+      "media_type": "application/json",
+      "size_bytes": 1412,
+      "sha256": "sha256:66122bec8cc8d3768a7ea282190538b9cc1a876d9f279abab96a883df7596160"
+    },
+    {
+      "path": "canon/domain/scenario.json",
+      "role": "canonical_source",
+      "media_type": "application/json",
+      "size_bytes": 17585,
+      "sha256": "sha256:9617c4da39be9fc4bbac79970f064b0d76169a166301dfa098ee34be6e16d030"
+    }
+  ],
+  "segments": []
+}

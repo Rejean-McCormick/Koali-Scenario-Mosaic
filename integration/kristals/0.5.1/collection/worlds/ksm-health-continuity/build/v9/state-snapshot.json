@@ -1,0 +1,39 @@
+{
+  "schema_version": "9.0",
+  "artifact_type": "kristal_state_snapshot",
+  "state_ref": "urn:kristal:state:ksm-health-continuity",
+  "logical_commitment": {
+    "profile": "kristal.state-commitment/jcs-sha256-v1",
+    "digest": "sha256:3f6c4ccce756b301d4d18e060ae8c2d99093caf0fa0c4f68de55fac3b7a4d391"
+  },
+  "members": [
+    {
+      "artifact_id": "urn:kristal:state:ksm-health-continuity:scenario",
+      "logical_contract": {
+        "id": "koali.scenario-mosaic.world",
+        "version": "1.0-candidate"
+      },
+      "logical_commitment": {
+        "profile": "kristal.logical/jcs-sha256-v1",
+        "digest": "sha256:4d8cf886a036e169fe4fac62a982b5968eeb4b37f25a12a51c59cec30c30b227"
+      }
+    }
+  ],
+  "references": [
+    {
+      "state_ref": "urn:kristal:state:hospital-ops",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:b63ef283d0df19b53478ca065d7d1f73619ce843fbcb140a57ca8bf1768ac3cc"
+      }
+    }
+  ],
+  "parents": [],
+  "scope": {
+    "universe": "koali-scenario-mosaic",
+    "revision": "0.5.1",
+    "synthetic": true,
+    "visibility": "private",
+    "world": "ksm-health-continuity"
+  }
+}

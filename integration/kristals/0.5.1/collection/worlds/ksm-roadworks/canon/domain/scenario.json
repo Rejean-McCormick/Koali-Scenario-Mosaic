@@ -1,0 +1,482 @@
+{
+  "format": "koali.scenario-mosaic.world/1.0-candidate",
+  "world_key": "ksm-roadworks",
+  "universe_key": "koali-scenario-mosaic",
+  "revision": "0.5.1",
+  "synthetic": true,
+  "visibility": "private",
+  "classification": {
+    "primary_archetype": "ARK-15",
+    "usage_profiles": [
+      "PRF-25"
+    ],
+    "supporting_archetypes": [
+      "ARK-14",
+      "ARK-09",
+      "ARK-19",
+      "ARK-04",
+      "ARK-11",
+      "ARK-18"
+    ],
+    "organization": "hybrid",
+    "assembly": "organisation-operations",
+    "classification_authority": "descriptive_only"
+  },
+  "editorial": {
+    "world_key": "ksm-roadworks",
+    "order": 1,
+    "fr": {
+      "title": "Le chantier routier adaptatif",
+      "story": "Rue des Érables : les équipes se relaient. Dans Kor, les travailleurs voient les tâches compatibles avec leurs compétences, leur disponibilité et leurs contraintes fonctionnelles. Ils acceptent, refusent ou signalent une anomalie. Orgo réorganise les tâches selon la météo, le trafic, les équipements et les dépendances. Les rues ne sont fermées que lorsque les travaux et les autorisations le nécessitent. Les contrôles de qualité conditionnent la réouverture."
+    },
+    "en": {
+      "title": "The adaptive roadworks site",
+      "story": "On fictional Maple Street, crews rotate. Workers see offers in Kor matched to skills, availability and functional constraints; they accept, decline or report problems. Orgo adapts to weather, traffic, equipment and dependencies. Roads are closed only when work and authorization require it; quality checks gate reopening."
+    },
+    "systems": [
+      "Orgo",
+      "Kor",
+      "EkoH",
+      "Kristal",
+      "Konnaxion"
+    ]
+  },
+  "design": {
+    "roles": [
+      "travailleur",
+      "contremaître",
+      "inspecteur",
+      "responsable routier",
+      "citoyen"
+    ],
+    "konnaxion": [
+      "profils contextualisés",
+      "propositions et retours terrain",
+      "reconnaissance des contributions"
+    ],
+    "orgo_checkpoints": [
+      "T0 préparation",
+      "T1 fermeture autorisée",
+      "T2 anomalie et refus",
+      "T3 chaleur et relève",
+      "T4 inspection",
+      "T5 réouverture"
+    ],
+    "acceptance": [
+      "offre distincte de l’affectation",
+      "pas de chevauchement",
+      "pas de diagnostic médical divulgué",
+      "réouverture autorisée",
+      "comparaison des fermetures à hypothèses identiques"
+    ]
+  },
+  "actors": [
+    {
+      "key": "ksm-roadworks-a01",
+      "username": "demo_ksm_roadworks_01",
+      "display_name": "Martin",
+      "email": "demo_ksm_roadworks_01@example.test",
+      "role": "travailleur",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-roadworks-a02",
+      "username": "demo_ksm_roadworks_02",
+      "display_name": "Nadia",
+      "email": "demo_ksm_roadworks_02@example.test",
+      "role": "contremaître",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-roadworks-a03",
+      "username": "demo_ksm_roadworks_03",
+      "display_name": "Luc",
+      "email": "demo_ksm_roadworks_03@example.test",
+      "role": "inspecteur",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-roadworks-a04",
+      "username": "demo_ksm_roadworks_04",
+      "display_name": "Joëlle",
+      "email": "demo_ksm_roadworks_04@example.test",
+      "role": "responsable routier",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-roadworks-a05",
+      "username": "demo_ksm_roadworks_05",
+      "display_name": "Mireille",
+      "email": "demo_ksm_roadworks_05@example.test",
+      "role": "citoyenne",
+      "is_ethikos_elite": false
+    }
+  ],
+  "persona_profiles": {
+    "ksm-roadworks-a01": {
+      "persona_type": "simulated_person",
+      "account_type": "human",
+      "is_klone": true,
+      "simulation_eligible": true,
+      "external_referents": {
+        "scenario_actor_ref": "ksm-roadworks-a01"
+      },
+      "knowledge_projection": {
+        "authority": "synthetic_scenario_only"
+      }
+    },
+    "ksm-roadworks-a02": {
+      "persona_type": "simulated_person",
+      "account_type": "human",
+      "is_klone": true,
+      "simulation_eligible": true,
+      "external_referents": {
+        "scenario_actor_ref": "ksm-roadworks-a02"
+      },
+      "knowledge_projection": {
+        "authority": "synthetic_scenario_only"
+      }
+    },
+    "ksm-roadworks-a03": {
+      "persona_type": "simulated_person",
+      "account_type": "human",
+      "is_klone": true,
+      "simulation_eligible": true,
+      "external_referents": {
+        "scenario_actor_ref": "ksm-roadworks-a03"
+      },
+      "knowledge_projection": {
+        "authority": "synthetic_scenario_only"
+      }
+    },
+    "ksm-roadworks-a04": {
+      "persona_type": "simulated_person",
+      "account_type": "human",
+      "is_klone": true,
+      "simulation_eligible": true,
+      "external_referents": {
+        "scenario_actor_ref": "ksm-roadworks-a04"
+      },
+      "knowledge_projection": {
+        "authority": "synthetic_scenario_only"
+      }
+    },
+    "ksm-roadworks-a05": {
+      "persona_type": "simulated_person",
+      "account_type": "human",
+      "is_klone": true,
+      "simulation_eligible": true,
+      "external_referents": {
+        "scenario_actor_ref": "ksm-roadworks-a05"
+      },
+      "knowledge_projection": {
+        "authority": "synthetic_scenario_only"
+      }
+    }
+  },
+  "categories": [
+    {
+      "key": "ksm-roadworks",
+      "name": "Le chantier routier adaptatif",
+      "description": "Récit synthétique à examiner; aucun fait réel."
+    }
+  ],
+  "scenes": [
+    {
+      "checkpoint": "T0",
+      "topic": {
+        "key": "ksm-roadworks-t0",
+        "title": "[DEMO] T0 — Préparer la rue des Érables",
+        "description": "Scène fictive : T0 préparation. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-roadworks"
+      },
+      "contributions": [
+        {
+          "key": "ksm-roadworks-t0-a",
+          "topic": "ksm-roadworks-t0",
+          "actor": "ksm-roadworks-a02",
+          "side": "neutral",
+          "content": "Les équipes se relaient; préparons les matériaux avant de fermer la rue."
+        },
+        {
+          "key": "ksm-roadworks-t0-b",
+          "topic": "ksm-roadworks-t0",
+          "actor": "ksm-roadworks-a05",
+          "side": "neutral",
+          "content": "Je dois pouvoir accéder à mon commerce. Annoncez les plages de fermeture."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-roadworks-t0-task-01",
+          "title": "Confirmer les stocks et les équipements",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-roadworks-t0-task-02",
+          "title": "Examiner les qualifications et plages volontaires",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-roadworks-t0-task-03",
+          "title": "Faire approuver le plan de circulation",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    },
+    {
+      "checkpoint": "T1",
+      "topic": {
+        "key": "ksm-roadworks-t1",
+        "title": "[DEMO] T1 — Fermeture conditionnelle",
+        "description": "Scène fictive : T1 fermeture autorisée. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-roadworks"
+      },
+      "contributions": [
+        {
+          "key": "ksm-roadworks-t1-a",
+          "topic": "ksm-roadworks-t1",
+          "actor": "ksm-roadworks-a04",
+          "side": "neutral",
+          "content": "La fermeture du secteur A est soumise à la disponibilité des ressources et à l’autorisation."
+        },
+        {
+          "key": "ksm-roadworks-t1-b",
+          "topic": "ksm-roadworks-t1",
+          "actor": "ksm-roadworks-a01",
+          "side": "neutral",
+          "content": "Je choisis une tâche compatible avec mes qualifications et ma période de présence."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-roadworks-t1-task-01",
+          "title": "Vérifier le plan autorisé",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-roadworks-t1-task-02",
+          "title": "Présenter les offres compatibles",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-roadworks-t1-task-03",
+          "title": "Confirmer la fermeture uniquement après feu vert",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    },
+    {
+      "checkpoint": "T2",
+      "topic": {
+        "key": "ksm-roadworks-t2",
+        "title": "[DEMO] T2 — Une anomalie et un refus",
+        "description": "Scène fictive : T2 anomalie et refus. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-roadworks"
+      },
+      "contributions": [
+        {
+          "key": "ksm-roadworks-t2-a",
+          "topic": "ksm-roadworks-t2",
+          "actor": "ksm-roadworks-a01",
+          "side": "neutral",
+          "content": "Une conduite imprévue bloque mon activité. Je signale le problème et refuse cette tâche sans pénalité."
+        },
+        {
+          "key": "ksm-roadworks-t2-b",
+          "topic": "ksm-roadworks-t2",
+          "actor": "ksm-roadworks-a02",
+          "side": "neutral",
+          "content": "Les travaux indépendants peuvent continuer. La tâche bloquée doit être revue."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-roadworks-t2-task-01",
+          "title": "Consigner le signalement sans diagnostic personnel",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-roadworks-t2-task-02",
+          "title": "Suspendre les tâches dépendantes",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-roadworks-t2-task-03",
+          "title": "Solliciter une expertise et une relève",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    },
+    {
+      "checkpoint": "T3",
+      "topic": {
+        "key": "ksm-roadworks-t3",
+        "title": "[DEMO] T3 — Chaleur et changement d’équipe",
+        "description": "Scène fictive : T3 chaleur et relève. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-roadworks"
+      },
+      "contributions": [
+        {
+          "key": "ksm-roadworks-t3-a",
+          "topic": "ksm-roadworks-t3",
+          "actor": "ksm-roadworks-a02",
+          "side": "neutral",
+          "content": "Une chaleur excessive impose de revoir le programme; les pauses restent protégées."
+        },
+        {
+          "key": "ksm-roadworks-t3-b",
+          "topic": "ksm-roadworks-t3",
+          "actor": "ksm-roadworks-a01",
+          "side": "neutral",
+          "content": "Je suis disponible en atelier plutôt que dehors cet après-midi."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-roadworks-t3-task-01",
+          "title": "Évaluer les conditions et limites de sécurité",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-roadworks-t3-task-02",
+          "title": "Réorganiser les offres et la relève",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-roadworks-t3-task-03",
+          "title": "Transmettre l’état du chantier à la prochaine équipe",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    },
+    {
+      "checkpoint": "T4",
+      "topic": {
+        "key": "ksm-roadworks-t4",
+        "title": "[DEMO] T4 — Inspection avant ouverture",
+        "description": "Scène fictive : T4 inspection. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-roadworks"
+      },
+      "contributions": [
+        {
+          "key": "ksm-roadworks-t4-a",
+          "topic": "ksm-roadworks-t4",
+          "actor": "ksm-roadworks-a03",
+          "side": "neutral",
+          "content": "La fin déclarée d’une tâche ne remplace pas une inspection."
+        },
+        {
+          "key": "ksm-roadworks-t4-b",
+          "topic": "ksm-roadworks-t4",
+          "actor": "ksm-roadworks-a04",
+          "side": "neutral",
+          "content": "La prochaine fenêtre de circulation est à confirmer."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-roadworks-t4-task-01",
+          "title": "Examiner les preuves de réalisation",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-roadworks-t4-task-02",
+          "title": "Vérifier la conformité de la section",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-roadworks-t4-task-03",
+          "title": "Demander une décision de réouverture",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    },
+    {
+      "checkpoint": "T5",
+      "topic": {
+        "key": "ksm-roadworks-t5",
+        "title": "[DEMO] T5 — La rue rendue aux citoyens",
+        "description": "Scène fictive : T5 réouverture. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-roadworks"
+      },
+      "contributions": [
+        {
+          "key": "ksm-roadworks-t5-a",
+          "topic": "ksm-roadworks-t5",
+          "actor": "ksm-roadworks-a05",
+          "side": "neutral",
+          "content": "Je veux savoir quand l’accès est rétabli, pas seulement quand le projet sera terminé."
+        },
+        {
+          "key": "ksm-roadworks-t5-b",
+          "topic": "ksm-roadworks-t5",
+          "actor": "ksm-roadworks-a02",
+          "side": "neutral",
+          "content": "Les écarts de durée serviront au prochain chantier après revue."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-roadworks-t5-task-01",
+          "title": "Publier le statut après autorisation",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-roadworks-t5-task-02",
+          "title": "Calculer les heures de fermeture",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-roadworks-t5-task-03",
+          "title": "Examiner les écarts et conserver les leçons",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    }
+  ],
+  "knowledge_links": [
+    {
+      "slug": "civilengineering",
+      "title": "CivilEngineering",
+      "state_ref": "urn:kristal:state:civilengineering",
+      "state_logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:c7c8ae8ab00abd528514c04908214521cd907319bf08a5b7fd4b04618df64434"
+      },
+      "surface_digest": "sha256:2efa0ea426aa629e6f3d02a5f1a68aa00ca5f03edb331b911ab5ce49bf115da3",
+      "usage": "context_reference_only_not_evidence_of_scenario_or_authority"
+    },
+    {
+      "slug": "weather",
+      "title": "Weather",
+      "state_ref": "urn:kristal:state:kristal-weather",
+      "state_logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:7699cd9fdf994b3fc9c6af922060bb9221d0454e6f1d8401f13fa0607e582efb"
+      },
+      "surface_digest": "sha256:edb795256d4e555afb5dbed21dd2e10f12f428eb59edbfe247a8bb6206df4da0",
+      "usage": "context_reference_only_not_evidence_of_scenario_or_authority"
+    }
+  ],
+  "knowledge_gaps": [],
+  "execution_policy": "independent review checkpoints; no automatic runtime assignment, publication or authority"
+}

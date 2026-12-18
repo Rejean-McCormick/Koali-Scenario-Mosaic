@@ -1,0 +1,57 @@
+{
+  "format": "kristal.reader-inventory/1.0",
+  "state_ref": "urn:kristal:state:koali-scenario-mosaic",
+  "source_fingerprint": "sha256:7f33dfe427d9d06c38eff990b1c4a0f2a3c3396570c8076a69a8605d485f972f",
+  "size_class": "tiny",
+  "measurement": {
+    "status": "measured_referenced_local_files",
+    "scope": "registered canonical sources, materialization descriptors/blobs, and built v9 payloads",
+    "external_or_unlocated_blob_count": 0,
+    "missing_local_blob_count": 0,
+    "not_measured": [
+      "unregistered workspace files",
+      "external payloads",
+      "JSON nesting depth",
+      "largest JSONL record"
+    ]
+  },
+  "storage": {
+    "tracked_local_bytes": 13598,
+    "tracked_file_count": 3,
+    "max_tracked_file_bytes": 4987,
+    "materialization_segment_count": 0,
+    "max_json_depth": null,
+    "max_record_bytes": null
+  },
+  "cardinality": {
+    "canonical_artifacts": 1,
+    "external_references": 13,
+    "entities": null,
+    "relations": null,
+    "sub_kristals": null
+  },
+  "files": [
+    {
+      "path": "build/v9/artifacts/urn-kristal-state-koali-scenario-mosaic-collection-1e429e1408.logical-artifact.json",
+      "role": "generated_logical_artifact",
+      "media_type": "application/json",
+      "size_bytes": 4987,
+      "sha256": "sha256:d05206af16b9d87b39dd46e6de8b97768d09a8ef093f7adef8785b8fa1a4a212"
+    },
+    {
+      "path": "build/v9/state-snapshot.json",
+      "role": "state_candidate",
+      "media_type": "application/json",
+      "size_bytes": 4295,
+      "sha256": "sha256:22f435db5f6b6c01add515fecb402ad253ff47d3e5af7ef2e86150112b5aa41c"
+    },
+    {
+      "path": "canon/domain/collection.json",
+      "role": "canonical_source",
+      "media_type": "application/json",
+      "size_bytes": 4316,
+      "sha256": "sha256:28bf5f5aa0e14d533c92eacf85971cfae66c4b869bb5eef0204e6f2d968f37a7"
+    }
+  ],
+  "segments": []
+}

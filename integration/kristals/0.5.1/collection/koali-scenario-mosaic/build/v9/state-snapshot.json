@@ -1,0 +1,123 @@
+{
+  "schema_version": "9.0",
+  "artifact_type": "kristal_state_snapshot",
+  "state_ref": "urn:kristal:state:koali-scenario-mosaic",
+  "logical_commitment": {
+    "profile": "kristal.state-commitment/jcs-sha256-v1",
+    "digest": "sha256:6e265d26148d8214521f35e951947660f97950a066621ac1bd2857ac0b731265"
+  },
+  "members": [
+    {
+      "artifact_id": "urn:kristal:state:koali-scenario-mosaic:collection",
+      "logical_contract": {
+        "id": "koali.scenario-mosaic.collection",
+        "version": "1.0-candidate"
+      },
+      "logical_commitment": {
+        "profile": "kristal.logical/jcs-sha256-v1",
+        "digest": "sha256:e41eaba4f5772ebcda74d5864ca4db5cc556e60c82550a7092d35651c60fc241"
+      }
+    }
+  ],
+  "references": [
+    {
+      "state_ref": "urn:kristal:state:ksm-roadworks",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:b450c7e4cc41ad68828b0a28ae99c9122631db69a649827369c14c7797005326"
+      }
+    },
+    {
+      "state_ref": "urn:kristal:state:ksm-ekole",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:c87ecdc4dc9f89811b57119d539ab68da59ce246b450b8a04a0b67489b53ae81"
+      }
+    },
+    {
+      "state_ref": "urn:kristal:state:ksm-ekole-secondary",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:1bdf6cdd3a022e3aeade2252daf764834159e0148affb95e80e05e7971a4cb61"
+      }
+    },
+    {
+      "state_ref": "urn:kristal:state:ksm-university",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:ed5d7c21be3a065e9c4979be639b4ea6bd6843fa43c6588186234f1355dc5448"
+      }
+    },
+    {
+      "state_ref": "urn:kristal:state:ksm-police-ops",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:d8000324b368f587ba544b7ad195d1c09172f7eedeca4543b077b9e131c77b50"
+      }
+    },
+    {
+      "state_ref": "urn:kristal:state:ksm-hospital-ops",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:3cfdc2f8ccc2505d68b9b70356d3188d0852d9a5114c5afd624151ee3655d831"
+      }
+    },
+    {
+      "state_ref": "urn:kristal:state:ksm-health-continuity",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:3f6c4ccce756b301d4d18e060ae8c2d99093caf0fa0c4f68de55fac3b7a4d391"
+      }
+    },
+    {
+      "state_ref": "urn:kristal:state:ksm-credentials",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:22e489c1a4ea809f8ec3152413e6534e73dee51be47adb928bb5f6298d7c5b57"
+      }
+    },
+    {
+      "state_ref": "urn:kristal:state:ksm-vehicle-diagnostics",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:6da218e9856be81c540067f389a09052dab820b515f15b3acaa1e88d71687c31"
+      }
+    },
+    {
+      "state_ref": "urn:kristal:state:ksm-recipes",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:c1a2a90e1c92938d67f084e57d5336f51047b56e0a185695819dcf84ef781d19"
+      }
+    },
+    {
+      "state_ref": "urn:kristal:state:ksm-math-atlas",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:ad9ac9351fade2edacd91fc7aa5febb648af3e0486db51ffc363dd229cb83b59"
+      }
+    },
+    {
+      "state_ref": "urn:kristal:state:ksm-news-evidence",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:87bacd717b84586c5e145605a90d931b8f6879edd560ffc60ffb738169392a1f"
+      }
+    },
+    {
+      "state_ref": "urn:kristal:state:ksm-jeremie",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:2d2aae622ad006ec8db2887ddbe22cd11a8099d6bca8b51502b30bd88cca49b5"
+      }
+    }
+  ],
+  "parents": [],
+  "scope": {
+    "universe": "koali-scenario-mosaic",
+    "revision": "0.5.1",
+    "synthetic": true,
+    "visibility": "private",
+    "world": null
+  }
+}

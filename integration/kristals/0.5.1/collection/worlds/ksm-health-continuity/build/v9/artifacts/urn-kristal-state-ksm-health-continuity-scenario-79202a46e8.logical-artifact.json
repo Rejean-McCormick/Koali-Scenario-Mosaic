@@ -1,0 +1,394 @@
+{
+  "schema_version": "9.0",
+  "artifact_type": "kristal_logical_artifact",
+  "artifact_id": "urn:kristal:state:ksm-health-continuity:scenario",
+  "logical_contract": {
+    "id": "koali.scenario-mosaic.world",
+    "version": "1.0-candidate"
+  },
+  "payload": {
+    "format": "koali.scenario-mosaic.world/1.0-candidate",
+    "world_key": "ksm-health-continuity",
+    "universe_key": "koali-scenario-mosaic",
+    "revision": "0.5.1",
+    "synthetic": true,
+    "visibility": "private",
+    "classification": {
+      "primary_archetype": "ARK-15",
+      "usage_profiles": [
+        "PRF-18",
+        "PRF-13"
+      ],
+      "supporting_archetypes": [
+        "ARK-14",
+        "ARK-01",
+        "ARK-08",
+        "ARK-04",
+        "ARK-19",
+        "ARK-11"
+      ],
+      "organization": "hybrid",
+      "assembly": "medi-connaissances",
+      "classification_authority": "descriptive_only"
+    },
+    "editorial": {
+      "world_key": "ksm-health-continuity",
+      "order": 7,
+      "fr": {
+        "title": "Klinik et Pathos — une médecine augmentée par la connaissance",
+        "story": "Les professionnels examinent des observations, hypothèses, examens et contre-indications dans un modèle structuré issu de références reconnues. Ils peuvent consulter les connaissances ou utiliser des processus qualifiés orchestrés par Orgo. Les échanges minimisent les identités civiles et distinguent les observations des conclusions; les professionnels gardent l’autorité clinique."
+      },
+      "en": {
+        "title": "Klinik and Pathos — knowledge-supported medicine",
+        "story": "Professionals examine observations, hypotheses, tests and contraindications in a structured model grounded in recognized references. They may consult knowledge or use qualified processes coordinated by Orgo. Exchanges minimize civil identity data and distinguish observations from conclusions; clinical authority remains human."
+      },
+      "systems": [
+        "Klinik",
+        "Pathos",
+        "HospitalOps",
+        "Kristal",
+        "Orgo",
+        "Interaction Kernel"
+      ]
+    },
+    "design": {
+      "roles": [
+        "patient synthétique",
+        "infirmière",
+        "médecin",
+        "réviseur"
+      ],
+      "konnaxion": [
+        "retours méthodologiques sans dossier clinique",
+        "attribution des sources"
+      ],
+      "orgo_checkpoints": [
+        "T0 épisode synthétique",
+        "T1 observations",
+        "T2 contradiction",
+        "T3 revue autorisée",
+        "T4 continuité ou déconnexion"
+      ],
+      "acceptance": [
+        "pas de diagnostic autonome",
+        "version des références",
+        "autorisation révocable",
+        "aucune fuite inter-World"
+      ]
+    },
+    "actors": [
+      {
+        "key": "ksm-health-continuity-a01",
+        "username": "demo_ksm_health_continuity_01",
+        "display_name": "Camille",
+        "email": "demo_ksm_health_continuity_01@example.test",
+        "role": "professionnelle",
+        "is_ethikos_elite": false
+      },
+      {
+        "key": "ksm-health-continuity-a02",
+        "username": "demo_ksm_health_continuity_02",
+        "display_name": "David",
+        "email": "demo_ksm_health_continuity_02@example.test",
+        "role": "clinicien",
+        "is_ethikos_elite": false
+      },
+      {
+        "key": "ksm-health-continuity-a03",
+        "username": "demo_ksm_health_continuity_03",
+        "display_name": "Sarah",
+        "email": "demo_ksm_health_continuity_03@example.test",
+        "role": "réviseuse",
+        "is_ethikos_elite": false
+      },
+      {
+        "key": "ksm-health-continuity-a04",
+        "username": "demo_ksm_health_continuity_04",
+        "display_name": "Louis",
+        "email": "demo_ksm_health_continuity_04@example.test",
+        "role": "coordonnateur",
+        "is_ethikos_elite": false
+      }
+    ],
+    "persona_profiles": {
+      "ksm-health-continuity-a01": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-health-continuity-a01"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-health-continuity-a02": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-health-continuity-a02"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-health-continuity-a03": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-health-continuity-a03"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-health-continuity-a04": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-health-continuity-a04"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      }
+    },
+    "categories": [
+      {
+        "key": "ksm-health-continuity",
+        "name": "Klinik et Pathos — une médecine augmentée par la connaissance",
+        "description": "Récit synthétique à examiner; aucun fait réel."
+      }
+    ],
+    "scenes": [
+      {
+        "checkpoint": "T0",
+        "topic": {
+          "key": "ksm-health-continuity-t0",
+          "title": "[DEMO] T0 — Un épisode synthétique",
+          "description": "Scène fictive : T0 épisode synthétique. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-health-continuity"
+        },
+        "contributions": [
+          {
+            "key": "ksm-health-continuity-t0-a",
+            "topic": "ksm-health-continuity-t0",
+            "actor": "ksm-health-continuity-a01",
+            "side": "neutral",
+            "content": "Nous pouvons travailler avec un identifiant d’épisode et des rôles, sans identité civile."
+          },
+          {
+            "key": "ksm-health-continuity-t0-b",
+            "topic": "ksm-health-continuity-t0",
+            "actor": "ksm-health-continuity-a02",
+            "side": "neutral",
+            "content": "L’information pertinente doit rester sous autorisation."
+          }
+        ],
+        "reference_material": [],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-health-continuity-t0-task-01",
+            "title": "Définir le périmètre d’accès",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-health-continuity-t0-task-02",
+            "title": "Référencer les connaissances cliniques candidates",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      },
+      {
+        "checkpoint": "T1",
+        "topic": {
+          "key": "ksm-health-continuity-t1",
+          "title": "[DEMO] T1 — Observations structurées",
+          "description": "Scène fictive : T1 observations. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-health-continuity"
+        },
+        "contributions": [
+          {
+            "key": "ksm-health-continuity-t1-a",
+            "topic": "ksm-health-continuity-t1",
+            "actor": "ksm-health-continuity-a01",
+            "side": "neutral",
+            "content": "Je distingue l’observation de l’hypothèse."
+          },
+          {
+            "key": "ksm-health-continuity-t1-b",
+            "topic": "ksm-health-continuity-t1",
+            "actor": "ksm-health-continuity-a03",
+            "side": "neutral",
+            "content": "Le système doit conserver la provenance et l’incertitude."
+          }
+        ],
+        "reference_material": [],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-health-continuity-t1-task-01",
+            "title": "Consigner des observations synthétiques",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-health-continuity-t1-task-02",
+            "title": "Examiner les sources reconnues",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      },
+      {
+        "checkpoint": "T2",
+        "topic": {
+          "key": "ksm-health-continuity-t2",
+          "title": "[DEMO] T2 — Deux observations divergent",
+          "description": "Scène fictive : T2 contradiction. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-health-continuity"
+        },
+        "contributions": [
+          {
+            "key": "ksm-health-continuity-t2-a",
+            "topic": "ksm-health-continuity-t2",
+            "actor": "ksm-health-continuity-a02",
+            "side": "neutral",
+            "content": "La divergence ne doit pas être effacée automatiquement."
+          },
+          {
+            "key": "ksm-health-continuity-t2-b",
+            "topic": "ksm-health-continuity-t2",
+            "actor": "ksm-health-continuity-a03",
+            "side": "neutral",
+            "content": "Le dossier doit rester en revue tant qu’elle n’est pas expliquée."
+          }
+        ],
+        "reference_material": [],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-health-continuity-t2-task-01",
+            "title": "Documenter la contradiction",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-health-continuity-t2-task-02",
+            "title": "Solliciter une revue clinique autorisée",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      },
+      {
+        "checkpoint": "T3",
+        "topic": {
+          "key": "ksm-health-continuity-t3",
+          "title": "[DEMO] T3 — Revue par le professionnel",
+          "description": "Scène fictive : T3 revue autorisée. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-health-continuity"
+        },
+        "contributions": [
+          {
+            "key": "ksm-health-continuity-t3-a",
+            "topic": "ksm-health-continuity-t3",
+            "actor": "ksm-health-continuity-a03",
+            "side": "neutral",
+            "content": "L’automatisation ne peut franchir une étape non qualifiée."
+          },
+          {
+            "key": "ksm-health-continuity-t3-b",
+            "topic": "ksm-health-continuity-t3",
+            "actor": "ksm-health-continuity-a01",
+            "side": "neutral",
+            "content": "Une aide consultative reste utile lorsque le workflow n’est pas admis."
+          }
+        ],
+        "reference_material": [],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-health-continuity-t3-task-01",
+            "title": "Vérifier les limites du modèle",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-health-continuity-t3-task-02",
+            "title": "Soumettre les conclusions au clinicien",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      },
+      {
+        "checkpoint": "T4",
+        "topic": {
+          "key": "ksm-health-continuity-t4",
+          "title": "[DEMO] T4 — Continuité et déconnexion",
+          "description": "Scène fictive : T4 continuité ou déconnexion. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-health-continuity"
+        },
+        "contributions": [
+          {
+            "key": "ksm-health-continuity-t4-a",
+            "topic": "ksm-health-continuity-t4",
+            "actor": "ksm-health-continuity-a04",
+            "side": "neutral",
+            "content": "Les fonctions locales déclarées restent possibles, le reste attend."
+          },
+          {
+            "key": "ksm-health-continuity-t4-b",
+            "topic": "ksm-health-continuity-t4",
+            "actor": "ksm-health-continuity-a02",
+            "side": "neutral",
+            "content": "Une révocation doit être respectée lors de la reprise."
+          }
+        ],
+        "reference_material": [],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-health-continuity-t4-task-01",
+            "title": "Examiner le cache autorisé",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-health-continuity-t4-task-02",
+            "title": "Vérifier les conditions de réconciliation",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      }
+    ],
+    "knowledge_links": [
+      {
+        "slug": "hospital-ops",
+        "title": "Kristal Hospital Ops",
+        "state_ref": "urn:kristal:state:hospital-ops",
+        "state_logical_commitment": {
+          "profile": "kristal.state-commitment/jcs-sha256-v1",
+          "digest": "sha256:b63ef283d0df19b53478ca065d7d1f73619ce843fbcb140a57ca8bf1768ac3cc"
+        },
+        "surface_digest": "sha256:8f30b0fd314284f5f0941413683bf8f519d8bf8d7afab9774aef9e3b79c2338c",
+        "usage": "context_reference_only_not_evidence_of_scenario_or_authority"
+      }
+    ],
+    "knowledge_gaps": [
+      "Klinik and Pathos native clinical reference surface incomplete in snapshot; no clinical advice."
+    ],
+    "execution_policy": "independent review checkpoints; no automatic runtime assignment, publication or authority"
+  },
+  "logical_commitment": {
+    "profile": "kristal.logical/jcs-sha256-v1",
+    "digest": "sha256:4d8cf886a036e169fe4fac62a982b5968eeb4b37f25a12a51c59cec30c30b227"
+  }
+}

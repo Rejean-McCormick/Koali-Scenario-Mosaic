@@ -1,0 +1,364 @@
+{
+  "schema_version": "9.0",
+  "artifact_type": "kristal_logical_artifact",
+  "artifact_id": "urn:kristal:state:ksm-recipes:scenario",
+  "logical_contract": {
+    "id": "koali.scenario-mosaic.world",
+    "version": "1.0-candidate"
+  },
+  "payload": {
+    "format": "koali.scenario-mosaic.world/1.0-candidate",
+    "world_key": "ksm-recipes",
+    "universe_key": "koali-scenario-mosaic",
+    "revision": "0.5.1",
+    "synthetic": true,
+    "visibility": "private",
+    "classification": {
+      "primary_archetype": "ARK-05",
+      "usage_profiles": [],
+      "supporting_archetypes": [
+        "ARK-14",
+        "ARK-04"
+      ],
+      "organization": "single",
+      "assembly": "livre-recettes",
+      "classification_authority": "descriptive_only"
+    },
+    "editorial": {
+      "world_key": "ksm-recipes",
+      "order": 10,
+      "fr": {
+        "title": "Kristal Recipes — un atlas culinaire vivant",
+        "story": "Une famille compose un repas selon ses ingrédients et ses équipements. Les recettes représentent des transformations, des quantités et des variantes. Les cuisiniers partagent des observations et reçoivent le crédit de leurs améliorations. Une substitution candidate reste distincte d’une variante validée."
+      },
+      "en": {
+        "title": "Kristal Recipes — a living culinary atlas",
+        "story": "A family plans a meal around available ingredients and equipment. Recipes represent transformations, quantities and variants. Cooks share observations and retain credit for improvements. Candidate substitutions remain distinct from reviewed variants."
+      },
+      "systems": [
+        "Kristal Recipes",
+        "Kristal",
+        "Konnaxion",
+        "SemantiK Architect",
+        "EkoH",
+        "Orgo"
+      ]
+    },
+    "design": {
+      "roles": [
+        "cuisinier",
+        "famille",
+        "réviseur"
+      ],
+      "konnaxion": [
+        "variantes et attribution",
+        "retours et validations"
+      ],
+      "orgo_checkpoints": [
+        "T0 choix ingrédients",
+        "T1 projection quantités",
+        "T2 variante",
+        "T3 observation",
+        "T4 revue"
+      ],
+      "acceptance": [
+        "calcul reproductible",
+        "unités cohérentes",
+        "allergies non supposées résolues",
+        "attribution préservée"
+      ]
+    },
+    "actors": [
+      {
+        "key": "ksm-recipes-a01",
+        "username": "demo_ksm_recipes_01",
+        "display_name": "Louise",
+        "email": "demo_ksm_recipes_01@example.test",
+        "role": "cuisinière",
+        "is_ethikos_elite": false
+      },
+      {
+        "key": "ksm-recipes-a02",
+        "username": "demo_ksm_recipes_02",
+        "display_name": "Marc",
+        "email": "demo_ksm_recipes_02@example.test",
+        "role": "parent",
+        "is_ethikos_elite": false
+      },
+      {
+        "key": "ksm-recipes-a03",
+        "username": "demo_ksm_recipes_03",
+        "display_name": "Ana",
+        "email": "demo_ksm_recipes_03@example.test",
+        "role": "réviseuse",
+        "is_ethikos_elite": false
+      }
+    ],
+    "persona_profiles": {
+      "ksm-recipes-a01": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-recipes-a01"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-recipes-a02": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-recipes-a02"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-recipes-a03": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-recipes-a03"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      }
+    },
+    "categories": [
+      {
+        "key": "ksm-recipes",
+        "name": "Kristal Recipes — un atlas culinaire vivant",
+        "description": "Récit synthétique à examiner; aucun fait réel."
+      }
+    ],
+    "scenes": [
+      {
+        "checkpoint": "T0",
+        "topic": {
+          "key": "ksm-recipes-t0",
+          "title": "[DEMO] T0 — Que cuisiner avec ce que nous avons?",
+          "description": "Scène fictive : T0 choix ingrédients. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-recipes"
+        },
+        "contributions": [
+          {
+            "key": "ksm-recipes-t0-a",
+            "topic": "ksm-recipes-t0",
+            "actor": "ksm-recipes-a02",
+            "side": "neutral",
+            "content": "Nous sommes trois et avons des ingrédients disponibles."
+          },
+          {
+            "key": "ksm-recipes-t0-b",
+            "topic": "ksm-recipes-t0",
+            "actor": "ksm-recipes-a01",
+            "side": "neutral",
+            "content": "Le Kristal représente les transformations et les variantes."
+          }
+        ],
+        "reference_material": [],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-recipes-t0-task-01",
+            "title": "Sélectionner une recette candidate",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-recipes-t0-task-02",
+            "title": "Vérifier les unités et contraintes alimentaires",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      },
+      {
+        "checkpoint": "T1",
+        "topic": {
+          "key": "ksm-recipes-t1",
+          "title": "[DEMO] T1 — Projeter les quantités",
+          "description": "Scène fictive : T1 projection quantités. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-recipes"
+        },
+        "contributions": [
+          {
+            "key": "ksm-recipes-t1-a",
+            "topic": "ksm-recipes-t1",
+            "actor": "ksm-recipes-a01",
+            "side": "neutral",
+            "content": "Une projection de six à trois portions doit être explicite."
+          },
+          {
+            "key": "ksm-recipes-t1-b",
+            "topic": "ksm-recipes-t1",
+            "actor": "ksm-recipes-a03",
+            "side": "neutral",
+            "content": "Les transformations ne sont pas toutes proportionnelles."
+          }
+        ],
+        "reference_material": [],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-recipes-t1-task-01",
+            "title": "Calculer les quantités de référence",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-recipes-t1-task-02",
+            "title": "Examiner les étapes non proportionnelles",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      },
+      {
+        "checkpoint": "T2",
+        "topic": {
+          "key": "ksm-recipes-t2",
+          "title": "[DEMO] T2 — Une substitution",
+          "description": "Scène fictive : T2 variante. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-recipes"
+        },
+        "contributions": [
+          {
+            "key": "ksm-recipes-t2-a",
+            "topic": "ksm-recipes-t2",
+            "actor": "ksm-recipes-a02",
+            "side": "neutral",
+            "content": "Il manque un ingrédient; puis-je proposer une variante?"
+          },
+          {
+            "key": "ksm-recipes-t2-b",
+            "topic": "ksm-recipes-t2",
+            "actor": "ksm-recipes-a03",
+            "side": "neutral",
+            "content": "Une substitution candidate ne constitue pas une garantie d’allergènes."
+          }
+        ],
+        "reference_material": [],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-recipes-t2-task-01",
+            "title": "Documenter la variante",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-recipes-t2-task-02",
+            "title": "Examiner les contraintes de sécurité alimentaire",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      },
+      {
+        "checkpoint": "T3",
+        "topic": {
+          "key": "ksm-recipes-t3",
+          "title": "[DEMO] T3 — Observer le résultat",
+          "description": "Scène fictive : T3 observation. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-recipes"
+        },
+        "contributions": [
+          {
+            "key": "ksm-recipes-t3-a",
+            "topic": "ksm-recipes-t3",
+            "actor": "ksm-recipes-a01",
+            "side": "neutral",
+            "content": "Je note ce qui a changé dans la texture et le goût."
+          },
+          {
+            "key": "ksm-recipes-t3-b",
+            "topic": "ksm-recipes-t3",
+            "actor": "ksm-recipes-a02",
+            "side": "neutral",
+            "content": "La prochaine fois nous pourrons comparer."
+          }
+        ],
+        "reference_material": [],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-recipes-t3-task-01",
+            "title": "Consigner les observations",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-recipes-t3-task-02",
+            "title": "Préparer un retour d’expérience attribué",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      },
+      {
+        "checkpoint": "T4",
+        "topic": {
+          "key": "ksm-recipes-t4",
+          "title": "[DEMO] T4 — Enrichir l’atlas",
+          "description": "Scène fictive : T4 revue. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-recipes"
+        },
+        "contributions": [
+          {
+            "key": "ksm-recipes-t4-a",
+            "topic": "ksm-recipes-t4",
+            "actor": "ksm-recipes-a03",
+            "side": "neutral",
+            "content": "La recette d’origine reste distincte de la variante."
+          },
+          {
+            "key": "ksm-recipes-t4-b",
+            "topic": "ksm-recipes-t4",
+            "actor": "ksm-recipes-a01",
+            "side": "neutral",
+            "content": "Je veux que le crédit des contributeurs soit conservé."
+          }
+        ],
+        "reference_material": [],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-recipes-t4-task-01",
+            "title": "Examiner la proposition de variante",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-recipes-t4-task-02",
+            "title": "Préserver l’attribution et les sources",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      }
+    ],
+    "knowledge_links": [
+      {
+        "slug": "recipes",
+        "title": "Recipes",
+        "state_ref": "urn:kristal:state:recipes",
+        "state_logical_commitment": {
+          "profile": "kristal.state-commitment/jcs-sha256-v1",
+          "digest": "sha256:5318163afb08353c04e72112999d91e8b48d97e5f527235e932a603b85fd33c4"
+        },
+        "surface_digest": "sha256:102bec562a1a918d2b4a8f1bcde591851c2152c6d080cb43485d5da10ce0a817",
+        "usage": "context_reference_only_not_evidence_of_scenario_or_authority"
+      }
+    ],
+    "knowledge_gaps": [],
+    "execution_policy": "independent review checkpoints; no automatic runtime assignment, publication or authority"
+  },
+  "logical_commitment": {
+    "profile": "kristal.logical/jcs-sha256-v1",
+    "digest": "sha256:8ab56df44991dc68b0196756031bef72882582edfe5b5c47ca57b4257ede5714"
+  }
+}

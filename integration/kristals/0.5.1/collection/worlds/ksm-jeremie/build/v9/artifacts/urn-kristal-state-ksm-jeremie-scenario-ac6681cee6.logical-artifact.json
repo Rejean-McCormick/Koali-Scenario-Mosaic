@@ -1,0 +1,493 @@
+{
+  "schema_version": "9.0",
+  "artifact_type": "kristal_logical_artifact",
+  "artifact_id": "urn:kristal:state:ksm-jeremie:scenario",
+  "logical_contract": {
+    "id": "koali.scenario-mosaic.world",
+    "version": "1.0-candidate"
+  },
+  "payload": {
+    "format": "koali.scenario-mosaic.world/1.0-candidate",
+    "world_key": "ksm-jeremie",
+    "universe_key": "koali-scenario-mosaic",
+    "revision": "0.5.1",
+    "synthetic": true,
+    "visibility": "private",
+    "classification": {
+      "primary_archetype": "ARK-15",
+      "usage_profiles": [
+        "PRF-25",
+        "PRF-16"
+      ],
+      "supporting_archetypes": [
+        "ARK-14",
+        "ARK-09",
+        "ARK-19",
+        "ARK-04",
+        "ARK-11",
+        "ARK-18"
+      ],
+      "organization": "hybrid",
+      "assembly": "organisation-operations",
+      "classification_authority": "descriptive_only"
+    },
+    "editorial": {
+      "world_key": "ksm-jeremie",
+      "order": 13,
+      "fr": {
+        "title": "Jérémie — dix minutes de liberté",
+        "story": "Lors d’une manifestation mouvementée devant le Parlement de Québec, Jérémie danse furieusement sur les marches. Un policier consulte et imprime les références juridiques pertinentes, puis les lui remet. Après vérification de l’autorité et des conditions d’occupation, il propose une pelouse autorisée. Jérémie lui demande d’annoncer le spectacle. Ils s’entendent sur dix minutes; le policier annonce la prestation et y assiste. Le public applaudit et les vidéos deviennent virales dans la simulation. L’entente ne constitue pas une exception légale ni un permis."
+      },
+      "en": {
+        "title": "Jérémie — ten minutes of freedom",
+        "story": "During a lively demonstration at Québec’s Parliament, Jérémie dances fiercely on the steps. An officer consults and prints relevant legal references and gives them to him. After checking the competent authority and occupancy conditions, the officer suggests an authorized lawn. Jérémie asks the officer to announce the show. They agree on ten minutes; the officer announces and attends. The audience applauds and videos go viral in the simulation. The agreement is not a statutory exception or permit."
+      },
+      "systems": [
+        "PoliceOps",
+        "Kristal-Law",
+        "Kor",
+        "Orgo",
+        "Konnaxion",
+        "Kreative",
+        "Médiathèque",
+        "ethiKos"
+      ]
+    },
+    "design": {
+      "roles": [
+        "Jérémie",
+        "policier",
+        "organisateur",
+        "spectateur",
+        "journaliste"
+      ],
+      "konnaxion": [
+        "œuvre attribuée",
+        "vidéos publiques synthétiques",
+        "réactions et débat"
+      ],
+      "orgo_checkpoints": [
+        "T0 manifestation",
+        "T1 observation et recherche",
+        "T2 document imprimé",
+        "T3 autorisation et entente",
+        "T4 annonce et performance",
+        "T5 diffusion"
+      ],
+      "acceptance": [
+        "liberté d’expression distincte du risque",
+        "pas de profilage des manifestants",
+        "autorisation vérifiée ou refus",
+        "10 minutes convenues et non règle de droit",
+        "viralités synthétiques"
+      ]
+    },
+    "actors": [
+      {
+        "key": "ksm-jeremie-a01",
+        "username": "demo_ksm_jeremie_01",
+        "display_name": "Jérémie Lemoine",
+        "email": "demo_ksm_jeremie_01@example.test",
+        "role": "artiste",
+        "is_ethikos_elite": false
+      },
+      {
+        "key": "ksm-jeremie-a02",
+        "username": "demo_ksm_jeremie_02",
+        "display_name": "Alex",
+        "email": "demo_ksm_jeremie_02@example.test",
+        "role": "policier",
+        "is_ethikos_elite": false
+      },
+      {
+        "key": "ksm-jeremie-a03",
+        "username": "demo_ksm_jeremie_03",
+        "display_name": "Nadia",
+        "email": "demo_ksm_jeremie_03@example.test",
+        "role": "responsable événement",
+        "is_ethikos_elite": false
+      },
+      {
+        "key": "ksm-jeremie-a04",
+        "username": "demo_ksm_jeremie_04",
+        "display_name": "Aïda Éloïse",
+        "email": "demo_ksm_jeremie_04@example.test",
+        "role": "citoyenne",
+        "is_ethikos_elite": false
+      },
+      {
+        "key": "ksm-jeremie-a05",
+        "username": "demo_ksm_jeremie_05",
+        "display_name": "Émilie",
+        "email": "demo_ksm_jeremie_05@example.test",
+        "role": "journaliste",
+        "is_ethikos_elite": false
+      }
+    ],
+    "persona_profiles": {
+      "ksm-jeremie-a01": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-jeremie-a01"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-jeremie-a02": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-jeremie-a02"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-jeremie-a03": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-jeremie-a03"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-jeremie-a04": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-jeremie-a04"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-jeremie-a05": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-jeremie-a05"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      }
+    },
+    "categories": [
+      {
+        "key": "ksm-jeremie",
+        "name": "Jérémie — dix minutes de liberté",
+        "description": "Récit synthétique à examiner; aucun fait réel."
+      }
+    ],
+    "scenes": [
+      {
+        "checkpoint": "T0",
+        "topic": {
+          "key": "ksm-jeremie-t0",
+          "title": "[DEMO] T0 — La manifestation au Parlement",
+          "description": "Scène fictive : T0 manifestation. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-jeremie"
+        },
+        "contributions": [
+          {
+            "key": "ksm-jeremie-t0-a",
+            "topic": "ksm-jeremie-t0",
+            "actor": "ksm-jeremie-a01",
+            "side": "neutral",
+            "content": "Ma danse exprime une colère, pas une agression."
+          },
+          {
+            "key": "ksm-jeremie-t0-b",
+            "topic": "ksm-jeremie-t0",
+            "actor": "ksm-jeremie-a04",
+            "side": "neutral",
+            "content": "La liberté d’expression et l’accès des autres doivent être respectés."
+          }
+        ],
+        "reference_material": [],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-jeremie-t0-task-01",
+            "title": "Consigner le contexte fictif et les observations",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-jeremie-t0-task-02",
+            "title": "Distinguer signalements et faits confirmés",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      },
+      {
+        "checkpoint": "T1",
+        "topic": {
+          "key": "ksm-jeremie-t1",
+          "title": "[DEMO] T1 — Le policier recherche les textes",
+          "description": "Scène fictive : T1 observation et recherche. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-jeremie"
+        },
+        "contributions": [
+          {
+            "key": "ksm-jeremie-t1-a",
+            "topic": "ksm-jeremie-t1",
+            "actor": "ksm-jeremie-a02",
+            "side": "neutral",
+            "content": "Je veux vérifier le champ des règles et les droits avant de demander un déplacement."
+          },
+          {
+            "key": "ksm-jeremie-t1-b",
+            "topic": "ksm-jeremie-t1",
+            "actor": "ksm-jeremie-a03",
+            "side": "neutral",
+            "content": "Il faut vérifier l’autorité compétente pour les lieux."
+          }
+        ],
+        "reference_material": [
+          {
+            "key": "ksm-jeremie-source-1",
+            "argument": "ksm-jeremie-t1-a",
+            "url": "https://reglements.ville.quebec.qc.ca/fr/document/rc/R.V.Q.2432",
+            "citation_text": "R.V.Q. 2432, art. 1, 2, 3, 4, 7 et 12 — compétence territoriale à vérifier",
+            "note": "Référence candidate; vérifier version, juridiction et autorisation; pas de permis ni de constat."
+          },
+          {
+            "key": "ksm-jeremie-source-2",
+            "argument": "ksm-jeremie-t1-a",
+            "url": "https://laws-lois.justice.gc.ca/fra/Const/TexteComplet.html",
+            "citation_text": "Charte canadienne, art. 2 b) et c)",
+            "note": "Référence candidate; vérifier version, juridiction et autorisation; pas de permis ni de constat."
+          },
+          {
+            "key": "ksm-jeremie-source-3",
+            "argument": "ksm-jeremie-t1-a",
+            "url": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-12",
+            "citation_text": "Charte québécoise, art. 3",
+            "note": "Référence candidate; vérifier version, juridiction et autorisation; pas de permis ni de constat."
+          }
+        ],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-jeremie-t1-task-01",
+            "title": "Examiner Charte canadienne art. 2 b) et c), Charte québécoise art. 3",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-jeremie-t1-task-02",
+            "title": "Vérifier R.V.Q. 2432 art. 1, 2, 3, 4, 7, 12 et sa portée territoriale",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      },
+      {
+        "checkpoint": "T2",
+        "topic": {
+          "key": "ksm-jeremie-t2",
+          "title": "[DEMO] T2 — Le document remis à Jérémie",
+          "description": "Scène fictive : T2 document imprimé. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-jeremie"
+        },
+        "contributions": [
+          {
+            "key": "ksm-jeremie-t2-a",
+            "topic": "ksm-jeremie-t2",
+            "actor": "ksm-jeremie-a01",
+            "side": "neutral",
+            "content": "Je veux pouvoir lire les textes sur lesquels vous vous appuyez."
+          },
+          {
+            "key": "ksm-jeremie-t2-b",
+            "topic": "ksm-jeremie-t2",
+            "actor": "ksm-jeremie-a02",
+            "side": "neutral",
+            "content": "Je prépare les extraits vérifiés, pas un permis ni un constat."
+          }
+        ],
+        "reference_material": [],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-jeremie-t2-task-01",
+            "title": "Vérifier les textes officiels et versions",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-jeremie-t2-task-02",
+            "title": "Préparer la projection imprimable à remettre au citoyen",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      },
+      {
+        "checkpoint": "T3",
+        "topic": {
+          "key": "ksm-jeremie-t3",
+          "title": "[DEMO] T3 — Une entente de dix minutes",
+          "description": "Scène fictive : T3 autorisation et entente. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-jeremie"
+        },
+        "contributions": [
+          {
+            "key": "ksm-jeremie-t3-a",
+            "topic": "ksm-jeremie-t3",
+            "actor": "ksm-jeremie-a03",
+            "side": "neutral",
+            "content": "Dans la simulation seulement, la pelouse est autorisée dans le cadre de l’événement."
+          },
+          {
+            "key": "ksm-jeremie-t3-b",
+            "topic": "ksm-jeremie-t3",
+            "actor": "ksm-jeremie-a01",
+            "side": "neutral",
+            "content": "J’accepte dix minutes; ce n’est pas une exception légale générale."
+          }
+        ],
+        "reference_material": [],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-jeremie-t3-task-01",
+            "title": "Confirmer l’autorisation simulée et les accès",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-jeremie-t3-task-02",
+            "title": "Consigner l’entente volontaire et sa durée",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      },
+      {
+        "checkpoint": "T4",
+        "topic": {
+          "key": "ksm-jeremie-t4",
+          "title": "[DEMO] T4 — Le policier annonce et assiste",
+          "description": "Scène fictive : T4 annonce et performance. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-jeremie"
+        },
+        "contributions": [
+          {
+            "key": "ksm-jeremie-t4-a",
+            "topic": "ksm-jeremie-t4",
+            "actor": "ksm-jeremie-a02",
+            "side": "neutral",
+            "content": "Un artiste propose une prestation de dix minutes sur la pelouse; veuillez garder les accès libres."
+          },
+          {
+            "key": "ksm-jeremie-t4-b",
+            "topic": "ksm-jeremie-t4",
+            "actor": "ksm-jeremie-a04",
+            "side": "neutral",
+            "content": "Le public applaudit la performance; la contestation reste libre."
+          }
+        ],
+        "reference_material": [],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-jeremie-t4-task-01",
+            "title": "Préparer une annonce neutre",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-jeremie-t4-task-02",
+            "title": "Consigner la réalisation et la fin convenue",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      },
+      {
+        "checkpoint": "T5",
+        "topic": {
+          "key": "ksm-jeremie-t5",
+          "title": "[DEMO] T5 — Une vidéo devient virale",
+          "description": "Scène fictive : T5 diffusion. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-jeremie"
+        },
+        "contributions": [
+          {
+            "key": "ksm-jeremie-t5-a",
+            "topic": "ksm-jeremie-t5",
+            "actor": "ksm-jeremie-a05",
+            "side": "neutral",
+            "content": "La séquence complète raconte une coopération inattendue."
+          },
+          {
+            "key": "ksm-jeremie-t5-b",
+            "topic": "ksm-jeremie-t5",
+            "actor": "ksm-jeremie-a01",
+            "side": "neutral",
+            "content": "Mon œuvre et son attribution doivent rester identifiables."
+          }
+        ],
+        "reference_material": [],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-jeremie-t5-task-01",
+            "title": "Préparer les publications fictives et les références publiques",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-jeremie-t5-task-02",
+            "title": "Distinguer les réactions synthétiques des statistiques réelles",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      }
+    ],
+    "knowledge_links": [
+      {
+        "slug": "policeops",
+        "title": "PoliceOps",
+        "state_ref": "urn:kristal:state:policeops",
+        "state_logical_commitment": {
+          "profile": "kristal.state-commitment/jcs-sha256-v1",
+          "digest": "sha256:46b7848a7c82b0a98f735fe993dcfab545d50f47ce44f1c8bc5ab2875f9f3ca1"
+        },
+        "surface_digest": "sha256:8db7b84ed167f0acd246612d78bcdd53fded7e914e7318dd869c88087f186c0b",
+        "usage": "context_reference_only_not_evidence_of_scenario_or_authority"
+      },
+      {
+        "slug": "theatre",
+        "title": "Theatre",
+        "state_ref": "urn:kristal:state:theatre",
+        "state_logical_commitment": {
+          "profile": "kristal.state-commitment/jcs-sha256-v1",
+          "digest": "sha256:5ba691ee29458cc79a2b95c8f3de9dfda1e4ca252c8de4fb1270dcdba78072f6"
+        },
+        "surface_digest": "sha256:aca204001e3203ecf93284a4e1616dcf4235ecff1d1cd2b62c5467153a5bbc11",
+        "usage": "context_reference_only_not_evidence_of_scenario_or_authority"
+      }
+    ],
+    "knowledge_gaps": [
+      "Exact current legal rules and jurisdiction not established by this association."
+    ],
+    "execution_policy": "independent review checkpoints; no automatic runtime assignment, publication or authority"
+  },
+  "logical_commitment": {
+    "profile": "kristal.logical/jcs-sha256-v1",
+    "digest": "sha256:4b03d8dd659e9d77af54969ef815a1c253928715bae5da62f44e4c3c2223889a"
+  }
+}

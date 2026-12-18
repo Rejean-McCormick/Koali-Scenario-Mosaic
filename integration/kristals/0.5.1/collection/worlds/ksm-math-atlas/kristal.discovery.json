@@ -1,0 +1,35 @@
+{
+  "format": "kristal.discovery/1.0",
+  "state_ref": "urn:kristal:state:ksm-math-atlas",
+  "classification": {
+    "arketype_version": "1.6.0",
+    "primary_archetype": "ARK-03",
+    "supporting_archetypes": [
+      "ARK-07",
+      "ARK-06"
+    ],
+    "primary_usage": "PRF-10",
+    "usage_slug": "navigation-preuves-longues",
+    "usage_family": "research",
+    "domain": "mathematics",
+    "organization": "single"
+  },
+  "data_layout": {
+    "state_architecture": "kristal.state/9.0",
+    "native_kind": "ksm_scenario_blueprint",
+    "organization": "single",
+    "materialization_profiles": [],
+    "inventory_ref": "derived/reader-inventory.json"
+  },
+  "reader": {
+    "profile": "kristal.reader/proof-navigation-v1",
+    "hints_ref": "derived/reader-profile.json"
+  },
+  "size": {
+    "class": "tiny",
+    "tracked_local_bytes": 37963,
+    "completeness": "measured_referenced_local_files"
+  },
+  "source_fingerprint": "sha256:bc1032f303b0af0e72724e657c9c268da2e71a2efbf68efc524c8d021c2bfa2a",
+  "authority": "noncanonical_derived_metadata_not_access_or_publication_authority"
+}

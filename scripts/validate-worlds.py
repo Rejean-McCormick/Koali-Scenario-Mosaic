@@ -21,6 +21,6 @@ for name,n in [('v1-120-en.zip',120),('v2-36-en-original.zip',36)]:
         assert sum(x.endswith('.md') for x in z.namelist())==n
 print('PASS 13 bilingual Worlds, matching Konnaxion/Orgo keys, candidate SHA256, 72 archived V2 texts and two original corpora.')
 
-# KSM 0.5.0: verify the pinned Kristal-derived site view (offline).
+# KSM 0.5.1: verify the pinned Kristal-derived site view (offline).
 import runpy
-runpy.run_path(str(R/'integration/kristals/0.5.0/check_site.py'),run_name='__main__')
+runpy.run_path(str(R/'integration/kristals/0.5.1/check_site.py'),run_name='__main__')

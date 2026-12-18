@@ -1,0 +1,32 @@
+{
+  "schema_version": "9.0",
+  "artifact_type": "kristal_materialization_manifest",
+  "materialization_id": "urn:kristal:materialization:ksm-hospital-ops:urn-kristal-state-ksm-hospital-ops-scenario-b9018e33db",
+  "source": {
+    "artifact_id": "urn:kristal:state:ksm-hospital-ops:scenario",
+    "logical_contract": {
+      "id": "koali.scenario-mosaic.world",
+      "version": "1.0-candidate"
+    },
+    "logical_commitment": {
+      "profile": "kristal.logical/jcs-sha256-v1",
+      "digest": "sha256:cede0c9ad7e0dd4b31e21983b45a84a188f0b7ac3dc3d761688f308b76cce905"
+    }
+  },
+  "profile": "kristal.materialization/inline-json/1",
+  "segments": [
+    {
+      "segment_key": "all",
+      "record_count": 1,
+      "blob": {
+        "media_type": "application/vnd.kristal.logical-artifact+json",
+        "digest": "sha256:ad8648c34d2f4a10986568024daf3a0d6fb4d8f107cf40b6759eda0f9c1a61c9",
+        "size": 17905
+      }
+    }
+  ],
+  "reconstructability": {
+    "lossless": true,
+    "profile": "koali.scenario-mosaic.world/1.0-candidate"
+  }
+}

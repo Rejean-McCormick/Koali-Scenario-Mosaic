@@ -740,8 +740,8 @@
           "scope": "projection"
         },
         {
-          "repo": "Rejean-McCormick/MediKristal",
-          "slug": "MediKristal",
+          "repo": "Rejean-McCormick/Klinik",
+          "slug": "Klinik",
           "scope": "scenario_context"
         },
         {
@@ -841,8 +841,8 @@
       "world_key": "ksm-health-continuity",
       "order": 7,
       "title": {
-        "fr": "MediKristal — une médecine augmentée par la connaissance",
-        "en": "MediKristal — knowledge-supported medicine"
+        "fr": "Klinik et Pathos — une médecine augmentée par la connaissance",
+        "en": "Klinik and Pathos — knowledge-supported medicine"
       },
       "intent": {
         "fr": "Mobiliser les connaissances médicales sans remplacer le jugement clinique.",
@@ -888,8 +888,8 @@
           "scope": "projection"
         },
         {
-          "repo": "Rejean-McCormick/MediKristal",
-          "slug": "MediKristal",
+          "repo": "Rejean-McCormick/Klinik",
+          "slug": "Klinik",
           "scope": "scenario_context"
         }
       ],

@@ -1,0 +1,57 @@
+{
+  "format": "kristal.reader-inventory/1.0",
+  "state_ref": "urn:kristal:state:ksm-ekole-secondary",
+  "source_fingerprint": "sha256:a49a476b343d17f288080d5976f0c410cd7cea9a2d9851edb939953226fac914",
+  "size_class": "tiny",
+  "measurement": {
+    "status": "measured_referenced_local_files",
+    "scope": "registered canonical sources, materialization descriptors/blobs, and built v9 payloads",
+    "external_or_unlocated_blob_count": 0,
+    "missing_local_blob_count": 0,
+    "not_measured": [
+      "unregistered workspace files",
+      "external payloads",
+      "JSON nesting depth",
+      "largest JSONL record"
+    ]
+  },
+  "storage": {
+    "tracked_local_bytes": 37532,
+    "tracked_file_count": 3,
+    "max_tracked_file_bytes": 18724,
+    "materialization_segment_count": 0,
+    "max_json_depth": null,
+    "max_record_bytes": null
+  },
+  "cardinality": {
+    "canonical_artifacts": 1,
+    "external_references": 2,
+    "entities": null,
+    "relations": null,
+    "sub_kristals": null
+  },
+  "files": [
+    {
+      "path": "build/v9/artifacts/urn-kristal-state-ksm-ekole-secondary-scenario-b61ce704c5.logical-artifact.json",
+      "role": "generated_logical_artifact",
+      "media_type": "application/json",
+      "size_bytes": 18724,
+      "sha256": "sha256:31c804c7a3ffe0001d42400f0acefd189812852c5be36cf3e4dfd399bcac1c94"
+    },
+    {
+      "path": "build/v9/state-snapshot.json",
+      "role": "state_candidate",
+      "media_type": "application/json",
+      "size_bytes": 1442,
+      "sha256": "sha256:d52eee6916a01ac50fd677c4f060cba969f8f3240bccdfdc2842d73b5ca878e6"
+    },
+    {
+      "path": "canon/domain/scenario.json",
+      "role": "canonical_source",
+      "media_type": "application/json",
+      "size_bytes": 17366,
+      "sha256": "sha256:ca0b78e7495c70e261dee3faa2e2737122458f72b56dec746333f73f1de89475"
+    }
+  ],
+  "segments": []
+}

@@ -1,0 +1,494 @@
+{
+  "schema_version": "9.0",
+  "artifact_type": "kristal_logical_artifact",
+  "artifact_id": "urn:kristal:state:ksm-math-atlas:scenario",
+  "logical_contract": {
+    "id": "koali.scenario-mosaic.world",
+    "version": "1.0-candidate"
+  },
+  "payload": {
+    "format": "koali.scenario-mosaic.world/1.0-candidate",
+    "world_key": "ksm-math-atlas",
+    "universe_key": "koali-scenario-mosaic",
+    "revision": "0.5.1",
+    "synthetic": true,
+    "visibility": "private",
+    "classification": {
+      "primary_archetype": "ARK-03",
+      "usage_profiles": [
+        "PRF-10",
+        "PRF-11"
+      ],
+      "supporting_archetypes": [
+        "ARK-14",
+        "ARK-07",
+        "ARK-06"
+      ],
+      "organization": "single",
+      "assembly": "carte-preuves-longues",
+      "classification_authority": "descriptive_only"
+    },
+    "editorial": {
+      "world_key": "ksm-math-atlas",
+      "order": 11,
+      "fr": {
+        "title": "Kristal Math — du jeune autodidacte à l’Université Laval",
+        "story": "Un jeune travaille seul sur une idée mathématique originale, publie un raisonnement versionné et enrichit ses échanges avec l’IA à partir de Kristals. Des personnes discernent sa valeur tôt. Son professeur de mathématiques examine la démonstration, puis le département et des spécialistes poursuivent la revue. Dans ce scénario fictif, des chercheurs de l’Université Laval reconnaissent une contribution dans un périmètre explicite. L’attribution initiale, les objections, les améliorations et le crédit des soutiens précoces corroborés demeurent visibles."
+      },
+      "en": {
+        "title": "Kristal Math — from a young independent thinker to Université Laval",
+        "story": "A young independent thinker publishes a versioned original mathematical argument and uses Kristals to enrich AI conversations. Some readers see its value early. A mathematics teacher reviews it, then the department and specialists examine it further. In this fictional scenario, researchers at Université Laval recognize a contribution within explicit scope. Original attribution, objections, improvements and credit for corroborated early discernment remain visible."
+      },
+      "systems": [
+        "Kristal Math",
+        "Katalyse",
+        "Konnaxion",
+        "EkoH",
+        "SmartVote",
+        "Kompiler",
+        "Orgo"
+      ]
+    },
+    "design": {
+      "roles": [
+        "jeune chercheur",
+        "soutien précoce",
+        "professeur",
+        "département",
+        "réviseur universitaire"
+      ],
+      "konnaxion": [
+        "publication horodatée",
+        "soutiens avant validation",
+        "objections",
+        "attestations contextualisées",
+        "attribution stable"
+      ],
+      "orgo_checkpoints": [
+        "T0 publication",
+        "T1 soutiens",
+        "T2 professeur",
+        "T3 département",
+        "T4 revue universitaire simulée",
+        "T5 admission du résultat"
+      ],
+      "acceptance": [
+        "pas de vote assimilé à preuve",
+        "réfutation conservée",
+        "crédit initial inchangé",
+        "justesse des soutiens évaluée après corroboration",
+        "pas de partenariat réel allégué"
+      ]
+    },
+    "actors": [
+      {
+        "key": "ksm-math-atlas-a01",
+        "username": "demo_ksm_math_atlas_01",
+        "display_name": "Julien",
+        "email": "demo_ksm_math_atlas_01@example.test",
+        "role": "jeune autodidacte",
+        "is_ethikos_elite": false
+      },
+      {
+        "key": "ksm-math-atlas-a02",
+        "username": "demo_ksm_math_atlas_02",
+        "display_name": "Léa",
+        "email": "demo_ksm_math_atlas_02@example.test",
+        "role": "première lectrice",
+        "is_ethikos_elite": false
+      },
+      {
+        "key": "ksm-math-atlas-a03",
+        "username": "demo_ksm_math_atlas_03",
+        "display_name": "Elias",
+        "email": "demo_ksm_math_atlas_03@example.test",
+        "role": "professeur de mathématiques",
+        "is_ethikos_elite": false
+      },
+      {
+        "key": "ksm-math-atlas-a04",
+        "username": "demo_ksm_math_atlas_04",
+        "display_name": "Maya",
+        "email": "demo_ksm_math_atlas_04@example.test",
+        "role": "membre du département",
+        "is_ethikos_elite": false
+      },
+      {
+        "key": "ksm-math-atlas-a05",
+        "username": "demo_ksm_math_atlas_05",
+        "display_name": "Sophie",
+        "email": "demo_ksm_math_atlas_05@example.test",
+        "role": "chercheuse universitaire fictive",
+        "is_ethikos_elite": false
+      },
+      {
+        "key": "ksm-math-atlas-a06",
+        "username": "demo_ksm_math_atlas_06",
+        "display_name": "Noah",
+        "email": "demo_ksm_math_atlas_06@example.test",
+        "role": "lecteur sceptique",
+        "is_ethikos_elite": false
+      }
+    ],
+    "persona_profiles": {
+      "ksm-math-atlas-a01": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-math-atlas-a01"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-math-atlas-a02": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-math-atlas-a02"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-math-atlas-a03": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-math-atlas-a03"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-math-atlas-a04": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-math-atlas-a04"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-math-atlas-a05": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-math-atlas-a05"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      },
+      "ksm-math-atlas-a06": {
+        "persona_type": "simulated_person",
+        "account_type": "human",
+        "is_klone": true,
+        "simulation_eligible": true,
+        "external_referents": {
+          "scenario_actor_ref": "ksm-math-atlas-a06"
+        },
+        "knowledge_projection": {
+          "authority": "synthetic_scenario_only"
+        }
+      }
+    },
+    "categories": [
+      {
+        "key": "ksm-math-atlas",
+        "name": "Kristal Math — du jeune autodidacte à l’Université Laval",
+        "description": "Récit synthétique à examiner; aucun fait réel."
+      }
+    ],
+    "scenes": [
+      {
+        "checkpoint": "T0",
+        "topic": {
+          "key": "ksm-math-atlas-t0",
+          "title": "[DEMO] T0 — Une idée publiée par un jeune seul",
+          "description": "Scène fictive : T0 publication. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-math-atlas"
+        },
+        "contributions": [
+          {
+            "key": "ksm-math-atlas-t0-a",
+            "topic": "ksm-math-atlas-t0",
+            "actor": "ksm-math-atlas-a01",
+            "side": "neutral",
+            "content": "Je propose une relation entre des raisonnements déjà cartographiés; mon texte est une conjecture à examiner."
+          },
+          {
+            "key": "ksm-math-atlas-t0-b",
+            "topic": "ksm-math-atlas-t0",
+            "actor": "ksm-math-atlas-a06",
+            "side": "neutral",
+            "content": "Un calcul fini ne suffit pas comme preuve générale."
+          }
+        ],
+        "reference_material": [],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-math-atlas-t0-task-01",
+            "title": "Conserver la version originale et son auteur",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-math-atlas-t0-task-02",
+            "title": "Préparer la liste des hypothèses et dépendances",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      },
+      {
+        "checkpoint": "T1",
+        "topic": {
+          "key": "ksm-math-atlas-t1",
+          "title": "[DEMO] T1 — Les premiers soutiens",
+          "description": "Scène fictive : T1 soutiens. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-math-atlas"
+        },
+        "contributions": [
+          {
+            "key": "ksm-math-atlas-t1-a",
+            "topic": "ksm-math-atlas-t1",
+            "actor": "ksm-math-atlas-a02",
+            "side": "neutral",
+            "content": "Je pense que son approche est féconde; je motive mon jugement avant toute reconnaissance officielle."
+          },
+          {
+            "key": "ksm-math-atlas-t1-b",
+            "topic": "ksm-math-atlas-t1",
+            "actor": "ksm-math-atlas-a06",
+            "side": "neutral",
+            "content": "Je demande un contre-exemple ou une démonstration."
+          }
+        ],
+        "reference_material": [],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-math-atlas-t1-task-01",
+            "title": "Conserver les soutiens et objections datés",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-math-atlas-t1-task-02",
+            "title": "Distinguer discernement, preuve et popularité",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      },
+      {
+        "checkpoint": "T2",
+        "topic": {
+          "key": "ksm-math-atlas-t2",
+          "title": "[DEMO] T2 — Le professeur examine",
+          "description": "Scène fictive : T2 professeur. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-math-atlas"
+        },
+        "contributions": [
+          {
+            "key": "ksm-math-atlas-t2-a",
+            "topic": "ksm-math-atlas-t2",
+            "actor": "ksm-math-atlas-a03",
+            "side": "neutral",
+            "content": "Je peux vérifier un lemme dans le périmètre de mon expertise."
+          },
+          {
+            "key": "ksm-math-atlas-t2-b",
+            "topic": "ksm-math-atlas-t2",
+            "actor": "ksm-math-atlas-a01",
+            "side": "neutral",
+            "content": "Je conserve mon crédit et je corrige le point soulevé."
+          }
+        ],
+        "reference_material": [],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-math-atlas-t2-task-01",
+            "title": "Examiner le lemme et les objections",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-math-atlas-t2-task-02",
+            "title": "Attribuer les corrections et la revue",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      },
+      {
+        "checkpoint": "T3",
+        "topic": {
+          "key": "ksm-math-atlas-t3",
+          "title": "[DEMO] T3 — Le département approfondit",
+          "description": "Scène fictive : T3 département. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-math-atlas"
+        },
+        "contributions": [
+          {
+            "key": "ksm-math-atlas-t3-a",
+            "topic": "ksm-math-atlas-t3",
+            "actor": "ksm-math-atlas-a04",
+            "side": "neutral",
+            "content": "Nous demandons une vérification indépendante des étapes restantes."
+          },
+          {
+            "key": "ksm-math-atlas-t3-b",
+            "topic": "ksm-math-atlas-t3",
+            "actor": "ksm-math-atlas-a02",
+            "side": "neutral",
+            "content": "Mon soutien initial reste consultable même si le résultat évolue."
+          }
+        ],
+        "reference_material": [],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-math-atlas-t3-task-01",
+            "title": "Organiser une revue contradictoire",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-math-atlas-t3-task-02",
+            "title": "Documenter les contributions et limites",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      },
+      {
+        "checkpoint": "T4",
+        "topic": {
+          "key": "ksm-math-atlas-t4",
+          "title": "[DEMO] T4 — Université Laval — revue fictive",
+          "description": "Scène fictive : T4 revue universitaire simulée. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-math-atlas"
+        },
+        "contributions": [
+          {
+            "key": "ksm-math-atlas-t4-a",
+            "topic": "ksm-math-atlas-t4",
+            "actor": "ksm-math-atlas-a05",
+            "side": "neutral",
+            "content": "Dans cette simulation, je représente une revue scientifique, pas une approbation réelle de l’Université Laval."
+          },
+          {
+            "key": "ksm-math-atlas-t4-b",
+            "topic": "ksm-math-atlas-t4",
+            "actor": "ksm-math-atlas-a04",
+            "side": "neutral",
+            "content": "Le prestige ne remplace pas la vérification."
+          }
+        ],
+        "reference_material": [],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-math-atlas-t4-task-01",
+            "title": "Préparer un dossier de preuve reproductible",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-math-atlas-t4-task-02",
+            "title": "Examiner la reconnaissance scientifique simulée",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      },
+      {
+        "checkpoint": "T5",
+        "topic": {
+          "key": "ksm-math-atlas-t5",
+          "title": "[DEMO] T5 — Une contribution admise dans le scénario",
+          "description": "Scène fictive : T5 admission du résultat. Dialogue scénarisé, non preuve ni résultat runtime.",
+          "status": "open",
+          "category": "ksm-math-atlas"
+        },
+        "contributions": [
+          {
+            "key": "ksm-math-atlas-t5-a",
+            "topic": "ksm-math-atlas-t5",
+            "actor": "ksm-math-atlas-a01",
+            "side": "neutral",
+            "content": "L’idée originale reste attribuée; les corrections sont reconnues séparément."
+          },
+          {
+            "key": "ksm-math-atlas-t5-b",
+            "topic": "ksm-math-atlas-t5",
+            "actor": "ksm-math-atlas-a03",
+            "side": "neutral",
+            "content": "Les soutiens précoces justifiés peuvent recevoir une reconnaissance distincte après confirmation."
+          }
+        ],
+        "reference_material": [],
+        "review_tasks": [
+          {
+            "step_ref": "ksm-math-atlas-t5-task-01",
+            "title": "Examiner l’admission candidate au Kristal Math",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-math-atlas-t5-task-02",
+            "title": "Vérifier le registre d’attribution et le discernement",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          },
+          {
+            "step_ref": "ksm-math-atlas-t5-task-03",
+            "title": "Conserver aussi les objections pertinentes",
+            "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+          }
+        ],
+        "authority": "synthetic_review_only"
+      }
+    ],
+    "knowledge_links": [
+      {
+        "slug": "prime-numbers",
+        "title": "prime-numbers",
+        "state_ref": "urn:kristal:state:prime-numbers",
+        "state_logical_commitment": {
+          "profile": "kristal.state-commitment/jcs-sha256-v1",
+          "digest": "sha256:ec0c647012acf3906009f33ce5d4cf86fc6bc2848be1b7d36d87aa511a688c91"
+        },
+        "surface_digest": "sha256:887d15e345834d89c0d9557018a45d5d01314d220667eec45d99a5cb1397c7b9",
+        "usage": "context_reference_only_not_evidence_of_scenario_or_authority"
+      },
+      {
+        "slug": "logic",
+        "title": "Logic",
+        "state_ref": "urn:kristal:state:logic",
+        "state_logical_commitment": {
+          "profile": "kristal.state-commitment/jcs-sha256-v1",
+          "digest": "sha256:42f614e25d5d2f6ba82bf4b16c59e2423da55eed012861cdc7c1bf7a2d2cc996"
+        },
+        "surface_digest": "sha256:ad90c3fdd7eb5e80604879861438fa303738ea59f3ad797685a59fe1533e6301",
+        "usage": "context_reference_only_not_evidence_of_scenario_or_authority"
+      }
+    ],
+    "knowledge_gaps": [
+      "Exact Math Atlas proof/attribution Kristal not identified; prime-numbers and logic are context only."
+    ],
+    "execution_policy": "independent review checkpoints; no automatic runtime assignment, publication or authority"
+  },
+  "logical_commitment": {
+    "profile": "kristal.logical/jcs-sha256-v1",
+    "digest": "sha256:6b993186e5b60967b0f5b8acb03f8c4bb1c40dfdf76fbbfb8136d7bb75dd6c15"
+  }
+}

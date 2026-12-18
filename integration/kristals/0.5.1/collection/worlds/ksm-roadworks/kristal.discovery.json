@@ -1,0 +1,38 @@
+{
+  "format": "kristal.discovery/1.0",
+  "state_ref": "urn:kristal:state:ksm-roadworks",
+  "classification": {
+    "arketype_version": "1.6.0",
+    "primary_archetype": "ARK-15",
+    "supporting_archetypes": [
+      "ARK-09",
+      "ARK-19",
+      "ARK-04",
+      "ARK-11",
+      "ARK-18"
+    ],
+    "primary_usage": "PRF-25",
+    "usage_slug": "organisation-operations",
+    "usage_family": "orchestration",
+    "domain": "cross-domain",
+    "organization": "hybrid"
+  },
+  "data_layout": {
+    "state_architecture": "kristal.state/9.0",
+    "native_kind": "ksm_scenario_blueprint",
+    "organization": "hybrid",
+    "materialization_profiles": [],
+    "inventory_ref": "derived/reader-inventory.json"
+  },
+  "reader": {
+    "profile": "kristal.reader/federated-resolution-v1",
+    "hints_ref": "derived/reader-profile.json"
+  },
+  "size": {
+    "class": "tiny",
+    "tracked_local_bytes": 38046,
+    "completeness": "measured_referenced_local_files"
+  },
+  "source_fingerprint": "sha256:254ce19c9d6cdfbb6bc8576ae64141f4a15a6ad75915236c4bd6c325e9151c36",
+  "authority": "noncanonical_derived_metadata_not_access_or_publication_authority"
+}

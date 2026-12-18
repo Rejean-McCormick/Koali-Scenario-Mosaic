@@ -166,7 +166,7 @@
     {
       "id": "FC-20",
       "title": "Medical knowledge under separate safety governance",
-      "owners": "MediKristal / MediKristal-LevelUpDiag-",
+      "owners": "Klinik & Pathos / Klinik-LevelUpDiag",
       "outcome": "Scoped informational or domain pathway feature subject to clinical/privacy policies",
       "source_path": "docs/target/functional-chains/chains/FC-20-medical-domain.md",
       "state": "target_design_not_qualified"

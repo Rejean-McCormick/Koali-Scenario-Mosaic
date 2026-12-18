@@ -1,0 +1,32 @@
+{
+  "schema_version": "9.0",
+  "artifact_type": "kristal_materialization_manifest",
+  "materialization_id": "urn:kristal:materialization:ksm-roadworks:urn-kristal-state-ksm-roadworks-scenario-74023e1188",
+  "source": {
+    "artifact_id": "urn:kristal:state:ksm-roadworks:scenario",
+    "logical_contract": {
+      "id": "koali.scenario-mosaic.world",
+      "version": "1.0-candidate"
+    },
+    "logical_commitment": {
+      "profile": "kristal.logical/jcs-sha256-v1",
+      "digest": "sha256:a94e50a65f44f07275c4402fde5fba62c471b46f854d50e2e843515738d3de6d"
+    }
+  },
+  "profile": "kristal.materialization/inline-json/1",
+  "segments": [
+    {
+      "segment_key": "all",
+      "record_count": 1,
+      "blob": {
+        "media_type": "application/vnd.kristal.logical-artifact+json",
+        "digest": "sha256:a5313d50f8b358ba3b788d4f99b84286c084ea5fda88a587f90d4778f00f31a9",
+        "size": 19003
+      }
+    }
+  ],
+  "reconstructability": {
+    "lossless": true,
+    "profile": "koali.scenario-mosaic.world/1.0-candidate"
+  }
+}

@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+*.zip
+.DS_Store
+desktop.ini
+build/*
+!build/.gitkeep
+runtime/*
+!runtime/.gitkeep
+
+# Mosaic candidate native read surface (not published)
+!build/v9/
+!build/v9/**
+
+# Candidate native read files are part of the versioned source.
+!build/
+!build/v9/
+!build/v9/**

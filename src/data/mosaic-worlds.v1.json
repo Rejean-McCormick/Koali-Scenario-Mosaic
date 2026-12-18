@@ -115,7 +115,8 @@
     },
     "systems": [
       "HospitalOps",
-      "MediKristal",
+      "Klinik",
+      "Pathos",
       "Orgo",
       "Kor",
       "diK",
@@ -126,15 +127,16 @@
     "world_key": "ksm-health-continuity",
     "order": 7,
     "fr": {
-      "title": "MediKristal — une médecine augmentée par la connaissance",
+      "title": "Klinik et Pathos — une médecine augmentée par la connaissance",
       "story": "Les professionnels examinent des observations, hypothèses, examens et contre-indications dans un modèle structuré issu de références reconnues. Ils peuvent consulter les connaissances ou utiliser des processus qualifiés orchestrés par Orgo. Les échanges minimisent les identités civiles et distinguent les observations des conclusions; les professionnels gardent l’autorité clinique."
     },
     "en": {
-      "title": "MediKristal — knowledge-supported medicine",
+      "title": "Klinik and Pathos — knowledge-supported medicine",
       "story": "Professionals examine observations, hypotheses, tests and contraindications in a structured model grounded in recognized references. They may consult knowledge or use qualified processes coordinated by Orgo. Exchanges minimize civil identity data and distinguish observations from conclusions; clinical authority remains human."
     },
     "systems": [
-      "MediKristal",
+      "Klinik",
+      "Pathos",
       "HospitalOps",
       "Kristal",
       "Orgo",

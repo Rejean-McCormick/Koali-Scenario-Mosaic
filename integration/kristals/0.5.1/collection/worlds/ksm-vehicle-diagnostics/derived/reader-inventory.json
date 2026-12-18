@@ -1,0 +1,57 @@
+{
+  "format": "kristal.reader-inventory/1.0",
+  "state_ref": "urn:kristal:state:ksm-vehicle-diagnostics",
+  "source_fingerprint": "sha256:fcdac78debb3da6fbe0dced129ee08b8af520dc82828dbfaa449914b0c2e5fa3",
+  "size_class": "tiny",
+  "measurement": {
+    "status": "measured_referenced_local_files",
+    "scope": "registered canonical sources, materialization descriptors/blobs, and built v9 payloads",
+    "external_or_unlocated_blob_count": 0,
+    "missing_local_blob_count": 0,
+    "not_measured": [
+      "unregistered workspace files",
+      "external payloads",
+      "JSON nesting depth",
+      "largest JSONL record"
+    ]
+  },
+  "storage": {
+    "tracked_local_bytes": 28177,
+    "tracked_file_count": 3,
+    "max_tracked_file_bytes": 14062,
+    "materialization_segment_count": 0,
+    "max_json_depth": null,
+    "max_record_bytes": null
+  },
+  "cardinality": {
+    "canonical_artifacts": 1,
+    "external_references": 1,
+    "entities": null,
+    "relations": null,
+    "sub_kristals": null
+  },
+  "files": [
+    {
+      "path": "build/v9/artifacts/urn-kristal-state-ksm-vehicle-diagnostics-scenario-bf516aad70.logical-artifact.json",
+      "role": "generated_logical_artifact",
+      "media_type": "application/json",
+      "size_bytes": 14062,
+      "sha256": "sha256:73bcbb682629be8b245dfb15983b70934e449ea2580d02563765060a2291a685"
+    },
+    {
+      "path": "build/v9/state-snapshot.json",
+      "role": "state_candidate",
+      "media_type": "application/json",
+      "size_bytes": 1189,
+      "sha256": "sha256:3cef1ca5ef54c94ac4c53406efdaeb5e5875f2d9f11aabb2594cbbc93824d98a"
+    },
+    {
+      "path": "canon/domain/scenario.json",
+      "role": "canonical_source",
+      "media_type": "application/json",
+      "size_bytes": 12926,
+      "sha256": "sha256:ee1cb35d924bae4659c3b9d835670933b36016fd89c31c0cd8f723a593b9043f"
+    }
+  ],
+  "segments": []
+}

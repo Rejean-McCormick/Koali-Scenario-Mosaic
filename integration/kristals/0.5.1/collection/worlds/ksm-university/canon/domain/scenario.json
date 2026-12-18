@@ -1,0 +1,414 @@
+{
+  "format": "koali.scenario-mosaic.world/1.0-candidate",
+  "world_key": "ksm-university",
+  "universe_key": "koali-scenario-mosaic",
+  "revision": "0.5.1",
+  "synthetic": true,
+  "visibility": "private",
+  "classification": {
+    "primary_archetype": "ARK-02",
+    "usage_profiles": [
+      "PRF-06",
+      "PRF-22"
+    ],
+    "supporting_archetypes": [
+      "ARK-14",
+      "ARK-10",
+      "ARK-01",
+      "ARK-15",
+      "ARK-13",
+      "ARK-09",
+      "ARK-11"
+    ],
+    "organization": "single",
+    "assembly": "uckk-campus",
+    "classification_authority": "descriptive_only"
+  },
+  "editorial": {
+    "world_key": "ksm-university",
+    "order": 4,
+    "fr": {
+      "title": "Université agile — apprendre, rechercher, contribuer",
+      "story": "Les étudiants consultent les meilleures ressources pédagogiques à leur rythme. Les professeurs exercent leurs talents de synthèse, de mentorat, de recherche, de curation et d’évaluation plutôt que de répéter des exposés disponibles. Orgo organise des mini-colloques, des équipes interdisciplinaires et des activités de certification. Les contributions individuelles et les évaluations sont conservées; les étudiants peuvent s’absenter et reprendre sans perdre le fil. Les modalités de certification sont expérimentales."
+    },
+    "en": {
+      "title": "Agile university — learn, research, contribute",
+      "story": "Students use high-quality learning resources at their own pace. Professors exercise synthesis, mentoring, research, curation and assessment skills rather than repeat available lectures. Orgo coordinates mini-colloquia, interdisciplinary teams and certification activities. Individual contributions and assessments are preserved; students can take leave and resume. Certification arrangements are experimental."
+    },
+    "systems": [
+      "Ékole",
+      "Akor",
+      "Orgo",
+      "EkoH",
+      "SmartVote",
+      "Konnaxion",
+      "Katalyse",
+      "Kristal"
+    ]
+  },
+  "design": {
+    "roles": [
+      "étudiant",
+      "professeur synthétiseur",
+      "coach",
+      "assesseur",
+      "mentor"
+    ],
+    "konnaxion": [
+      "publications et objections",
+      "crédit des contributions",
+      "évaluations contextualisées"
+    ],
+    "orgo_checkpoints": [
+      "T0 ressources et choix",
+      "T1 mini-colloque",
+      "T2 équipe interdisciplinaire",
+      "T3 absence ou contestation",
+      "T4 certification examinée"
+    ],
+    "acceptance": [
+      "évaluateur compétent",
+      "recours disponible",
+      "vote consultatif distinct de la certification",
+      "pas de crédit automatique pour simple présence"
+    ]
+  },
+  "actors": [
+    {
+      "key": "ksm-university-a01",
+      "username": "demo_ksm_university_01",
+      "display_name": "Lina",
+      "email": "demo_ksm_university_01@example.test",
+      "role": "étudiante",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-university-a02",
+      "username": "demo_ksm_university_02",
+      "display_name": "Olivier",
+      "email": "demo_ksm_university_02@example.test",
+      "role": "professeur synthétiseur",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-university-a03",
+      "username": "demo_ksm_university_03",
+      "display_name": "Maya",
+      "email": "demo_ksm_university_03@example.test",
+      "role": "coach",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-university-a04",
+      "username": "demo_ksm_university_04",
+      "display_name": "Fatima",
+      "email": "demo_ksm_university_04@example.test",
+      "role": "assesseure",
+      "is_ethikos_elite": false
+    },
+    {
+      "key": "ksm-university-a05",
+      "username": "demo_ksm_university_05",
+      "display_name": "Antoine",
+      "email": "demo_ksm_university_05@example.test",
+      "role": "chercheur",
+      "is_ethikos_elite": false
+    }
+  ],
+  "persona_profiles": {
+    "ksm-university-a01": {
+      "persona_type": "simulated_person",
+      "account_type": "human",
+      "is_klone": true,
+      "simulation_eligible": true,
+      "external_referents": {
+        "scenario_actor_ref": "ksm-university-a01"
+      },
+      "knowledge_projection": {
+        "authority": "synthetic_scenario_only"
+      }
+    },
+    "ksm-university-a02": {
+      "persona_type": "simulated_person",
+      "account_type": "human",
+      "is_klone": true,
+      "simulation_eligible": true,
+      "external_referents": {
+        "scenario_actor_ref": "ksm-university-a02"
+      },
+      "knowledge_projection": {
+        "authority": "synthetic_scenario_only"
+      }
+    },
+    "ksm-university-a03": {
+      "persona_type": "simulated_person",
+      "account_type": "human",
+      "is_klone": true,
+      "simulation_eligible": true,
+      "external_referents": {
+        "scenario_actor_ref": "ksm-university-a03"
+      },
+      "knowledge_projection": {
+        "authority": "synthetic_scenario_only"
+      }
+    },
+    "ksm-university-a04": {
+      "persona_type": "simulated_person",
+      "account_type": "human",
+      "is_klone": true,
+      "simulation_eligible": true,
+      "external_referents": {
+        "scenario_actor_ref": "ksm-university-a04"
+      },
+      "knowledge_projection": {
+        "authority": "synthetic_scenario_only"
+      }
+    },
+    "ksm-university-a05": {
+      "persona_type": "simulated_person",
+      "account_type": "human",
+      "is_klone": true,
+      "simulation_eligible": true,
+      "external_referents": {
+        "scenario_actor_ref": "ksm-university-a05"
+      },
+      "knowledge_projection": {
+        "authority": "synthetic_scenario_only"
+      }
+    }
+  },
+  "categories": [
+    {
+      "key": "ksm-university",
+      "name": "Université agile — apprendre, rechercher, contribuer",
+      "description": "Récit synthétique à examiner; aucun fait réel."
+    }
+  ],
+  "scenes": [
+    {
+      "checkpoint": "T0",
+      "topic": {
+        "key": "ksm-university-t0",
+        "title": "[DEMO] T0 — Le professeur ne récite plus",
+        "description": "Scène fictive : T0 ressources et choix. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-university"
+      },
+      "contributions": [
+        {
+          "key": "ksm-university-t0-a",
+          "topic": "ksm-university-t0",
+          "actor": "ksm-university-a02",
+          "side": "neutral",
+          "content": "Une excellente explication existe déjà et peut être mise sur pause. Je préfère éclairer les questions difficiles."
+        },
+        {
+          "key": "ksm-university-t0-b",
+          "topic": "ksm-university-t0",
+          "actor": "ksm-university-a01",
+          "side": "neutral",
+          "content": "Je veux pouvoir avancer à mon rythme et poser mes questions."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-university-t0-task-01",
+          "title": "Sélectionner les ressources attribuées",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-university-t0-task-02",
+          "title": "Proposer des créneaux de mentorat",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    },
+    {
+      "checkpoint": "T1",
+      "topic": {
+        "key": "ksm-university-t1",
+        "title": "[DEMO] T1 — Mini-colloques",
+        "description": "Scène fictive : T1 mini-colloque. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-university"
+      },
+      "contributions": [
+        {
+          "key": "ksm-university-t1-a",
+          "topic": "ksm-university-t1",
+          "actor": "ksm-university-a01",
+          "side": "neutral",
+          "content": "Je présente une hypothèse et souhaite recevoir des objections."
+        },
+        {
+          "key": "ksm-university-t1-b",
+          "topic": "ksm-university-t1",
+          "actor": "ksm-university-a02",
+          "side": "neutral",
+          "content": "Je vais mettre en relation les concepts, pas relire les diapositives."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-university-t1-task-01",
+          "title": "Organiser les présentations et les retours",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-university-t1-task-02",
+          "title": "Conserver les objections argumentées",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    },
+    {
+      "checkpoint": "T2",
+      "topic": {
+        "key": "ksm-university-t2",
+        "title": "[DEMO] T2 — Une équipe interdisciplinaire",
+        "description": "Scène fictive : T2 équipe interdisciplinaire. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-university"
+      },
+      "contributions": [
+        {
+          "key": "ksm-university-t2-a",
+          "topic": "ksm-university-t2",
+          "actor": "ksm-university-a03",
+          "side": "neutral",
+          "content": "Le projet nécessite plusieurs expertises; les rôles peuvent évoluer."
+        },
+        {
+          "key": "ksm-university-t2-b",
+          "topic": "ksm-university-t2",
+          "actor": "ksm-university-a05",
+          "side": "neutral",
+          "content": "Je peux encadrer une expérience, mais pas décider seul de sa validité."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-university-t2-task-01",
+          "title": "Identifier les besoins et les contributions volontaires",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-university-t2-task-02",
+          "title": "Distribuer les activités de projet",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-university-t2-task-03",
+          "title": "Préparer les critères de preuve",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    },
+    {
+      "checkpoint": "T3",
+      "topic": {
+        "key": "ksm-university-t3",
+        "title": "[DEMO] T3 — Une interruption ou une contestation",
+        "description": "Scène fictive : T3 absence ou contestation. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-university"
+      },
+      "contributions": [
+        {
+          "key": "ksm-university-t3-a",
+          "topic": "ksm-university-t3",
+          "actor": "ksm-university-a01",
+          "side": "neutral",
+          "content": "Je dois interrompre mon parcours; une évaluation est aussi à revoir."
+        },
+        {
+          "key": "ksm-university-t3-b",
+          "topic": "ksm-university-t3",
+          "actor": "ksm-university-a04",
+          "side": "neutral",
+          "content": "Les acquis restent distincts des tâches en cours; la contestation doit être examinée."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-university-t3-task-01",
+          "title": "Préparer la reprise sans perte des acquis",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-university-t3-task-02",
+          "title": "Confier la contestation à une assesseure autorisée",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    },
+    {
+      "checkpoint": "T4",
+      "topic": {
+        "key": "ksm-university-t4",
+        "title": "[DEMO] T4 — Certification granulaire",
+        "description": "Scène fictive : T4 certification examinée. Dialogue scénarisé, non preuve ni résultat runtime.",
+        "status": "open",
+        "category": "ksm-university"
+      },
+      "contributions": [
+        {
+          "key": "ksm-university-t4-a",
+          "topic": "ksm-university-t4",
+          "actor": "ksm-university-a04",
+          "side": "neutral",
+          "content": "L’activité terminée ne prouve pas automatiquement la maîtrise."
+        },
+        {
+          "key": "ksm-university-t4-b",
+          "topic": "ksm-university-t4",
+          "actor": "ksm-university-a05",
+          "side": "neutral",
+          "content": "L’examen des preuves doit rester indépendant du prestige de l’auteur."
+        }
+      ],
+      "reference_material": [],
+      "review_tasks": [
+        {
+          "step_ref": "ksm-university-t4-task-01",
+          "title": "Examiner les preuves individuelles et collectives",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-university-t4-task-02",
+          "title": "Préparer une décision humaine de certification",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        },
+        {
+          "step_ref": "ksm-university-t4-task-03",
+          "title": "Conserver l’attribution des contributions",
+          "description": "Activité de simulation à examiner. Aucun mandat réel, aucune validation ni affectation implicite."
+        }
+      ],
+      "authority": "synthetic_review_only"
+    }
+  ],
+  "knowledge_links": [
+    {
+      "slug": "education",
+      "title": "Education",
+      "state_ref": "urn:kristal:state:kristal-education",
+      "state_logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:5fcde752fe96e4564e2ac316bd02a1655e5e87ce12f51a15d0c1cb355bbea3f3"
+      },
+      "surface_digest": "sha256:2415eae2fb6b4b94e8adf5d119ee68efa752a4de431da19977ea4b2e2f87f919",
+      "usage": "context_reference_only_not_evidence_of_scenario_or_authority"
+    }
+  ],
+  "knowledge_gaps": [],
+  "execution_policy": "independent review checkpoints; no automatic runtime assignment, publication or authority"
+}

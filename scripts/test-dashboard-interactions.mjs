@@ -26,7 +26,14 @@ vm.runInNewContext(js,ctx);
 const get=q=>root.querySelector(q);
 assert.equal(get('[data-preview-title]').textContent,rows[0].title);
 cells.find(c=>c.dataset.scenarioId==='ksm-hospital-ops').fire('focus');
-assert.equal(get('[data-preview-system-list]').children.length,6);
+assert.deepEqual(get('[data-preview-system-list]').children.map(el=>el.children[0].textContent),
+ ['HospitalOps','Klinik','Pathos','Orgo','Kor','diK','SemantiK Architect']);
+for(const key of ['klinik','pathos']){
+ filters[3].value=key;filters[3].fire('change');
+ assert.deepEqual(cells.filter(c=>!c.classList.contains('is-filtered-out')).map(c=>c.dataset.scenarioId),['ksm-hospital-ops','ksm-health-continuity']);
+}
+get('[data-mosaic-reset]').fire('click');
+cells.find(c=>c.dataset.scenarioId==='ksm-hospital-ops').fire('focus');
 assert.ok(get('[data-preview-koali]').textContent.includes('innu-aimun'));
 filters[0].value='education';filters[0].fire('change');
 assert.equal(cells.filter(c=>!c.classList.contains('is-filtered-out')).length,3);

@@ -1,0 +1,57 @@
+{
+  "format": "kristal.reader-inventory/1.0",
+  "state_ref": "urn:kristal:state:ksm-roadworks",
+  "source_fingerprint": "sha256:254ce19c9d6cdfbb6bc8576ae64141f4a15a6ad75915236c4bd6c325e9151c36",
+  "size_class": "tiny",
+  "measurement": {
+    "status": "measured_referenced_local_files",
+    "scope": "registered canonical sources, materialization descriptors/blobs, and built v9 payloads",
+    "external_or_unlocated_blob_count": 0,
+    "missing_local_blob_count": 0,
+    "not_measured": [
+      "unregistered workspace files",
+      "external payloads",
+      "JSON nesting depth",
+      "largest JSONL record"
+    ]
+  },
+  "storage": {
+    "tracked_local_bytes": 38046,
+    "tracked_file_count": 3,
+    "max_tracked_file_bytes": 19003,
+    "materialization_segment_count": 0,
+    "max_json_depth": null,
+    "max_record_bytes": null
+  },
+  "cardinality": {
+    "canonical_artifacts": 1,
+    "external_references": 2,
+    "entities": null,
+    "relations": null,
+    "sub_kristals": null
+  },
+  "files": [
+    {
+      "path": "build/v9/artifacts/urn-kristal-state-ksm-roadworks-scenario-74023e1188.logical-artifact.json",
+      "role": "generated_logical_artifact",
+      "media_type": "application/json",
+      "size_bytes": 19003,
+      "sha256": "sha256:a5313d50f8b358ba3b788d4f99b84286c084ea5fda88a587f90d4778f00f31a9"
+    },
+    {
+      "path": "build/v9/state-snapshot.json",
+      "role": "state_candidate",
+      "media_type": "application/json",
+      "size_bytes": 1422,
+      "sha256": "sha256:88ed5971e7f903e8eead8ac64e974143246e1c53167668dd5e25bdef61e4e815"
+    },
+    {
+      "path": "canon/domain/scenario.json",
+      "role": "canonical_source",
+      "media_type": "application/json",
+      "size_bytes": 17621,
+      "sha256": "sha256:837f190efaaebd00fa8fed560c7d2c423ccc2078715e038c1177ff6b06f87d7f"
+    }
+  ],
+  "segments": []
+}

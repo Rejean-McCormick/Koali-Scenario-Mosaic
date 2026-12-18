@@ -1,0 +1,12 @@
+{
+  "format": "koali.scenario-mosaic.collection-release/1",
+  "revision": "0.5.1",
+  "scope": "private_synthetic_candidate",
+  "root_state_ref": "urn:kristal:state:koali-scenario-mosaic",
+  "root_commitment": {
+    "profile": "kristal.state-commitment/jcs-sha256-v1",
+    "digest": "sha256:6e265d26148d8214521f35e951947660f97950a066621ac1bd2857ac0b731265"
+  },
+  "kit_version": "4.0.0-draft.4",
+  "arketype_version": "1.6.0"
+}

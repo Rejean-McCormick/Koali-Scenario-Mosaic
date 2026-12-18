@@ -1,0 +1,39 @@
+{
+  "format": "kristal.discovery/1.0",
+  "state_ref": "urn:kristal:state:ksm-ekole-secondary",
+  "classification": {
+    "arketype_version": "1.6.0",
+    "primary_archetype": "ARK-15",
+    "supporting_archetypes": [
+      "ARK-10",
+      "ARK-01",
+      "ARK-13",
+      "ARK-09",
+      "ARK-14",
+      "ARK-11"
+    ],
+    "primary_usage": "PRF-22",
+    "usage_slug": "situation-pedagogique-orchestrable",
+    "usage_family": "learning",
+    "domain": "education",
+    "organization": "hybrid"
+  },
+  "data_layout": {
+    "state_architecture": "kristal.state/9.0",
+    "native_kind": "ksm_scenario_blueprint",
+    "organization": "hybrid",
+    "materialization_profiles": [],
+    "inventory_ref": "derived/reader-inventory.json"
+  },
+  "reader": {
+    "profile": "kristal.reader/educational-navigation-v1",
+    "hints_ref": "derived/reader-profile.json"
+  },
+  "size": {
+    "class": "tiny",
+    "tracked_local_bytes": 37532,
+    "completeness": "measured_referenced_local_files"
+  },
+  "source_fingerprint": "sha256:a49a476b343d17f288080d5976f0c410cd7cea9a2d9851edb939953226fac914",
+  "authority": "noncanonical_derived_metadata_not_access_or_publication_authority"
+}

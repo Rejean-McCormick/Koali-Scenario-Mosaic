@@ -1,0 +1,32 @@
+{
+  "schema_version": "9.0",
+  "artifact_type": "kristal_materialization_manifest",
+  "materialization_id": "urn:kristal:materialization:koali-scenario-mosaic:urn-kristal-state-koali-scenario-mosaic-collection-1e429e1408",
+  "source": {
+    "artifact_id": "urn:kristal:state:koali-scenario-mosaic:collection",
+    "logical_contract": {
+      "id": "koali.scenario-mosaic.collection",
+      "version": "1.0-candidate"
+    },
+    "logical_commitment": {
+      "profile": "kristal.logical/jcs-sha256-v1",
+      "digest": "sha256:e41eaba4f5772ebcda74d5864ca4db5cc556e60c82550a7092d35651c60fc241"
+    }
+  },
+  "profile": "kristal.materialization/inline-json/1",
+  "segments": [
+    {
+      "segment_key": "all",
+      "record_count": 1,
+      "blob": {
+        "media_type": "application/vnd.kristal.logical-artifact+json",
+        "digest": "sha256:d05206af16b9d87b39dd46e6de8b97768d09a8ef093f7adef8785b8fa1a4a212",
+        "size": 4987
+      }
+    }
+  ],
+  "reconstructability": {
+    "lossless": true,
+    "profile": "koali.scenario-mosaic.collection/1.0-candidate"
+  }
+}

@@ -7,7 +7,7 @@ $Secret=Get-Content -LiteralPath "$env:LOCALAPPDATA\Koali\KSM\orgo-050.credentia
 $env:KSM_PASSWORD=[System.Net.NetworkCredential]::new('', $Secret).Password
 $env:PYTHONUTF8='1'
 try {
-    $Arguments=@("$PSScriptRoot\Live.py",$Mode)
+    $Arguments=@("$PSScriptRoot\Live-Editorial.py",$Mode)
     if ($World) { $Arguments+=@('--world',$World) }
     if ($Checkpoint) { $Arguments+=@('--checkpoint',$Checkpoint) }
     & python @Arguments
